@@ -61,6 +61,18 @@
   "aaron-rodgers": {
    "news": [
     {
+     "date": "2026-11-29",
+     "desc": "Rex Ryan questions any team that would sign Aaron Rodgers",
+     "title": "Rex Ryan questions any team that would sign Aaron Rodgers",
+     "url": "https://www.espn.com/video/clip/_/id/50633318/rex-ryan-questions-team-sign-aaron-rodgers"
+    },
+    {
+     "date": "2026-11-29",
+     "desc": "Aaron Rodgers has no clear and obvious landing spots with new teams, as sources break down the quarterback's messy split with the Steelers.",
+     "title": "Aaron Rodgers has no suitors; sources detail QB's messy split with Steelers",
+     "url": "https://www.espn.com/nfl/story/_/id/50624736/sources-aaron-rodgers-no-suitors-steelers-split"
+    },
+    {
      "date": "2026-11-28",
      "desc": "Turned into a national punchline following Aaron Rodgers' release, the Steelers played with a sense of \"urgency\" and \"anger\" in a 27-5 win over the Broncos.",
      "title": "Steelers, fueled by jabs over Aaron Rodgers drama, 'come together' to rout Broncos",
@@ -83,18 +95,6 @@
      "desc": "Steelers owner Art Rooney II reacted to Wednesday's fiery interview from Aaron Rodgers by saying he was \"disappointed in where this went\" with their now-former quarterback, adding he has \"100% confidence in Mike McCarthy.\"",
      "title": "Steelers owner Art Rooney II 'disappointed' in Rodgers outcome, backs McCarthy",
      "url": "https://www.espn.com/nfl/story/_/id/50605070/steelers-owner-disappointed-rodgers-backs-mccarthy"
-    },
-    {
-     "date": "2026-11-26",
-     "desc": "Stephen A. passionately defends Aaron Rodgers over Mike McCarthy comments",
-     "title": "Stephen A. passionately defends Aaron Rodgers over Mike McCarthy comments",
-     "url": "https://www.espn.com/video/clip/_/id/50604476/stephen-passionately-defends-aaron-rodgers-mike-mccarthy-comments"
-    },
-    {
-     "date": "2026-11-26",
-     "desc": "Adam Schefter breaks down 'unprecedented' Aaron Rodgers, Mike McCarthy fallout",
-     "title": "Adam Schefter breaks down 'unprecedented' Aaron Rodgers, Mike McCarthy fallout",
-     "url": "https://www.espn.com/video/clip/_/id/50604047/adam-schefter-breaks-unprecedented-aaron-rodgers-mike-mccarthy-fallout"
     }
    ],
    "nextGame": {
@@ -102,9 +102,9 @@
     "name": "DEN @ PIT"
    },
    "note": {
-    "date": "Thu Nov 26",
-    "headline": "Rodgers went unclaimed on waivers and is now a free agent, Tom Pelissero of The Ringer and Netflix reports.",
-    "story": "Rodgers went on waivers after being cut loose by the Steelers on Thursday, and no team elected to claim him and the $8.56 million remaining on his contract. Rodgers is now able to sign with any team, but it's unclear what his next move will be."
+    "date": "Sun Nov 29",
+    "headline": "Rodgers isn't believed to have any teams looking to sign him after he went unclaimed off waivers Thursday and officially became a free agent, league sources tell Ian Rapoport and Adam Schefter of ESPN.",
+    "story": "After the Steelers announced late Tuesday that they were moving forward with Mason Rudolph as their starting quarterback in Week 12, Rodgers was waived Wednesday, just hours following his controversial interview on \"The Pat McAfee Show.\" Even if he had left the Steelers on more amicable terms, the 42-year-old quarterback may not have commanded much interest from other teams as a short-term pickup in free agency, as he previously announced that he intended to retire after the 2026 season. Before being cut loose, the four-time NFL MVP led the Steelers to a 6-4 record while completing 60.9 percen"
    }
   },
   "anthony-davis": {
@@ -147,13 +147,13 @@
     }
    ],
    "nextGame": {
-    "date": "2026-11-28T22:00",
-    "name": "ORL @ WSH"
+    "date": "2026-12-01T00:00",
+    "name": "WSH @ CHA"
    },
    "note": {
-    "date": "Tue Nov 24",
-    "headline": "Davis recorded 33 points (12-21 FG, 1-3 3Pt, 8-10 FT), 13 rebounds, one assist, two steals and one block in 37 minutes during Tuesday's 131-116 loss to the Celtics.",
-    "story": "Davis delivered another monster performance despite the loss, which snapped Washington's three-game winning streak. He was efficient from the field and charity stripe, and his 10 free-throw attempts were the most in a game since Nov. 9, when he went 10-for-11. Davis has scored 30-plus points in two of his last three games while collecting a double-double in three of his past four contests. The first-year Wizard should continue working as the offensive engine for 7-12 Washington."
+    "date": "Sat Nov 28",
+    "headline": "Davis (illness) has been ruled out for Saturday's game against Orlando.",
+    "story": "Davis will miss just his third game of the season due to an illness. He was listed as questionable earlier Saturday, but he'll take the night off to recover. Davis's next opportunity to suit up will come against the Hornets on Monday. Deandre Ayton and Khris Middleton should see a major boost in playing time."
    }
   },
   "anthony-edwards": {
@@ -396,9 +396,9 @@
     "name": "LV @ CLE"
    },
    "note": {
-    "date": "Fri Nov 27",
-    "headline": "Bowers (ankle) will be listed as questionable for Sunday night's game against the Browns, Adam Hill of the Las Vegas Review-Journal reports.",
-    "story": "Per Sam Warren of The Athletic, Bowers didn't practice Friday after being limited the previous two days. It's unclear if the star TE's 'DNP' to close the week was maintenance or setback related, but the Raiders' late kickoff presents an issue for those considering Bowers in Week 12 fantasy lineups. As one of the marquee names carrying a 'questionable' tag into the weekend, look for added context regarding his status to arrive no later than Saturday night or Sunday morning via the usual notable NFL insiders."
+    "date": "Sun Nov 29",
+    "headline": "Bowers (ankle/quadriceps) remains listed as questionable but is viewed as \"unlikely\" to play Sunday against the Browns, Ian Rapoport of NFL Network reports.",
+    "story": "Bowers missed the Raiders' Week 11 loss to the Broncos and downgraded to no activity at Friday's practice after being a limited participant for the team's first two Week 12 sessions. Perhaps in anticipation of Bowers' absence Sunday, the Raiders signed tight end Carter Runyon to the 53-man roster Saturday. While Rapoport indicates that Bowers plans to \"warm up and see\" how he feels prior to Sunday's 8:20 pm ET contest, at this stage, Bowers doesn't appear to be trending in the right direction. In the event that Bowers is indeed made inactive, teammate Michael Mayer would serve as the Raiders' "
    }
   },
   "brock-purdy": {
@@ -445,9 +445,9 @@
     "name": "SEA @ SF"
    },
    "note": {
-    "date": "Fri Nov 27",
-    "headline": "Head coach Kyle Shanahan said Friday that Purdy (ankle) has been ruled out for Sunday's game versus the Seahawks, Jennifer Lee Chan of NBC Sports Bay Area reports.",
-    "story": "Purdy wasn't able to practice during Week 12 prep due to an ankle injury, which will sideline him for the first time this season. In place of Purdy, Mac Jones will earn the spot start Sunday, while the former's next chance to suit up is Sunday, Nov. 6, at the Giants. Shanahan added that surgery isn't on the table for Purdy and he's optimistic the QB will be OK to return in Week 13, according to Nick Wagoner of ESPN.com."
+    "date": "Sun Nov 29",
+    "headline": "Adam Schefter of ESPN reported on Sunday NFL Countdown that Purdy (ankle) \"is not guaranteed to make it back\" for a Week 13 road matchup with the Giants on Sunday, Dec. 6.",
+    "story": "Purdy wasn't able to practice during Week 12 prep due to an ankle injury and as a result was ruled out for Sunday's showdown with the Seahawks. Schefter noted that Purdy developed a \"mid-ankle sprain that swelled up on him\" this week, which is threatening a multi-game absence. For as long as Purdy is sidelined, Mac Jones will step in and direct the 49ers offense."
    }
   },
   "bryce-harper": {
@@ -519,9 +519,9 @@
     "name": "ORL @ DET"
    },
    "note": {
-    "date": "Thu Nov 26",
-    "headline": "Cunningham (knee) is out for Friday's game against the Bucks.",
-    "story": "Cunningham won't suit up Friday and will miss a second straight game, and the third of his last five, while dealing with right knee tendinopathy. This means Daniss Jenkins should run the point for Detroit on Friday, while Isaiah Joe could be in line for another start at shooting guard. Cunningham's next chance to return will come Sunday against the Magic."
+    "date": "Sat Nov 28",
+    "headline": "Cunningham (knee) has been ruled out for Sunday's game against Orlando, Eric Vincent of ClutchPoints.com reports.",
+    "story": "Cunningham will miss a third straight game due to a knee injury. Daniss Jenkins should continue to start in Cunningham's place, while Isaiah Joe and Elijah Harkless will keep getting increased burn off Detroit's bench. It's the first night of a back-to-back set for the Pistons, so we'll have to wait and see what Cunningham's status will be for Monday versus the Nuggets."
    }
   },
   "caleb-williams": {
@@ -539,18 +539,6 @@
      "url": "https://www.espn.com/nfl/story/_/id/50605750/jahmyr-gibbs-lions-caleb-williams-bears-thanksgiving-game"
     },
     {
-     "date": "2026-11-26",
-     "desc": "Caleb Williams finds Rome Odunze for game-winning Bears TD vs. Lions",
-     "title": "Caleb Williams finds Rome Odunze for game-winning Bears TD vs. Lions",
-     "url": "https://www.espn.com/video/clip/_/id/50606240/caleb-williams-finds-rome-odunze-game-winning-bears-td-vs-lions"
-    },
-    {
-     "date": "2026-11-26",
-     "desc": "Caleb Williams finds Rome Odunze with a 40-yard dart for a Bears TD",
-     "title": "Caleb Williams finds Rome Odunze with a 40-yard dart for a Bears TD",
-     "url": "https://www.espn.com/video/clip/_/id/50606077/caleb-williams-finds-rome-odunze-40-yard-dart-bears-td"
-    },
-    {
      "date": "2026-11-18",
      "desc": "Caleb Williams spent his bye week resting his ailing hamstring, supporting his close friend Pete Crow-Armstrong as the Cubs outfielder was named NL MVP, and putting one of the worst games of his career in the rearview mirror.",
      "title": "Bears QB Caleb Williams has moved on from 4-INT game, but frustration lingers",
@@ -561,6 +549,18 @@
      "desc": "Jeffery Simmons has high praise for Caleb Williams",
      "title": "Jeffery Simmons has high praise for Caleb Williams",
      "url": "https://www.espn.com/video/clip/_/id/50473665/jeffery-simmons-high-praise-caleb-williams"
+    },
+    {
+     "date": "2026-11-09",
+     "desc": "Stephen A.: Caleb Williams' performance vs. the Bucs was a 'bad look'",
+     "title": "Stephen A.: Caleb Williams' performance vs. the Bucs was a 'bad look'",
+     "url": "https://www.espn.com/video/clip/_/id/50433187/caleb-williams-performance-vs-bucs-was-bad-look"
+    },
+    {
+     "date": "2026-11-09",
+     "desc": "Caleb Williams refused to let his four interceptions rattle his confidence as he put the Bears in position to beat the Buccaneers on a walk-off field goal.",
+     "title": "Caleb Williams unfazed by 4 interceptions as Bears pull out win vs. Bucs",
+     "url": "https://www.espn.com/nfl/story/_/id/50430415/caleb-williams-4-interceptions-bears-win-buccaneers"
     }
    ],
    "nextGame": {
@@ -580,12 +580,6 @@
      "desc": "Need to know how to value players from this point forward for production or trade discussions? Eric Karabell has you covered.",
      "title": "Rest-of-season rankings: Coleman surges among RBs, Taylor sinks",
      "url": "https://www.espn.com/fantasy/football/story/_/id/49949224/fantasy-football-2026-updated-rest-season-rankings"
-    },
-    {
-     "date": "2026-11-23",
-     "desc": "Field Yates: Cam Ward paid off as the QB streamer of the week",
-     "title": "Field Yates: Cam Ward paid off as the QB streamer of the week",
-     "url": "https://www.espn.com/video/clip/_/id/50574035/cam-ward-paid-qb-streamer-week"
     },
     {
      "date": "2026-11-22",
@@ -610,6 +604,12 @@
      "desc": "Ward has nine games left to convince the Titans he should be their QB when they open the new stadium in 2027.",
      "title": "Where does Cam Ward stand coming out of the bye?",
      "url": "https://www.espn.com/nfl/story/_/id/50442969/titans-cam-ward-bye"
+    },
+    {
+     "date": "2026-10-11",
+     "desc": "Robert Saleh said he'll stick with Cam Ward as his starting QB, even after the Tennessee offense had an embarrassing performance in a 26-3 loss to the Texans.",
+     "title": "Titans' Robert Saleh after loss: Cam Ward is our QB1",
+     "url": "https://www.espn.com/nfl/story/_/id/50161024/titans-robert-saleh-loss-cam-ward-our-qb1"
     }
    ],
    "nextGame": {
@@ -705,8 +705,8 @@
     }
    ],
    "nextGame": {
-    "date": "2026-11-29T01:00",
-    "name": "OKC @ MIL"
+    "date": "2026-12-01T00:30",
+    "name": "OKC @ BKN"
    },
    "note": {
     "date": "Fri Oct 30",
@@ -955,9 +955,9 @@
     "name": "NO @ POR"
    },
    "note": {
-    "date": "Fri Nov 27",
-    "headline": "Lillard (calf) has been ruled out for Friday's game against the Warriors. The veteran guard is dealing with right calf tightness and soreness.",
-    "story": "Lillard's absence creates additional ball-handling and scoring opportunities for Jrue Holiday and Deni Avdija, while Scoot Henderson could see increased playing time. Lillard's next opportunity to return comes Sunday against New Orleans."
+    "date": "Sat Nov 28",
+    "headline": "Lillard (calf) is out for Sunday's game against the Pelicans.",
+    "story": "Lillard will miss a second straight game while dealing with right calf tightness and soreness, and the Blazers are being cautious with the veteran floor general. Jrue Holiday could remain in the starting lineup as long as Lillard is out, while Scoot Henderson could see more playing time and Deni Avdija could take on more playmaking responsibilities. Lillard's next chance to play will come Tuesday at home against the Timberwolves."
    }
   },
   "devin-booker": {
@@ -1068,12 +1068,6 @@
     },
     {
      "date": "2026-11-20",
-     "desc": "McAfee & Co. speculate who will replace injured Drake Maye",
-     "title": "McAfee & Co. speculate who will replace injured Drake Maye",
-     "url": "https://www.espn.com/video/clip/_/id/50542714/mcafee-co-speculate-replace-injured-drake-maye"
-    },
-    {
-     "date": "2026-11-20",
      "desc": "Patriots quarterback Drake Maye has a fractured right fibula, and receiver A.J. Brown has a hamstring injury, sources told ESPN's Mike Reiss and Adam Schefter.",
      "title": "Patriots QB Drake Maye has fractured fibula, sources say",
      "url": "https://www.espn.com/nfl/story/_/id/50542578/patriots-qb-drake-maye-fractured-fibula-sources-say"
@@ -1095,6 +1089,12 @@
      "desc": "New England has given up 80 points over the past two games. The bye week will allow the team to reset.",
      "title": "Patriots need to fix defensive effort -- especially if Drake Maye misses time",
      "url": "https://www.espn.com/nfl/story/_/id/50497417/patriots-defense-struggles-lions-drake-maye"
+    },
+    {
+     "date": "2026-11-15",
+     "desc": "Patriots quarterback Drake Maye suffered an ankle injury in Sunday's loss to the Lions.",
+     "title": "Patriots QB Drake Maye knocked out of blowout loss to Lions with ankle injury",
+     "url": "https://www.espn.com/nfl/story/_/id/50492387/patriots-qb-drake-maye-testing-ankle-injury"
     }
    ],
    "nextGame": {
@@ -1309,9 +1309,9 @@
     "name": "NO @ POR"
    },
    "note": {
-    "date": "Sat Nov 07",
-    "headline": "Head coach Micah Nori said Morant met with a doctor in Los Angeles, who gave him a positive outlook on his recovery from the hamstring injury. While Nori declined to update Morant's timetable, he added Morant \"may not be out for as long as we thought,\" Trail Blazers Insider Sean Highkin reports.",
-    "story": "Morant was initially given a four-week timetable after he suffered a Grade 2 left hamstring strain on Oct. 30. It sounds like he's making solid progress, though it would be surprising to see him beat that timetable given the tricky nature of hamstring injuries. Scoot Henderson will continue to start in his absence, and there will be more minutes available for Jrue Holiday."
+    "date": "Sat Nov 28",
+    "headline": "Morant (hamstring) is listed as questionable for Sunday's game against New Orleans.",
+    "story": "While the questionable designation indicates Morant has a chance to play, it would be surprising to see him back on the floor Sunday. With Damian Lillard (calf) ruled out, Scoot Henderson and Jrue Holiday are both in line for more minutes."
    }
   },
   "jackson-chourio": {
@@ -1620,6 +1620,12 @@
   "joe-burrow": {
    "news": [
     {
+     "date": "2026-11-29",
+     "desc": "How Joe Burrow's mechanics have evolved",
+     "title": "How Joe Burrow's mechanics have evolved",
+     "url": "https://www.espn.com/video/clip/_/id/50629839/how-joe-burrow-mechanics-evolved"
+    },
+    {
      "date": "2026-11-21",
      "desc": "A full participant at practice for the second straight day despite the bug that he has battled, Bengals quarterback Joe Burrow is optimistic that he'll be at full strength when Cincinnati plays the Washington Commanders on \"Monday Night Football.\"",
      "title": "Back at practice again, Bengals QB Burrow optimistic he'll be at full strength",
@@ -1657,9 +1663,9 @@
   "joel-embiid": {
    "news": [
     {
-     "date": "2026-11-28",
-     "desc": "The Sixers will be significantly short-handed against the Rockets with Joel Embiid, LeBron James and Jaylen Brown all out, a source told ESPN.",
-     "title": "Source: Sixers' Joel Embiid, LeBron James, Jaylen Brown all out against Rockets",
+     "date": "2026-11-29",
+     "desc": "The Sixers will be significantly short-handed against the Rockets with Joel Embiid, LeBron James and Jaylen Brown all out.",
+     "title": "Sixers' Joel Embiid, LeBron James, Jaylen Brown miss loss to Rockets",
      "url": "https://www.espn.com/nba/story/_/id/50619298/source-sixers-joel-embiid-lebron-james-jaylen-brown-all-rockets"
     },
     {
@@ -1694,8 +1700,8 @@
     }
    ],
    "nextGame": {
-    "date": "2026-11-29T01:30",
-    "name": "PHI @ HOU"
+    "date": "2026-12-02T00:00",
+    "name": "MEM @ PHI"
    },
    "note": {
     "date": "Sat Nov 28",
@@ -1712,18 +1718,6 @@
      "url": "https://www.espn.com/nfl/story/_/id/50609813/bills-qb-josh-allen-struggles-vs-chiefs-grossest-conditions"
     },
     {
-     "date": "2026-11-27",
-     "desc": "Josh Allen's pass ricochets off Khalil Shakir for his second INT",
-     "title": "Josh Allen's pass ricochets off Khalil Shakir for his second INT",
-     "url": "https://www.espn.com/video/clip/_/id/50608845/josh-allen-pass-ricochets-khalil-shakir-second-int"
-    },
-    {
-     "date": "2026-11-27",
-     "desc": "Josh Allen picked off in the end zone",
-     "title": "Josh Allen picked off in the end zone",
-     "url": "https://www.espn.com/video/clip/_/id/50608223/josh-allen-picked-end-zone"
-    },
-    {
      "date": "2026-11-23",
      "desc": "Dak Prescott, CeeDee Lamb and Jonah Coleman put fantasy teams on their backs in Week 11, while Josh Allen, Jonathan Taylor and Tony Pollard disappointed.",
      "title": "Week 11 winners and losers: Cowboys put up points while Josh Allen does not",
@@ -1734,6 +1728,12 @@
      "desc": "As the number of teams shrink, the number of stars available in Knockout leagues grows. Here are the ones to get.",
      "title": "Gibbs, Allen, JSN and more Knockout league pickups for Week 10",
      "url": "https://www.espn.com/fantasy/football/story/_/id/50442966/2026-fantasy-football-knockout-leagues-pickups-week-10"
+    },
+    {
+     "date": "2026-11-10",
+     "desc": "Bengals QB Joe Burrow has overtaken Bills star Josh Allen as the betting favorite for NFL MVP honors, a development that could prove costly for sportsbooks.",
+     "title": "Sportsbook liability Joe Burrow overtakes Josh Allen as NFL MVP favorite",
+     "url": "https://www.espn.com/espn/betting/story/_/id/50443081/sportsbook-liability-burrow-overtakes-allen-mvp-favorite"
     }
    ],
    "nextGame": {
@@ -1933,6 +1933,12 @@
   "kevin-durant": {
    "news": [
     {
+     "date": "2026-11-29",
+     "desc": "Kevin Durant drains trey vs. Philadelphia 76ers",
+     "title": "Kevin Durant drains trey vs. Philadelphia 76ers",
+     "url": "https://www.espn.com/video/clip/_/id/50628205/kevin-durant-drains-trey-vs-philadelphia-76ers"
+    },
+    {
      "date": "2026-11-26",
      "desc": "Kevin Durant becomes fifth player in NBA history to reach 33K points",
      "title": "Kevin Durant becomes fifth player in NBA history to reach 33K points",
@@ -1961,22 +1967,16 @@
      "desc": "More than 10 years after briefly joining forces, Steph and KD remain near the top of their games at 38. How long can each legend keep this up?",
      "title": "The historic (and absurd) longevity of Steph Curry and Kevin Durant",
      "url": "https://www.espn.com/nba/story/_/id/50434799/stephen-curry-kevin-durant-warriors-rockets"
-    },
-    {
-     "date": "2026-11-10",
-     "desc": "Kevin Durant rocks the rim with dunk",
-     "title": "Kevin Durant gets up for the beautiful jam",
-     "url": "https://www.espn.com/video/clip/_/id/50437911/kevin-durant-gets-beautiful-jam"
     }
    ],
    "nextGame": {
-    "date": "2026-11-29T01:30",
-    "name": "PHI @ HOU"
+    "date": "2026-12-01T00:30",
+    "name": "LAL @ HOU"
    },
    "note": {
-    "date": "Wed Nov 25",
-    "headline": "Durant finished with 20 points (7-15 FG, 1-7 3Pt, 5-6 FT), 10 rebounds, two assists and one steal across 33 minutes in Wednesday's 116-104 win over Phoenix.",
-    "story": "Durant struggled to find the bottom of the net from deep, but he still played well enough overall to end the night with his third double-double of the 2026-27 campaign. The multi-time All-Star also made history Wednesday, becoming the fifth player to reach 33,000 points. Durant is averaging 21.5 points, his lowest since his rookie year in 2007-08, 5.6 rebounds and 3.7 assists while shooting 39.7 percent from behind the arc over 33.4 minutes per outing in 19 regular-season appearances."
+    "date": "Sun Nov 29",
+    "headline": "Durant finished with 16 points (7-13 FG, 1-1 3Pt, 1-1 FT), two rebounds and four assists over 25 minutes during Saturday's 131-93 win over the 76ers.",
+    "story": "The nature of Houston's win limited Durant's playing time and offensive workload, with six Rockets scoring in double figures. The veteran forward remains an elite fantasy option due to his combination of scoring volume and efficiency, and there's little reason to be concerned about his relatively modest production in such a lopsided contest. While he's failed to reach the 20-point mark twice in his last four games, those are the only two instances in which he hasn't done it over his last 12 appearances."
    }
   },
   "lamar-jackson": {
@@ -2031,9 +2031,15 @@
   "lamelo-ball": {
    "news": [
     {
-     "date": "2026-11-28",
+     "date": "2026-11-29",
+     "desc": "Jim McCormick breaks down Sunday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+     "title": "Fantasy basketball adds and NBA bets: McDaniels should shine tonight for Wolves",
+     "url": "https://www.espn.com/fantasy/basketball/story/_/id/50631436/fantasy-basketball-tips-nba-betting-picks-today"
+    },
+    {
+     "date": "2026-11-29",
      "desc": "Jim McCormick breaks down Saturday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
-     "title": "Fantasy basketball adds, NBA bets: Who to turn to Saturday on undermanned 76ers",
+     "title": "Fantasy basketball adds and NBA bets: Go with Myles Turner, Tre Jones on Saturday",
      "url": "https://www.espn.com/fantasy/basketball/story/_/id/50621894/fantasy-basketball-tips-nba-betting-picks-today"
     },
     {
@@ -2059,12 +2065,6 @@
      "desc": "LaMelo Ball drains 3-point shot vs. Oklahoma City Thunder",
      "title": "LaMelo Ball drains trey vs. Oklahoma City Thunder",
      "url": "https://www.espn.com/video/clip/_/id/50600300/lamelo-ball-drains-trey-vs-oklahoma-city-thunder"
-    },
-    {
-     "date": "2026-11-26",
-     "desc": "LaMelo Ball hoists the trey from afar",
-     "title": "LaMelo Ball hoists the trey from afar",
-     "url": "https://www.espn.com/video/clip/_/id/50599971/lamelo-ball-hoists-trey-afar"
     }
    ],
    "nextGame": {
@@ -2072,17 +2072,17 @@
     "name": "MIN @ SAC"
    },
    "note": {
-    "date": "Fri Nov 27",
-    "headline": "Ball (ankle) has been ruled out for Friday's game against the Grizzlies. The guard was previously questionable after spraining his left ankle during Wednesday's win over Oklahoma City.",
-    "story": "With Ball and Anthony Edwards (knee) sidelined, Ayo Dosunmu and Bones Hyland should handle increased ball-handling responsibilities. Minnesota's depleted backcourt could also create additional scoring opportunities for Jaden McDaniels. Ball's next opportunity to return comes Monday against Sacramento."
+    "date": "Sat Nov 28",
+    "headline": "Ball (ankle) is out for Sunday's game against the Kings.",
+    "story": "Ball will miss a second straight game after missing Friday against the Grizzlies with a left ankle sprain. With Ball on the sidelines, Terrence Shannon should remain in the starting lineup in a depleted backcourt that's also missing Anthony Edwards (knee), while Bones Hyland could also see an uptick in his playmaking responsibilities. Ball's next chance to return will come against the Trail Blazers on Tuesday."
    }
   },
   "lebron-james": {
    "news": [
     {
-     "date": "2026-11-28",
-     "desc": "The Sixers will be significantly short-handed against the Rockets with Joel Embiid, LeBron James and Jaylen Brown all out, a source told ESPN.",
-     "title": "Source: Sixers' Joel Embiid, LeBron James, Jaylen Brown all out against Rockets",
+     "date": "2026-11-29",
+     "desc": "The Sixers will be significantly short-handed against the Rockets with Joel Embiid, LeBron James and Jaylen Brown all out.",
+     "title": "Sixers' Joel Embiid, LeBron James, Jaylen Brown miss loss to Rockets",
      "url": "https://www.espn.com/nba/story/_/id/50619298/source-sixers-joel-embiid-lebron-james-jaylen-brown-all-rockets"
     },
     {
@@ -2117,8 +2117,8 @@
     }
    ],
    "nextGame": {
-    "date": "2026-11-29T01:30",
-    "name": "PHI @ HOU"
+    "date": "2026-12-02T00:00",
+    "name": "MEM @ PHI"
    },
    "note": {
     "date": "Fri Nov 27",
@@ -2399,13 +2399,13 @@
     }
    ],
    "nextGame": {
-    "date": "2026-11-28T22:00",
-    "name": "ORL @ WSH"
+    "date": "2026-11-29T23:00",
+    "name": "ORL @ DET"
    },
    "note": {
-    "date": "Sat Oct 24",
-    "headline": "Banchero is expected to be sidelined for the next four-to-six weeks due to a right high-ankle sprain, Shams Charania of ESPN reports.",
-    "story": "Banchero left during Friday's loss against the Timberwolves due to an ankle injury, and follow-up tests have confirmed a high-ankle sprain for the fifth-year forward. With an extended absence expected, the Magic will have to rely more heavily on Franz Wagner and Desmond Bane offensively, and Tristan da Silva figures to be the top candidate to enter the Magic's starting lineup for as long as Banchero is sidelined."
+    "date": "Sun Nov 29",
+    "headline": "Banchero (ankle) has been ruled out for Sunday's game against Detroit.",
+    "story": "Banchero hasn't played since Oct. 23 due to a high-ankle sprain and remains without a definitive timetable to return to game action. The star forward should be considered week-to-week until the Magic offer an update on his status. Franz Wagner will likely continue seeing increased usage in Banchero's stead."
    }
   },
   "patrick-mahomes": {
@@ -2671,12 +2671,6 @@
   "saquon-barkley": {
    "news": [
     {
-     "date": "2026-11-22",
-     "desc": "Is Saquon Barkley back to must-start status in fantasy?",
-     "title": "Is Saquon Barkley back to must-start status in fantasy?",
-     "url": "https://www.espn.com/video/clip/_/id/50565751/is-saquon-barkley-back-start-status-fantasy"
-    },
-    {
      "date": "2026-11-02",
      "desc": "Speaking after Sunday night's 27-10 loss to the Washington Commanders, Philadelphia Eagles running back Saquon Barkley told reporters he has received assurances from the front office that he will remain with the club beyond the Nov. 10 trade deadline.",
      "title": "Saquon Barkley has assurances he won't be traded, wants to help Eagles 'fix it'",
@@ -2705,6 +2699,12 @@
      "desc": "Eagles running back Saquon Barkley said his \"hamstring came out great\" and doesn't believe his back issue will keep him out after a gutsy and highly efficient performance in a loss to the Cowboys on Monday night.",
      "title": "Eagles' Saquon Barkley says hamstring 'great' in return, not sweating back issue",
      "url": "https://www.espn.com/nfl/story/_/id/50294604/eagles-saquon-barkley-hobbled-highly-efficient-gutsy-losing-effort-vs-cowboys"
+    },
+    {
+     "date": "2026-10-22",
+     "desc": "Eagles running back Saquon Barkley is expected to return to practice Thursday and is in line to play Monday against the Cowboys, sources told NFL Network's Mike Garafolo.",
+     "title": "Sources: Eagles RB Barkley (hamstring) expected to practice, play vs. Cowboys",
+     "url": "https://www.espn.com/nfl/story/_/id/50248869/sources-eagles-barkley-expected-practice-play-vs-cowboys"
     }
    ],
    "nextGame": {
@@ -2748,22 +2748,16 @@
      "desc": "Shai Gilgeous-Alexander elevates for jam",
      "title": "Shai Gilgeous-Alexander gets up for the beautiful slam dunk",
      "url": "https://www.espn.com/video/clip/_/id/50545404/shai-gilgeous-alexander-gets-beautiful-slam-dunk"
-    },
-    {
-     "date": "2026-11-19",
-     "desc": "Shai Gilgeous-Alexander elevates for the big-time block",
-     "title": "Shai Gilgeous-Alexander with the massive swat at the rim",
-     "url": "https://www.espn.com/video/clip/_/id/50527310/shai-gilgeous-alexander-massive-swat-rim"
     }
    ],
    "nextGame": {
-    "date": "2026-11-29T01:00",
-    "name": "OKC @ MIL"
+    "date": "2026-12-01T00:30",
+    "name": "OKC @ BKN"
    },
    "note": {
-    "date": "Wed Nov 25",
-    "headline": "Gilgeous-Alexander finished with 32 points (13-26 FG, 1-7 3Pt, 5-7 FT), three rebounds, five assists and two blocks over 37 minutes in Wednesday's 113-106 loss to Minnesota.",
-    "story": "Gilgeous-Alexander scored over 30 points for the seventh consecutive game, though his efforts weren't enough to help Oklahoma City avoid a third straight loss. The multi-time MVP is now averaging 32.1 points per contest, the second-best mark of his career. However, Gilgeous-Alexander is recording less than 1.0 steals per game for the first time since the 2020-21 campaign, and he also hasn't been the most consistent shooting the ball."
+    "date": "Sat Nov 28",
+    "headline": "Gilgeous-Alexander recorded 31 points (13-27 FG, 4-7 3Pt, 1-2 FT), one rebound and eight assists across 35 minutes during Saturday's 119-111 loss to Milwaukee.",
+    "story": "With several key rotation players sidelined, including Jalen Williams (leg), Gilgeous-Alexander remains responsible for a significant portion of Oklahoma City's offensive production. Interestingly, he reached the 30-point threshold despite attempting just two free throws, instead generating nearly 40 percent of his scoring from beyond the arc. The absence of defensive production was unusual for the superstar guard, but his combination of scoring volume and playmaking continues to make him an elite fantasy asset. He's now scored at least 30 points in eight games in a row while dishing out at le"
    }
   },
   "shedeur-sanders": {
@@ -3088,13 +3082,13 @@
     }
    ],
    "nextGame": {
-    "date": "2026-11-29T01:00",
-    "name": "IND @ CHI"
+    "date": "2026-12-02T00:00",
+    "name": "IND @ CLE"
    },
    "note": {
     "date": "Sat Nov 28",
     "headline": "The Pacers recalled Haliburton (hamstring) from the G League's Noblesville Boom on Friday, per the NBA G League transaction report.",
-    "story": "Haliburton has spent the last week in the G League getting his practice reps in while recovering from a left hamstring strain that has prevented him from playing since late October. His next evaluation by Pacers medical staff is expected to take place in early November, at which point the team will have a better sense of Haliburton's return timeline. Andrew Nembhard will continue to operate in an expanded role for as long as Haliburton is rehabbing from his injury."
+    "story": "Haliburton has spent the last week in the G League getting his practice reps in while recovering from a left hamstring strain that has prevented him from playing since late October. His next evaluation by Pacers medical staff is expected to take place in early December, at which point the team will have a better sense of Haliburton's return timeline. Andrew Nembhard will continue to operate in an expanded role for as long as Haliburton is rehabbing from his injury."
    }
   },
   "victor-wembanyama": {
@@ -3259,5 +3253,5 @@
   }
  },
  "source": "ESPN public feeds (unofficial)",
- "updated": "2026-11-28T18:15Z"
+ "updated": "2026-11-29T18:43Z"
 }

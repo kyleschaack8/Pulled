@@ -325,6 +325,13 @@
    "draft": "2012: Rd 1, Pk 1 (NO)",
    "espnId": "6583",
    "experience": "15th Season",
+   "injury": {
+    "comment": "Davis (illness) has been ruled out for Saturday's game against Orlando.",
+    "date": "2026-11-29",
+    "returnDate": "2026-11-30",
+    "status": "Day-To-Day",
+    "type": "Illness"
+   },
    "jersey": "23",
    "position": "F",
    "season": [
@@ -370,12 +377,12 @@
      [
       "AST",
       "2.0",
-      "Tied-147th"
+      "Tied-146th"
      ],
      [
       "FG%",
       "53.5",
-      "20th"
+      "18th"
      ]
     ]
    },
@@ -989,8 +996,8 @@
    "espnId": "4432665",
    "experience": "3rd Season",
    "injury": {
-    "comment": "Bowers (ankle) will be listed as questionable for Sunday night's game against the Browns, Adam Hill of the Las Vegas Review-Journal reports.",
-    "date": "2026-11-27",
+    "comment": "Bowers (ankle/quadriceps) remains listed as questionable but is viewed as \"unlikely\" to play Sunday against the Browns, Ian Rapoport of NFL Network reports.",
+    "date": "2026-11-29",
     "returnDate": "2026-11-29",
     "status": "Questionable",
     "type": "Ankle"
@@ -1115,8 +1122,8 @@
    "espnId": "4361741",
    "experience": "5th Season",
    "injury": {
-    "comment": "Head coach Kyle Shanahan said Friday that Purdy (ankle) has been ruled out for Sunday's game versus the Seahawks, Jennifer Lee Chan of NBC Sports Bay Area reports.",
-    "date": "2026-11-27",
+    "comment": "Adam Schefter of ESPN reported on Sunday NFL Countdown that Purdy (ankle) \"is not guaranteed to make it back\" for a Week 13 road matchup with the Giants on Sunday, Dec. 6.",
+    "date": "2026-11-29",
     "returnDate": "2026-12-06",
     "status": "Out",
     "type": "Ankle"
@@ -1394,10 +1401,10 @@
    "espnId": "4432166",
    "experience": "6th Season",
    "injury": {
-    "comment": "Cunningham (knee) is out for Friday's game against the Bucks.",
-    "date": "2026-11-28",
-    "returnDate": "2026-11-29",
-    "status": "Day-To-Day",
+    "comment": "Cunningham (knee) has been ruled out for Sunday's game against Orlando, Eric Vincent of ClutchPoints.com reports.",
+    "date": "2026-11-29",
+    "returnDate": "2026-11-30",
+    "status": "Out",
     "type": "Knee"
    },
    "jersey": "2",
@@ -1435,12 +1442,12 @@
      [
       "PTS",
       "24.2",
-      "17th"
+      "16th"
      ],
      [
       "REB",
       "5.1",
-      "87th"
+      "88th"
      ],
      [
       "AST",
@@ -1450,7 +1457,7 @@
      [
       "FG%",
       "46.7",
-      "66th"
+      "64th"
      ]
     ]
    },
@@ -2419,7 +2426,7 @@
      [
       "FG%",
       "47.8",
-      "50th"
+      "51st"
      ]
     ]
    },
@@ -2605,10 +2612,10 @@
    "espnId": "6606",
    "experience": "15th Season",
    "injury": {
-    "comment": "Lillard (calf) has been ruled out for Friday's game against the Warriors. The veteran guard is dealing with right calf tightness and soreness.",
-    "date": "2026-11-28",
-    "returnDate": "2026-11-29",
-    "status": "Day-To-Day",
+    "comment": "Lillard (calf) is out for Sunday's game against the Pelicans.",
+    "date": "2026-11-29",
+    "returnDate": "2026-12-01",
+    "status": "Out",
     "type": "Calf"
    },
    "jersey": "0",
@@ -2651,17 +2658,17 @@
      [
       "REB",
       "3.2",
-      "Tied-182nd"
+      "Tied-185th"
      ],
      [
       "AST",
       "4.2",
-      "Tied-53rd"
+      "54th"
      ],
      [
       "FG%",
       "39.1",
-      "127th"
+      "126th"
      ]
     ]
    },
@@ -2765,7 +2772,7 @@
      [
       "FG%",
       "46.6",
-      "68th"
+      "66th"
      ]
     ]
    },
@@ -2854,12 +2861,12 @@
      [
       "PTS",
       "25.0",
-      "11th"
+      "10th"
      ],
      [
       "REB",
       "4.6",
-      "Tied-108th"
+      "108th"
      ],
      [
       "AST",
@@ -2869,7 +2876,7 @@
      [
       "FG%",
       "49.5",
-      "39th"
+      "37th"
      ]
     ]
    },
@@ -3100,7 +3107,7 @@
      [
       "PTS",
       "18.1",
-      "47th"
+      "46th"
      ],
      [
       "REB",
@@ -3110,12 +3117,12 @@
      [
       "AST",
       "4.4",
-      "49th"
+      "50th"
      ],
      [
       "FG%",
       "50.7",
-      "32nd"
+      "30th"
      ]
     ]
    },
@@ -3543,7 +3550,7 @@
      [
       "FG%",
       "59.8",
-      "5th"
+      "4th"
      ]
     ]
    },
@@ -3702,9 +3709,9 @@
    "espnId": "4279888",
    "experience": "8th Season",
    "injury": {
-    "comment": "Head coach Micah Nori said Morant met with a doctor in Los Angeles, who gave him a positive outlook on his recovery from the hamstring injury. While Nori declined to update Morant's timetable, he added Morant \"may not be out for as long as we thought,\" Trail Blazers Insider Sean Highkin reports.",
-    "date": "2026-11-08",
-    "returnDate": "2026-12-01",
+    "comment": "Morant (hamstring) is listed as questionable for Sunday's game against New Orleans.",
+    "date": "2026-11-29",
+    "returnDate": "2026-11-29",
     "status": "Out",
     "type": "Hamstring"
    },
@@ -4076,7 +4083,7 @@
      [
       "FG%",
       "42.7",
-      "106th"
+      "104th"
      ]
     ]
    },
@@ -4607,7 +4614,7 @@
      [
       "FG%",
       "42.9",
-      "104th"
+      "102nd"
      ]
     ]
    },
@@ -4819,9 +4826,9 @@
    "experience": "11th Season",
    "injury": {
     "comment": "Embiid (foot) chipped in 14 points (5-14 FG, 1-3 3Pt, 3-4 FT), 11 rebounds, three assists and three steals in 28 minutes during Friday's 111-87 victory over the Pacers.",
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "returnDate": "2026-12-01",
-    "status": "Out",
+    "status": "Day-To-Day",
     "type": "Foot"
    },
    "jersey": "21",
@@ -4859,7 +4866,7 @@
      [
       "PTS",
       "20.0",
-      "37th"
+      "35th"
      ],
      [
       "REB",
@@ -4874,7 +4881,7 @@
      [
       "FG%",
       "39.7",
-      "126th"
+      "123rd"
      ]
     ]
    },
@@ -5668,11 +5675,11 @@
    "career": [
     [
      "PTS",
-     "27.1"
+     "27.0"
     ],
     [
      "REB",
-     "6.9"
+     "6.8"
     ],
     [
      "AST",
@@ -5699,11 +5706,11 @@
    "season": [
     [
      "PTS",
-     "21.5"
+     "21.3"
     ],
     [
      "REB",
-     "5.6"
+     "5.5"
     ],
     [
      "AST",
@@ -5711,11 +5718,11 @@
     ],
     [
      "FG%",
-     "50.8"
+     "50.9"
     ],
     [
      "3P%",
-     "39.7"
+     "40.5"
     ],
     [
      "STL",
@@ -5728,23 +5735,23 @@
     "stats": [
      [
       "PTS",
-      "21.5",
-      "25th"
+      "21.3",
+      "27th"
      ],
      [
       "REB",
-      "5.6",
-      "69th"
+      "5.5",
+      "74th"
      ],
      [
       "AST",
       "3.7",
-      "72nd"
+      "Tied-71st"
      ],
      [
       "FG%",
-      "50.8",
-      "30th"
+      "50.9",
+      "27th"
      ]
     ]
    },
@@ -5950,10 +5957,10 @@
    "espnId": "4432816",
    "experience": "7th Season",
    "injury": {
-    "comment": "Ball (ankle) has been ruled out for Friday's game against the Grizzlies. The guard was previously questionable after spraining his left ankle during Wednesday's win over Oklahoma City.",
-    "date": "2026-11-28",
-    "returnDate": "2026-11-29",
-    "status": "Day-To-Day",
+    "comment": "Ball (ankle) is out for Sunday's game against the Kings.",
+    "date": "2026-11-29",
+    "returnDate": "2026-12-01",
+    "status": "Out",
     "type": "Ankle"
    },
    "jersey": "1",
@@ -6001,12 +6008,12 @@
      [
       "AST",
       "5.7",
-      "25th"
+      "26th"
      ],
      [
       "FG%",
       "40.7",
-      "119th"
+      "117th"
      ]
     ]
    },
@@ -6074,9 +6081,9 @@
    "experience": "24th Season",
    "injury": {
     "comment": "James (back injury management) won't be available for Saturday's game against the Rockets, according to Kris Rhim of ESPN.",
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "returnDate": "2026-12-01",
-    "status": "Out",
+    "status": "Day-To-Day",
     "type": "Back"
    },
    "jersey": "23",
@@ -6129,7 +6136,7 @@
      [
       "FG%",
       "49.3",
-      "43rd"
+      "41st"
      ]
     ]
    },
@@ -6231,7 +6238,7 @@
      [
       "REB",
       "6.6",
-      "Tied-46th"
+      "Tied-45th"
      ],
      [
       "AST",
@@ -6241,7 +6248,7 @@
      [
       "FG%",
       "45.9",
-      "74th"
+      "73rd"
      ]
     ]
    },
@@ -6796,7 +6803,7 @@
      [
       "PTS",
       "24.2",
-      "18th"
+      "17th"
      ],
      [
       "REB",
@@ -6811,7 +6818,7 @@
      [
       "FG%",
       "52.0",
-      "25th"
+      "23rd"
      ]
     ]
    },
@@ -6862,9 +6869,9 @@
    "espnId": "4432573",
    "experience": "5th Season",
    "injury": {
-    "comment": "Banchero is expected to be sidelined for the next four-to-six weeks due to a right high-ankle sprain, Shams Charania of ESPN reports.",
-    "date": "2026-10-24",
-    "returnDate": "2026-11-29",
+    "comment": "Banchero (ankle) has been ruled out for Sunday's game against Detroit.",
+    "date": "2026-11-29",
+    "returnDate": "2026-12-06",
     "status": "Out",
     "type": "Ankle"
    },
@@ -7812,15 +7819,15 @@
    "season": [
     [
      "PTS",
-     "32.1"
+     "32.0"
     ],
     [
      "REB",
-     "4.1"
+     "3.8"
     ],
     [
      "AST",
-     "4.7"
+     "4.8"
     ],
     [
      "FG%",
@@ -7828,11 +7835,11 @@
     ],
     [
      "3P%",
-     "36.1"
+     "37.3"
     ],
     [
      "STL",
-     "0.8"
+     "0.7"
     ]
    ],
    "statsLabel": "Stats",
@@ -7841,23 +7848,23 @@
     "stats": [
      [
       "PTS",
-      "32.1",
+      "32.0",
       "2nd"
      ],
      [
       "REB",
-      "4.1",
-      "Tied-130th"
+      "3.8",
+      "Tied-143rd"
      ],
      [
       "AST",
-      "4.7",
-      "45th"
+      "4.8",
+      "41st"
      ],
      [
       "FG%",
       "48.0",
-      "48th"
+      "49th"
      ]
     ]
    },
@@ -8213,7 +8220,7 @@
      [
       "FG%",
       "50.0",
-      "Tied-34th"
+      "Tied-32nd"
      ]
     ]
    },
@@ -8757,12 +8764,12 @@
      [
       "AST",
       "3.1",
-      "89th"
+      "90th"
      ],
      [
       "FG%",
       "53.4",
-      "22nd"
+      "19th"
      ]
     ]
    },
@@ -9164,12 +9171,12 @@
      [
       "AST",
       "2.8",
-      "Tied-102nd"
+      "Tied-104th"
      ],
      [
       "FG%",
       "59.2",
-      "7th"
+      "6th"
      ]
     ]
    },
@@ -9180,5 +9187,5 @@
   }
  },
  "source": "ESPN public data feeds (unofficial; replace with a licensed provider before launch)",
- "updated": "2026-11-28T18:15Z"
+ "updated": "2026-11-29T18:43Z"
 }
