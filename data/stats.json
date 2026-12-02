@@ -254,11 +254,11 @@
      [
       "INT",
       "6",
-      "Tied-13th"
+      "Tied-12th"
      ],
      [
       "QBR",
-      "45.3",
+      "45.0",
       "25th"
      ]
     ]
@@ -299,7 +299,7 @@
    "career": [
     [
      "PTS",
-     "24.1"
+     "24.0"
     ],
     [
      "REB",
@@ -307,7 +307,7 @@
     ],
     [
      "AST",
-     "2.5"
+     "2.6"
     ],
     [
      "FG%",
@@ -330,7 +330,7 @@
    "season": [
     [
      "PTS",
-     "25.6"
+     "25.3"
     ],
     [
      "REB",
@@ -338,15 +338,15 @@
     ],
     [
      "AST",
-     "2.0"
+     "2.3"
     ],
     [
      "FG%",
-     "53.5"
+     "53.1"
     ],
     [
      "3P%",
-     "35.0"
+     "33.3"
     ],
     [
      "STL",
@@ -359,7 +359,7 @@
     "stats": [
      [
       "PTS",
-      "25.6",
+      "25.3",
       "9th"
      ],
      [
@@ -369,13 +369,13 @@
      ],
      [
       "AST",
-      "2.0",
-      "Tied-145th"
+      "2.3",
+      "Tied-135th"
      ],
      [
       "FG%",
-      "53.5",
-      "18th"
+      "53.1",
+      "21st"
      ]
     ]
    },
@@ -597,7 +597,7 @@
      [
       "AVG",
       "3.4",
-      "42nd"
+      "41st"
      ]
     ]
    },
@@ -693,7 +693,7 @@
      [
       "CAR",
       "212",
-      "5th"
+      "6th"
      ],
      [
       "YDS",
@@ -850,8 +850,8 @@
      ],
      [
       "QBR",
-      "45.9",
-      "24th"
+      "46.1",
+      "23rd"
      ]
     ]
    },
@@ -989,8 +989,8 @@
    "espnId": "4432665",
    "experience": "3rd Season",
    "injury": {
-    "comment": "Following Sunday's 16-13 win over the Browns, coach Klint Kubiak indicated that Bowers -- who was inactive for a second straight game -- is expected to return to action after the Raiders' Week 13 bye, Adam Hill of the Las Vegas Review-Journal reports.",
-    "date": "2026-11-30",
+    "comment": "out",
+    "date": "2026-12-01",
     "returnDate": "2026-12-13",
     "status": "Out",
     "type": "Ankle"
@@ -1073,7 +1073,7 @@
      [
       "AVG",
       "13.5",
-      "30th"
+      "31st"
      ]
     ]
    },
@@ -1118,7 +1118,7 @@
     "comment": "Head coach Kyle Shanahan said Purdy (ankle) \"had a good weekend\" with his rehab, and the team will see how he's feeling Wednesday before determining if he's ready to return to practice, Matt Barrows of The Athletic reports.",
     "date": "2026-11-30",
     "returnDate": "2026-12-06",
-    "status": "Out",
+    "status": "Questionable",
     "type": "Ankle"
    },
    "jersey": "13",
@@ -1218,7 +1218,7 @@
      [
       "INT",
       "5",
-      "Tied-10th"
+      "Tied-9th"
      ],
      [
       "QBR",
@@ -1394,8 +1394,8 @@
    "espnId": "4432166",
    "experience": "6th Season",
    "injury": {
-    "comment": "Cunningham (knee) has been ruled out for Monday's game against Denver.",
-    "date": "2026-11-30",
+    "comment": "Cunningham (knee) is listed as questionable for Wednesday's game versus Memphis.",
+    "date": "2026-12-01",
     "returnDate": "2026-12-02",
     "status": "Out",
     "type": "Knee"
@@ -1450,7 +1450,7 @@
      [
       "FG%",
       "46.7",
-      "62nd"
+      "63rd"
      ]
     ]
    },
@@ -1595,7 +1595,7 @@
      [
       "INT",
       "6",
-      "Tied-13th"
+      "Tied-12th"
      ],
      [
       "QBR",
@@ -1738,7 +1738,7 @@
      [
       "INT",
       "6",
-      "Tied-13th"
+      "Tied-12th"
      ],
      [
       "QBR",
@@ -1854,7 +1854,7 @@
      [
       "AVG",
       "13.1",
-      "40th"
+      "41st"
      ]
     ]
    },
@@ -2080,7 +2080,7 @@
      [
       "TD",
       "11",
-      "Tied-3rd"
+      "Tied-4th"
      ],
      [
       "AVG",
@@ -2359,7 +2359,7 @@
     ],
     [
      "3P%",
-     "30.1"
+     "30.2"
     ],
     [
      "STL",
@@ -2374,27 +2374,27 @@
    "season": [
     [
      "PTS",
-     "24.8"
+     "24.4"
     ],
     [
      "REB",
-     "6.3"
+     "6.4"
     ],
     [
      "AST",
-     "6.8"
+     "6.7"
     ],
     [
      "FG%",
-     "47.8"
+     "47.4"
     ],
     [
      "3P%",
-     "31.8"
+     "31.9"
     ],
     [
      "STL",
-     "1.9"
+     "2.1"
     ]
    ],
    "statsLabel": "Stats",
@@ -2403,23 +2403,23 @@
     "stats": [
      [
       "PTS",
-      "24.8",
-      "12th"
+      "24.4",
+      "15th"
      ],
      [
       "REB",
-      "6.3",
-      "55th"
+      "6.4",
+      "53rd"
      ],
      [
       "AST",
-      "6.8",
-      "13th"
+      "6.7",
+      "15th"
      ],
      [
       "FG%",
-      "47.8",
-      "53rd"
+      "47.4",
+      "57th"
      ]
     ]
    },
@@ -2605,10 +2605,10 @@
    "espnId": "6606",
    "experience": "15th Season",
    "injury": {
-    "comment": "Lillard (calf) is out for Sunday's game against the Pelicans.",
-    "date": "2026-11-30",
-    "returnDate": "2026-12-01",
-    "status": "Day-To-Day",
+    "comment": "Lillard (calf) won't play in Tuesday's game against the Timberwolves.",
+    "date": "2026-12-01",
+    "returnDate": "2026-12-03",
+    "status": "Out",
     "type": "Calf"
    },
    "jersey": "0",
@@ -2646,12 +2646,12 @@
      [
       "PTS",
       "20.9",
-      "32nd"
+      "31st"
      ],
      [
       "REB",
       "3.2",
-      "186th"
+      "188th"
      ],
      [
       "AST",
@@ -2750,22 +2750,22 @@
      [
       "PTS",
       "24.8",
-      "Tied-13th"
+      "13th"
      ],
      [
       "REB",
       "2.8",
-      "Tied-207th"
+      "Tied-208th"
      ],
      [
       "AST",
       "5.2",
-      "36th"
+      "Tied-35th"
      ],
      [
       "FG%",
       "46.6",
-      "65th"
+      "66th"
      ]
     ]
    },
@@ -2854,22 +2854,22 @@
      [
       "PTS",
       "25.1",
-      "10th"
+      "11th"
      ],
      [
       "REB",
       "4.5",
-      "Tied-108th"
+      "Tied-111th"
      ],
      [
       "AST",
       "5.3",
-      "34th"
+      "33rd"
      ],
      [
       "FG%",
       "49.1",
-      "40th"
+      "41st"
      ]
     ]
    },
@@ -3009,7 +3009,7 @@
      [
       "TD",
       "18",
-      "Tied-11th"
+      "12th"
      ],
      [
       "INT",
@@ -3018,7 +3018,7 @@
      ],
      [
       "QBR",
-      "73.4",
+      "73.5",
       "4th"
      ]
     ]
@@ -3065,13 +3065,6 @@
    "draft": "2025: Rd 1, Pk 2 (SA)",
    "espnId": "5037871",
    "experience": "2nd Season",
-   "injury": {
-    "comment": "Harper (hip) has been ruled out for Monday's game against Milwaukee due to left hip external rotator management.",
-    "date": "2026-11-30",
-    "returnDate": "2026-12-02",
-    "status": "Out",
-    "type": "Hip"
-   },
    "jersey": "2",
    "position": "G",
    "season": [
@@ -3112,7 +3105,7 @@
      [
       "REB",
       "5.3",
-      "80th"
+      "81st"
      ],
      [
       "AST",
@@ -3122,7 +3115,7 @@
      [
       "FG%",
       "51.3",
-      "26th"
+      "28th"
      ]
     ]
    },
@@ -3500,13 +3493,6 @@
    "draft": "2013: Rd 1, Pk 15 (MIL)",
    "espnId": "3032977",
    "experience": "14th Season",
-   "injury": {
-    "comment": "Antetokounmpo (lower leg) is listed as questionable for Tuesday's game against Atlanta.",
-    "date": "2026-11-30",
-    "returnDate": "2026-12-01",
-    "status": "Day-To-Day",
-    "type": "Lower Leg"
-   },
    "jersey": "7",
    "position": "F",
    "season": [
@@ -3557,7 +3543,7 @@
      [
       "FG%",
       "59.6",
-      "5th"
+      "6th"
      ]
     ]
    },
@@ -4073,7 +4059,7 @@
      [
       "REB",
       "3.1",
-      "198th"
+      "197th"
      ],
      [
       "AST",
@@ -4083,7 +4069,7 @@
      [
       "FG%",
       "42.9",
-      "103rd"
+      "100th"
      ]
     ]
    },
@@ -4354,7 +4340,7 @@
      [
       "AVG",
       "13.2",
-      "36th"
+      "37th"
      ]
     ]
    },
@@ -4502,7 +4488,7 @@
      [
       "QBR",
       "60.8",
-      "14th"
+      "15th"
      ]
     ]
    },
@@ -4569,7 +4555,7 @@
    "season": [
     [
      "PTS",
-     "26.7"
+     "26.4"
     ],
     [
      "REB",
@@ -4577,19 +4563,19 @@
     ],
     [
      "AST",
-     "6.7"
+     "6.9"
     ],
     [
      "FG%",
-     "42.9"
+     "42.6"
     ],
     [
      "3P%",
-     "32.7"
+     "32.3"
     ],
     [
      "STL",
-     "0.9"
+     "1.0"
     ]
    ],
    "statsLabel": "Stats",
@@ -4598,23 +4584,23 @@
     "stats": [
      [
       "PTS",
-      "26.7",
-      "5th"
+      "26.4",
+      "6th"
      ],
      [
       "REB",
       "6.9",
-      "39th"
+      "38th"
      ],
      [
       "AST",
-      "6.7",
-      "14th"
+      "6.9",
+      "12th"
      ],
      [
       "FG%",
-      "42.9",
-      "102nd"
+      "42.6",
+      "Tied-102nd"
      ]
     ]
    },
@@ -4661,7 +4647,7 @@
    "espnId": "3915511",
    "experience": "7th Season",
    "injury": {
-    "comment": "Coach Zac Taylor said Monday that Burrow (ankle) will probably be \"pretty sore\"following Sunday's 19-9 win over the Saints, and when asked if there's any concern whether the QB will play this weekend in Cleveland, Taylor said not on his end, but he still wants to see how Burrow moves around at practice Wednesday, Kelsey Conway of The Cincinnati Enquirer reports.",
+    "comment": "Coach Zac Taylor said Monday that Burrow (ankle) will probably be \"pretty sore\" following Sunday's 19-9 win over the Saints, and when asked if there's any concern whether the QB will play this weekend in Cleveland, Taylor said not on his end, but he still wants to see how Burrow moves around at practice Wednesday, Kelsey Conway of The Cincinnati Enquirer reports.",
     "date": "2026-11-30",
     "returnDate": "2026-12-06",
     "status": "Questionable",
@@ -4764,11 +4750,11 @@
      [
       "INT",
       "6",
-      "Tied-13th"
+      "Tied-12th"
      ],
      [
       "QBR",
-      "79.1",
+      "79.0",
       "3rd"
      ]
     ]
@@ -4866,17 +4852,17 @@
      [
       "PTS",
       "20.0",
-      "36th"
+      "37th"
      ],
      [
       "REB",
       "9.1",
-      "16th"
+      "15th"
      ],
      [
       "AST",
       "4.1",
-      "59th"
+      "60th"
      ],
      [
       "FG%",
@@ -5288,10 +5274,10 @@
    "espnId": "4038941",
    "experience": "7th Season",
    "injury": {
-    "comment": "out",
+    "comment": "Coach Jim Harbaugh said that Herbert (concussion) remains in concussion protocol as of Monday, Alex Insdorf of Bolt Beat reports.",
     "date": "2026-11-30",
     "returnDate": "2026-12-06",
-    "status": "Out",
+    "status": "Questionable",
     "type": "Concussion"
    },
    "jersey": "10",
@@ -5497,7 +5483,7 @@
      [
       "REC",
       "55",
-      "Tied-16th"
+      "Tied-17th"
      ],
      [
       "YDS",
@@ -5579,8 +5565,8 @@
    "espnId": "6450",
    "experience": "16th Season",
    "injury": {
-    "comment": "Leonard has begun individual on-court workouts following treatment to address swelling in his left knee, and he will be re-evaluated in one week, Marc J. Spears of ESPN.com reports.",
-    "date": "2026-11-24",
+    "comment": "Leonard (knee) is anticipated to be cleared for live contact this week, Blake Murphy of Sportsnet.ca reports.",
+    "date": "2026-12-02",
     "returnDate": "2026-12-07",
     "status": "Out",
     "type": "Knee"
@@ -5706,23 +5692,23 @@
    "season": [
     [
      "PTS",
-     "21.3"
+     "21.0"
     ],
     [
      "REB",
-     "5.5"
+     "5.4"
     ],
     [
      "AST",
-     "3.7"
+     "3.5"
     ],
     [
      "FG%",
-     "50.9"
+     "51.6"
     ],
     [
      "3P%",
-     "40.5"
+     "42.0"
     ],
     [
      "STL",
@@ -5735,23 +5721,23 @@
     "stats": [
      [
       "PTS",
-      "21.3",
-      "29th"
+      "21.0",
+      "30th"
      ],
      [
       "REB",
-      "5.5",
-      "74th"
+      "5.4",
+      "77th"
      ],
      [
       "AST",
-      "3.7",
-      "71st"
+      "3.5",
+      "78th"
      ],
      [
       "FG%",
-      "50.9",
-      "28th"
+      "51.6",
+      "26th"
      ]
     ]
    },
@@ -5798,7 +5784,7 @@
    "espnId": "3916387",
    "experience": "9th Season",
    "injury": {
-    "comment": "GM Eric DeCosta said Monday that Jackson is in the \"early stages\" of his rehab process following right thumb surgery, and that the Ravens will reevaluate the QB's chances of returning this season over the next three weeks, Ryan Mink of the team's official site reports.",
+    "comment": "GM Eric DeCosta said Monday that Jackson is in the \"early stages\" of his rehab process following right thumb surgery, and that the Ravens will evaluate the QB's chances of returning this season over the next three weeks, Ryan Mink of the team's official site reports.",
     "date": "2026-11-30",
     "returnDate": "2026-12-27",
     "status": "Injured Reserve",
@@ -5998,7 +5984,7 @@
      [
       "PTS",
       "17.3",
-      "53rd"
+      "55th"
      ],
      [
       "REB",
@@ -6114,17 +6100,17 @@
      [
       "PTS",
       "17.4",
-      "52nd"
+      "54th"
      ],
      [
       "REB",
       "6.9",
-      "40th"
+      "39th"
      ],
      [
       "AST",
       "6.8",
-      "12th"
+      "13th"
      ],
      [
       "FG%",
@@ -6181,7 +6167,7 @@
     ],
     [
      "3P%",
-     "35.3"
+     "35.2"
     ],
     [
      "STL",
@@ -6196,23 +6182,23 @@
    "season": [
     [
      "PTS",
-     "36.4"
+     "35.8"
     ],
     [
      "REB",
-     "6.6"
+     "6.3"
     ],
     [
      "AST",
-     "7.6"
+     "7.7"
     ],
     [
      "FG%",
-     "46.1"
+     "45.5"
     ],
     [
      "3P%",
-     "35.6"
+     "34.8"
     ],
     [
      "STL",
@@ -6225,23 +6211,23 @@
     "stats": [
      [
       "PTS",
-      "36.4",
+      "35.8",
       "1st"
      ],
      [
       "REB",
-      "6.6",
-      "Tied-45th"
+      "6.3",
+      "56th"
      ],
      [
       "AST",
-      "7.6",
+      "7.7",
       "7th"
      ],
      [
       "FG%",
-      "46.1",
-      "71st"
+      "45.5",
+      "79th"
      ]
     ]
    },
@@ -6347,7 +6333,7 @@
      [
       "TD",
       "3",
-      "Tied-43rd"
+      "Tied-44th"
      ],
      [
       "AVG",
@@ -6766,23 +6752,23 @@
    "season": [
     [
      "PTS",
-     "24.2"
+     "24.4"
     ],
     [
      "REB",
-     "10.7"
+     "11.1"
     ],
     [
      "AST",
-     "9.0"
+     "8.8"
     ],
     [
      "FG%",
-     "52.5"
+     "53.0"
     ],
     [
      "3P%",
-     "31.5"
+     "32.1"
     ],
     [
      "STL",
@@ -6795,23 +6781,23 @@
     "stats": [
      [
       "PTS",
-      "24.2",
-      "18th"
+      "24.4",
+      "16th"
      ],
      [
       "REB",
-      "10.7",
-      "9th"
+      "11.1",
+      "7th"
      ],
      [
       "AST",
-      "9.0",
+      "8.8",
       "2nd"
      ],
      [
       "FG%",
-      "52.5",
-      "23rd"
+      "53.0",
+      "22nd"
      ]
     ]
    },
@@ -7059,7 +7045,7 @@
      [
       "YDS",
       "2,883",
-      "7th"
+      "8th"
      ],
      [
       "TD",
@@ -7741,7 +7727,7 @@
      [
       "AVG",
       "4.2",
-      "21st"
+      "20th"
      ]
     ]
    },
@@ -7816,11 +7802,11 @@
     ],
     [
      "REB",
-     "3.8"
+     "4.0"
     ],
     [
      "AST",
-     "4.8"
+     "4.9"
     ],
     [
      "FG%",
@@ -7828,11 +7814,11 @@
     ],
     [
      "3P%",
-     "37.3"
+     "37.1"
     ],
     [
      "STL",
-     "0.7"
+     "0.8"
     ]
    ],
    "statsLabel": "Stats",
@@ -7846,18 +7832,18 @@
      ],
      [
       "REB",
-      "3.8",
-      "141st"
+      "4.0",
+      "Tied-134th"
      ],
      [
       "AST",
-      "4.8",
-      "41st"
+      "4.9",
+      "Tied-41st"
      ],
      [
       "FG%",
       "48.0",
-      "51st"
+      "53rd"
      ]
     ]
    },
@@ -7999,7 +7985,7 @@
      ],
      [
       "QBR",
-      "37.3",
+      "37.4",
       ""
      ]
     ]
@@ -8239,7 +8225,7 @@
      [
       "FG%",
       "50.0",
-      "33rd"
+      "34th"
      ]
     ]
    },
@@ -8461,7 +8447,7 @@
      [
       "AVG",
       "14.6",
-      "21st"
+      "22nd"
      ]
     ]
    },
@@ -8616,11 +8602,11 @@
    "espnId": "4396993",
    "experience": "7th Season",
    "injury": {
-    "comment": "Haliburton (hamstring) is probable for Tuesday's game against the Cavaliers.",
-    "date": "2026-11-30",
-    "returnDate": "2026-12-01",
+    "comment": "Haliburton said he doesn't expect to play Wednesday against the Hawks, Tony East of Forbes.com reports.",
+    "date": "2026-12-02",
+    "returnDate": "2026-12-02",
     "status": "Out",
-    "type": "Hamstring"
+    "type": "Rest"
    },
    "jersey": "0",
    "position": "G",
@@ -8738,13 +8724,6 @@
    "draft": "2023: Rd 1, Pk 1 (SA)",
    "espnId": "5104157",
    "experience": "4th Season",
-   "injury": {
-    "comment": "Wembanyama (back) has been ruled out for Monday's game against Milwaukee.",
-    "date": "2026-11-30",
-    "returnDate": "2026-12-02",
-    "status": "Out",
-    "type": "Back"
-   },
    "jersey": "1",
    "position": "F",
    "season": [
@@ -8790,12 +8769,12 @@
      [
       "AST",
       "3.1",
-      "91st"
+      "Tied-92nd"
      ],
      [
       "FG%",
       "53.6",
-      "17th"
+      "18th"
      ]
     ]
    },
@@ -9126,11 +9105,11 @@
    "career": [
     [
      "PTS",
-     "23.7"
+     "23.8"
     ],
     [
      "REB",
-     "6.3"
+     "6.4"
     ],
     [
      "AST",
@@ -9142,7 +9121,7 @@
     ],
     [
      "3P%",
-     "33.3"
+     "34.5"
     ],
     [
      "STL",
@@ -9157,23 +9136,23 @@
    "season": [
     [
      "PTS",
-     "22.1"
+     "22.7"
     ],
     [
      "REB",
-     "5.4"
+     "5.8"
     ],
     [
      "AST",
-     "2.8"
+     "2.9"
     ],
     [
      "FG%",
-     "59.2"
+     "60.2"
     ],
     [
      "3P%",
-     "40.0"
+     "47.1"
     ],
     [
      "STL",
@@ -9186,23 +9165,23 @@
     "stats": [
      [
       "PTS",
-      "22.1",
-      "23rd"
+      "22.7",
+      "21st"
      ],
      [
       "REB",
-      "5.4",
-      "75th"
+      "5.8",
+      "66th"
      ],
      [
       "AST",
-      "2.8",
-      "106th"
+      "2.9",
+      "Tied-99th"
      ],
      [
       "FG%",
-      "59.2",
-      "6th"
+      "60.2",
+      "5th"
      ]
     ]
    },
@@ -9213,5 +9192,5 @@
   }
  },
  "source": "ESPN public data feeds (unofficial; replace with a licensed provider before launch)",
- "updated": "2026-11-30T23:26Z"
+ "updated": "2026-12-02T08:02Z"
 }
