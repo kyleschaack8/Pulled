@@ -370,12 +370,12 @@
      [
       "AST",
       "2.3",
-      "Tied-135th"
+      "130th"
      ],
      [
       "FG%",
       "53.1",
-      "21st"
+      "19th"
      ]
     ]
    },
@@ -1115,8 +1115,8 @@
    "espnId": "4361741",
    "experience": "5th Season",
    "injury": {
-    "comment": "Head coach Kyle Shanahan said Purdy (ankle) \"had a good weekend\" with his rehab, and the team will see how he's feeling Wednesday before determining if he's ready to return to practice, Matt Barrows of The Athletic reports.",
-    "date": "2026-11-30",
+    "comment": "Purdy (ankle) will take part in Wednesday's practice in a limited capacity, Matt Maiocco of NBC Sports Bay Area reports.",
+    "date": "2026-12-02",
     "returnDate": "2026-12-06",
     "status": "Questionable",
     "type": "Ankle"
@@ -1394,9 +1394,9 @@
    "espnId": "4432166",
    "experience": "6th Season",
    "injury": {
-    "comment": "Cunningham (knee) is listed as questionable for Wednesday's game versus Memphis.",
-    "date": "2026-12-01",
-    "returnDate": "2026-12-02",
+    "comment": "Cunningham (knee) is listed as out for Wednesday's game versus Memphis.",
+    "date": "2026-12-02",
+    "returnDate": "2026-12-05",
     "status": "Out",
     "type": "Knee"
    },
@@ -1435,12 +1435,12 @@
      [
       "PTS",
       "24.2",
-      "17th"
+      "16th"
      ],
      [
       "REB",
       "5.1",
-      "89th"
+      "82nd"
      ],
      [
       "AST",
@@ -1450,7 +1450,7 @@
      [
       "FG%",
       "46.7",
-      "63rd"
+      "65th"
      ]
     ]
    },
@@ -1491,13 +1491,6 @@
    "draft": "2024: Rd 1, Pk 1 (CHI)",
    "espnId": "4431611",
    "experience": "3rd Season",
-   "injury": {
-    "comment": "Williams said after Thursday's 39-35 win in Detroit that he's \"fine\" and likely just has \"a bruise on his abdomen,\" Jason Lieser of the Chicago Sun-Times reports.",
-    "date": "2026-11-26",
-    "returnDate": "2026-12-06",
-    "status": "Questionable",
-    "type": "Abdomen"
-   },
    "jersey": "18",
    "last5": [
     [
@@ -2355,11 +2348,11 @@
     ],
     [
      "FG%",
-     "47.0"
+     "46.9"
     ],
     [
      "3P%",
-     "30.2"
+     "30.1"
     ],
     [
      "STL",
@@ -2374,27 +2367,27 @@
    "season": [
     [
      "PTS",
-     "24.4"
+     "24.6"
     ],
     [
      "REB",
-     "6.4"
+     "6.5"
     ],
     [
      "AST",
-     "6.7"
+     "6.9"
     ],
     [
      "FG%",
-     "47.4"
+     "47.0"
     ],
     [
      "3P%",
-     "31.9"
+     "31.6"
     ],
     [
      "STL",
-     "2.1"
+     "2.2"
     ]
    ],
    "statsLabel": "Stats",
@@ -2403,23 +2396,23 @@
     "stats": [
      [
       "PTS",
-      "24.4",
-      "15th"
+      "24.6",
+      "Tied-13th"
      ],
      [
       "REB",
-      "6.4",
-      "53rd"
+      "6.5",
+      "49th"
      ],
      [
       "AST",
-      "6.7",
-      "15th"
+      "6.9",
+      "13th"
      ],
      [
       "FG%",
-      "47.4",
-      "57th"
+      "47.0",
+      "61st"
      ]
     ]
    },
@@ -2605,9 +2598,9 @@
    "espnId": "6606",
    "experience": "15th Season",
    "injury": {
-    "comment": "Lillard (calf) won't play in Tuesday's game against the Timberwolves.",
-    "date": "2026-12-01",
-    "returnDate": "2026-12-03",
+    "comment": "Lillard (calf) is listed as out for Thursday's game against Utah.",
+    "date": "2026-12-03",
+    "returnDate": "2026-12-05",
     "status": "Out",
     "type": "Calf"
    },
@@ -2646,22 +2639,22 @@
      [
       "PTS",
       "20.9",
-      "31st"
+      "29th"
      ],
      [
       "REB",
       "3.2",
-      "188th"
+      "183rd"
      ],
      [
       "AST",
       "4.2",
-      "56th"
+      "55th"
      ],
      [
       "FG%",
       "39.1",
-      "125th"
+      "128th"
      ]
     ]
    },
@@ -2720,11 +2713,11 @@
    "season": [
     [
      "PTS",
-     "24.8"
+     "24.5"
     ],
     [
      "REB",
-     "2.8"
+     "2.9"
     ],
     [
      "AST",
@@ -2732,15 +2725,15 @@
     ],
     [
      "FG%",
-     "46.6"
+     "46.2"
     ],
     [
      "3P%",
-     "34.8"
+     "34.4"
     ],
     [
      "STL",
-     "1.2"
+     "1.1"
     ]
    ],
    "statsLabel": "Stats",
@@ -2749,23 +2742,23 @@
     "stats": [
      [
       "PTS",
-      "24.8",
-      "13th"
+      "24.5",
+      "15th"
      ],
      [
       "REB",
-      "2.8",
-      "Tied-208th"
+      "2.9",
+      "204th"
      ],
      [
       "AST",
       "5.2",
-      "Tied-35th"
+      "37th"
      ],
      [
       "FG%",
-      "46.6",
-      "66th"
+      "46.2",
+      "73rd"
      ]
     ]
    },
@@ -2824,23 +2817,23 @@
    "season": [
     [
      "PTS",
-     "25.1"
+     "25.2"
     ],
     [
      "REB",
-     "4.5"
+     "4.4"
     ],
     [
      "AST",
-     "5.3"
+     "5.2"
     ],
     [
      "FG%",
-     "49.1"
+     "48.8"
     ],
     [
      "3P%",
-     "34.6"
+     "33.8"
     ],
     [
      "STL",
@@ -2853,23 +2846,23 @@
     "stats": [
      [
       "PTS",
-      "25.1",
-      "11th"
+      "25.2",
+      "10th"
      ],
      [
       "REB",
-      "4.5",
-      "Tied-111th"
+      "4.4",
+      "114th"
      ],
      [
       "AST",
-      "5.3",
-      "33rd"
+      "5.2",
+      "Tied-35th"
      ],
      [
       "FG%",
-      "49.1",
-      "41st"
+      "48.8",
+      "47th"
      ]
     ]
    },
@@ -3039,7 +3032,7 @@
    "career": [
     [
      "PTS",
-     "13.1"
+     "13.3"
     ],
     [
      "REB",
@@ -3051,11 +3044,11 @@
     ],
     [
      "FG%",
-     "50.7"
+     "51.0"
     ],
     [
      "3P%",
-     "34.2"
+     "33.6"
     ],
     [
      "STL",
@@ -3070,11 +3063,11 @@
    "season": [
     [
      "PTS",
-     "18.3"
+     "19.0"
     ],
     [
      "REB",
-     "5.3"
+     "5.2"
     ],
     [
      "AST",
@@ -3082,15 +3075,15 @@
     ],
     [
      "FG%",
-     "51.3"
+     "52.5"
     ],
     [
      "3P%",
-     "33.9"
+     "31.7"
     ],
     [
      "STL",
-     "0.9"
+     "0.8"
     ]
    ],
    "statsLabel": "Stats",
@@ -3099,23 +3092,23 @@
     "stats": [
      [
       "PTS",
-      "18.3",
-      "46th"
+      "19.0",
+      "40th"
      ],
      [
       "REB",
-      "5.3",
-      "81st"
+      "5.2",
+      "79th"
      ],
      [
       "AST",
       "4.5",
-      "46th"
+      "49th"
      ],
      [
       "FG%",
-      "51.3",
-      "28th"
+      "52.5",
+      "23rd"
      ]
     ]
    },
@@ -3483,7 +3476,7 @@
     ],
     [
      "3P%",
-     "28.4"
+     "28.5"
     ],
     [
      "STL",
@@ -3498,11 +3491,11 @@
    "season": [
     [
      "PTS",
-     "28.5"
+     "28.4"
     ],
     [
      "REB",
-     "13.1"
+     "12.8"
     ],
     [
      "AST",
@@ -3510,11 +3503,11 @@
     ],
     [
      "FG%",
-     "59.6"
+     "60.2"
     ],
     [
      "3P%",
-     "21.1"
+     "25.0"
     ],
     [
      "STL",
@@ -3527,22 +3520,22 @@
     "stats": [
      [
       "PTS",
-      "28.5",
+      "28.4",
       "4th"
      ],
      [
       "REB",
-      "13.1",
+      "12.8",
       "3rd"
      ],
      [
       "AST",
       "5.2",
-      "37th"
+      "38th"
      ],
      [
       "FG%",
-      "59.6",
+      "60.2",
       "6th"
      ]
     ]
@@ -3687,11 +3680,11 @@
     ],
     [
      "FG%",
-     "46.7"
+     "46.6"
     ],
     [
      "3P%",
-     "31.3"
+     "31.2"
     ],
     [
      "STL",
@@ -3706,27 +3699,27 @@
    "season": [
     [
      "PTS",
-     "17.4"
+     "16.5"
     ],
     [
      "REB",
-     "2.6"
+     "2.8"
     ],
     [
      "AST",
-     "6.4"
+     "5.8"
     ],
     [
      "FG%",
-     "53.8"
+     "49.4"
     ],
     [
      "3P%",
-     "40.0"
+     "37.5"
     ],
     [
      "STL",
-     "1.0"
+     "0.8"
     ]
    ],
    "statsLabel": "Stats",
@@ -3735,22 +3728,22 @@
     "stats": [
      [
       "PTS",
-      "17.4",
+      "16.5",
       ""
      ],
      [
       "REB",
-      "2.6",
+      "2.8",
       ""
      ],
      [
       "AST",
-      "6.4",
+      "5.8",
       ""
      ],
      [
       "FG%",
-      "53.8",
+      "49.4",
       ""
      ]
     ]
@@ -4009,7 +4002,7 @@
     ],
     [
      "3P%",
-     "38.5"
+     "38.4"
     ],
     [
      "STL",
@@ -4024,7 +4017,7 @@
    "season": [
     [
      "PTS",
-     "25.9"
+     "25.3"
     ],
     [
      "REB",
@@ -4032,19 +4025,19 @@
     ],
     [
      "AST",
-     "5.9"
+     "6.0"
     ],
     [
      "FG%",
-     "42.9"
+     "42.5"
     ],
     [
      "3P%",
-     "37.8"
+     "37.2"
     ],
     [
      "STL",
-     "0.9"
+     "0.8"
     ]
    ],
    "statsLabel": "Stats",
@@ -4053,22 +4046,22 @@
     "stats": [
      [
       "PTS",
-      "25.9",
+      "25.3",
       "8th"
      ],
      [
       "REB",
       "3.1",
-      "197th"
+      "190th"
      ],
      [
       "AST",
-      "5.9",
-      "22nd"
+      "6.0",
+      "21st"
      ],
      [
       "FG%",
-      "42.9",
+      "42.5",
       "100th"
      ]
     ]
@@ -4540,7 +4533,7 @@
     ],
     [
      "3P%",
-     "36.7"
+     "36.6"
     ],
     [
      "STL",
@@ -4555,11 +4548,11 @@
    "season": [
     [
      "PTS",
-     "26.4"
+     "26.0"
     ],
     [
      "REB",
-     "6.9"
+     "7.2"
     ],
     [
      "AST",
@@ -4567,11 +4560,11 @@
     ],
     [
      "FG%",
-     "42.6"
+     "42.0"
     ],
     [
      "3P%",
-     "32.3"
+     "31.1"
     ],
     [
      "STL",
@@ -4584,13 +4577,13 @@
     "stats": [
      [
       "PTS",
-      "26.4",
-      "6th"
+      "26.0",
+      "7th"
      ],
      [
       "REB",
-      "6.9",
-      "38th"
+      "7.2",
+      "Tied-31st"
      ],
      [
       "AST",
@@ -4599,8 +4592,8 @@
      ],
      [
       "FG%",
-      "42.6",
-      "Tied-102nd"
+      "42.0",
+      "105th"
      ]
     ]
    },
@@ -4647,8 +4640,8 @@
    "espnId": "3915511",
    "experience": "7th Season",
    "injury": {
-    "comment": "Coach Zac Taylor said Monday that Burrow (ankle) will probably be \"pretty sore\" following Sunday's 19-9 win over the Saints, and when asked if there's any concern whether the QB will play this weekend in Cleveland, Taylor said not on his end, but he still wants to see how Burrow moves around at practice Wednesday, Kelsey Conway of The Cincinnati Enquirer reports.",
-    "date": "2026-11-30",
+    "comment": "Burrow (ankle) was listed as a limited participant on Wednesday's practice report, Ben Baby of ESPN.com reports.",
+    "date": "2026-12-02",
     "returnDate": "2026-12-06",
     "status": "Questionable",
     "type": "Ankle"
@@ -4803,7 +4796,7 @@
     ],
     [
      "FG%",
-     "49.8"
+     "49.7"
     ],
     [
      "3P%",
@@ -4817,28 +4810,35 @@
    "draft": "2014: Rd 1, Pk 3 (PHI)",
    "espnId": "3059318",
    "experience": "11th Season",
+   "injury": {
+    "comment": "Embiid (foot) is listed as out for Wednesday's game versus Denver.",
+    "date": "2026-12-03",
+    "returnDate": "2026-12-04",
+    "status": "Day-To-Day",
+    "type": "Foot"
+   },
    "jersey": "21",
    "position": "C",
    "season": [
     [
      "PTS",
-     "20.0"
+     "19.6"
     ],
     [
      "REB",
-     "9.1"
+     "9.2"
     ],
     [
      "AST",
-     "4.1"
+     "4.4"
     ],
     [
      "FG%",
-     "39.7"
+     "39.3"
     ],
     [
      "3P%",
-     "15.6"
+     "14.9"
     ],
     [
      "STL",
@@ -4851,23 +4851,23 @@
     "stats": [
      [
       "PTS",
-      "20.0",
-      "37th"
+      "19.6",
+      ""
      ],
      [
       "REB",
-      "9.1",
-      "15th"
+      "9.2",
+      ""
      ],
      [
       "AST",
-      "4.1",
-      "60th"
+      "4.4",
+      ""
      ],
      [
       "FG%",
-      "39.7",
-      "122nd"
+      "39.3",
+      "127th"
      ]
     ]
    },
@@ -5274,8 +5274,8 @@
    "espnId": "4038941",
    "experience": "7th Season",
    "injury": {
-    "comment": "Coach Jim Harbaugh said that Herbert (concussion) remains in concussion protocol as of Monday, Alex Insdorf of Bolt Beat reports.",
-    "date": "2026-11-30",
+    "comment": "Herbert (concussion) was listed as a limited participant in Wednesday's practice.",
+    "date": "2026-12-02",
     "returnDate": "2026-12-06",
     "status": "Questionable",
     "type": "Concussion"
@@ -5700,15 +5700,15 @@
     ],
     [
      "AST",
-     "3.5"
+     "3.8"
     ],
     [
      "FG%",
-     "51.6"
+     "52.3"
     ],
     [
      "3P%",
-     "42.0"
+     "42.5"
     ],
     [
      "STL",
@@ -5722,22 +5722,22 @@
      [
       "PTS",
       "21.0",
-      "30th"
+      "28th"
      ],
      [
       "REB",
       "5.4",
-      "77th"
+      "74th"
      ],
      [
       "AST",
-      "3.5",
-      "78th"
+      "3.8",
+      "Tied-64th"
      ],
      [
       "FG%",
-      "51.6",
-      "26th"
+      "52.3",
+      "24th"
      ]
     ]
    },
@@ -5943,9 +5943,9 @@
    "espnId": "4432816",
    "experience": "7th Season",
    "injury": {
-    "comment": "Ball (ankle) is out for Tuesday's game against Portland.",
-    "date": "2026-11-30",
-    "returnDate": "2026-12-02",
+    "comment": "Head coach Chris Finch said Ball (ankle) won't play in Wednesday's game against the Clippers, Charlie Walton of ZoneCoverage.com reports.",
+    "date": "2026-12-02",
+    "returnDate": "2026-12-06",
     "status": "Out",
     "type": "Ankle"
    },
@@ -5984,12 +5984,12 @@
      [
       "PTS",
       "17.3",
-      "55th"
+      "51st"
      ],
      [
       "REB",
       "4.4",
-      "119th"
+      "Tied-112th"
      ],
      [
       "AST",
@@ -6065,12 +6065,19 @@
    "draft": "2003: Rd 1, Pk 1 (CLE)",
    "espnId": "1966",
    "experience": "24th Season",
+   "injury": {
+    "comment": "James (back) won't play in Wednesday's game against the Nuggets, Adam Aaronson of PhillyVoice.com reports.",
+    "date": "2026-12-03",
+    "returnDate": "2026-12-04",
+    "status": "Day-To-Day",
+    "type": "Back"
+   },
    "jersey": "23",
    "position": "F",
    "season": [
     [
      "PTS",
-     "17.4"
+     "17.5"
     ],
     [
      "REB",
@@ -6082,11 +6089,11 @@
     ],
     [
      "FG%",
-     "49.3"
+     "50.7"
     ],
     [
      "3P%",
-     "33.3"
+     "34.8"
     ],
     [
      "STL",
@@ -6099,23 +6106,23 @@
     "stats": [
      [
       "PTS",
-      "17.4",
-      "54th"
+      "17.5",
+      "50th"
      ],
      [
       "REB",
       "6.9",
-      "39th"
+      "38th"
      ],
      [
       "AST",
       "6.8",
-      "13th"
+      "14th"
      ],
      [
       "FG%",
-      "49.3",
-      "39th"
+      "50.7",
+      "31st"
      ]
     ]
    },
@@ -6182,27 +6189,27 @@
    "season": [
     [
      "PTS",
-     "35.8"
+     "36.3"
     ],
     [
      "REB",
-     "6.3"
+     "6.6"
     ],
     [
      "AST",
-     "7.7"
+     "7.9"
     ],
     [
      "FG%",
-     "45.5"
+     "45.8"
     ],
     [
      "3P%",
-     "34.8"
+     "35.4"
     ],
     [
      "STL",
-     "1.8"
+     "2.0"
     ]
    ],
    "statsLabel": "Stats",
@@ -6211,22 +6218,22 @@
     "stats": [
      [
       "PTS",
-      "35.8",
+      "36.3",
       "1st"
      ],
      [
       "REB",
-      "6.3",
-      "56th"
+      "6.6",
+      "Tied-44th"
      ],
      [
       "AST",
-      "7.7",
-      "7th"
+      "7.9",
+      "Tied-6th"
      ],
      [
       "FG%",
-      "45.5",
+      "45.8",
       "79th"
      ]
     ]
@@ -6260,6 +6267,13 @@
    "draft": "2024: Rd 1, Pk 6 (NYG)",
    "espnId": "4595348",
    "experience": "3rd Season",
+   "injury": {
+    "comment": "Nabers was not spotted at Wednesday's practice, Dan Duggan of The Athletic reports.",
+    "date": "2026-12-02",
+    "returnDate": "2026-12-06",
+    "status": "Questionable",
+    "type": "Heel"
+   },
    "jersey": "1",
    "last5": [
     [
@@ -6371,6 +6385,13 @@
    "draft": "2024: Rd 1, Pk 4 (ARI)",
    "espnId": "4432708",
    "experience": "3rd Season",
+   "injury": {
+    "comment": "Harrison (hamstring) was listed as a limited participant in Wednesday's practice.",
+    "date": "2026-12-02",
+    "returnDate": "2026-12-06",
+    "status": "Questionable",
+    "type": "Hamstring"
+   },
    "jersey": "18",
    "last5": [
     [
@@ -6752,15 +6773,15 @@
    "season": [
     [
      "PTS",
-     "24.4"
+     "24.1"
     ],
     [
      "REB",
-     "11.1"
+     "11.2"
     ],
     [
      "AST",
-     "8.8"
+     "8.9"
     ],
     [
      "FG%",
@@ -6768,7 +6789,7 @@
     ],
     [
      "3P%",
-     "32.1"
+     "32.9"
     ],
     [
      "STL",
@@ -6781,23 +6802,23 @@
     "stats": [
      [
       "PTS",
-      "24.4",
-      "16th"
+      "24.1",
+      "17th"
      ],
      [
       "REB",
-      "11.1",
-      "7th"
+      "11.2",
+      "6th"
      ],
      [
       "AST",
-      "8.8",
+      "8.9",
       "2nd"
      ],
      [
       "FG%",
       "53.0",
-      "22nd"
+      "20th"
      ]
     ]
    },
@@ -7643,8 +7664,8 @@
    "espnId": "3929630",
    "experience": "9th Season",
    "injury": {
-    "comment": "Barkley suffered a stinger during Thursday's game in Dallas.",
-    "date": "2026-11-26",
+    "comment": "Barkley (neck) was listed as a limited participant on Wednesday's injury report.",
+    "date": "2026-12-02",
     "returnDate": "2026-12-06",
     "status": "Questionable",
     "type": "Neck"
@@ -7767,7 +7788,7 @@
    "career": [
     [
      "PTS",
-     "25.5"
+     "25.6"
     ],
     [
      "REB",
@@ -7802,23 +7823,23 @@
     ],
     [
      "REB",
-     "4.0"
+     "4.1"
     ],
     [
      "AST",
-     "4.9"
+     "5.0"
     ],
     [
      "FG%",
-     "48.0"
+     "47.4"
     ],
     [
      "3P%",
-     "37.1"
+     "37.0"
     ],
     [
      "STL",
-     "0.8"
+     "0.9"
     ]
    ],
    "statsLabel": "Stats",
@@ -7832,18 +7853,18 @@
      ],
      [
       "REB",
-      "4.0",
-      "Tied-134th"
+      "4.1",
+      "Tied-121st"
      ],
      [
       "AST",
-      "4.9",
-      "Tied-41st"
+      "5.0",
+      "39th"
      ],
      [
       "FG%",
-      "48.0",
-      "53rd"
+      "47.4",
+      "58th"
      ]
     ]
    },
@@ -8225,7 +8246,7 @@
      [
       "FG%",
       "50.0",
-      "34th"
+      "Tied-36th"
      ]
     ]
    },
@@ -8583,7 +8604,7 @@
     ],
     [
      "AST",
-     "8.9"
+     "8.8"
     ],
     [
      "FG%",
@@ -8602,38 +8623,38 @@
    "espnId": "4396993",
    "experience": "7th Season",
    "injury": {
-    "comment": "Haliburton said he doesn't expect to play Wednesday against the Hawks, Tony East of Forbes.com reports.",
+    "comment": "Haliburton (hamstring injury management) has been ruled out for Wednesday's game against the Hawks.",
     "date": "2026-12-02",
-    "returnDate": "2026-12-02",
+    "returnDate": "2026-12-07",
     "status": "Out",
-    "type": "Rest"
+    "type": "Hamstring"
    },
    "jersey": "0",
    "position": "G",
    "season": [
     [
      "PTS",
-     "21.8"
+     "19.8"
     ],
     [
      "REB",
-     "4.5"
+     "4.0"
     ],
     [
      "AST",
-     "9.5"
+     "8.8"
     ],
     [
      "FG%",
-     "51.6"
+     "50.7"
     ],
     [
      "3P%",
-     "37.0"
+     "38.7"
     ],
     [
      "STL",
-     "1.3"
+     "1.0"
     ]
    ],
    "statsLabel": "Stats",
@@ -8642,22 +8663,22 @@
     "stats": [
      [
       "PTS",
-      "21.8",
+      "19.8",
       ""
      ],
      [
       "REB",
-      "4.5",
+      "4.0",
       ""
      ],
      [
       "AST",
-      "9.5",
+      "8.8",
       ""
      ],
      [
       "FG%",
-      "51.6",
+      "50.7",
       ""
      ]
     ]
@@ -8710,11 +8731,11 @@
     ],
     [
      "FG%",
-     "49.0"
+     "49.1"
     ],
     [
      "3P%",
-     "33.9"
+     "34.0"
     ],
     [
      "STL",
@@ -8729,23 +8750,23 @@
    "season": [
     [
      "PTS",
-     "30.9"
+     "31.0"
     ],
     [
      "REB",
-     "12.6"
+     "12.5"
     ],
     [
      "AST",
-     "3.1"
+     "3.2"
     ],
     [
      "FG%",
-     "53.6"
+     "53.8"
     ],
     [
      "3P%",
-     "31.5"
+     "32.6"
     ],
     [
      "STL",
@@ -8758,23 +8779,23 @@
     "stats": [
      [
       "PTS",
-      "30.9",
+      "31.0",
       "3rd"
      ],
      [
       "REB",
-      "12.6",
+      "12.5",
       "4th"
      ],
      [
       "AST",
-      "3.1",
-      "Tied-92nd"
+      "3.2",
+      "Tied-83rd"
      ],
      [
       "FG%",
-      "53.6",
-      "18th"
+      "53.8",
+      "16th"
      ]
     ]
    },
@@ -9117,11 +9138,11 @@
     ],
     [
      "FG%",
-     "59.1"
+     "59.2"
     ],
     [
      "3P%",
-     "34.5"
+     "34.2"
     ],
     [
      "STL",
@@ -9136,7 +9157,7 @@
    "season": [
     [
      "PTS",
-     "22.7"
+     "22.5"
     ],
     [
      "REB",
@@ -9144,15 +9165,15 @@
     ],
     [
      "AST",
-     "2.9"
+     "3.0"
     ],
     [
      "FG%",
-     "60.2"
+     "60.5"
     ],
     [
      "3P%",
-     "47.1"
+     "44.4"
     ],
     [
      "STL",
@@ -9165,22 +9186,22 @@
     "stats": [
      [
       "PTS",
-      "22.7",
+      "22.5",
       "21st"
      ],
      [
       "REB",
       "5.8",
-      "66th"
+      "65th"
      ],
      [
       "AST",
-      "2.9",
-      "Tied-99th"
+      "3.0",
+      "Tied-91st"
      ],
      [
       "FG%",
-      "60.2",
+      "60.5",
       "5th"
      ]
     ]
@@ -9192,5 +9213,5 @@
   }
  },
  "source": "ESPN public data feeds (unofficial; replace with a licensed provider before launch)",
- "updated": "2026-12-02T08:02Z"
+ "updated": "2026-12-03T12:40Z"
 }
