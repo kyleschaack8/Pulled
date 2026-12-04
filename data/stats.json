@@ -254,7 +254,7 @@
      [
       "INT",
       "6",
-      "Tied-12th"
+      "Tied-11th"
      ],
      [
       "QBR",
@@ -330,23 +330,23 @@
    "season": [
     [
      "PTS",
-     "25.3"
+     "24.9"
     ],
     [
      "REB",
-     "10.1"
+     "10.3"
     ],
     [
      "AST",
-     "2.3"
+     "2.4"
     ],
     [
      "FG%",
-     "53.1"
+     "52.6"
     ],
     [
      "3P%",
-     "33.3"
+     "32.6"
     ],
     [
      "STL",
@@ -359,23 +359,23 @@
     "stats": [
      [
       "PTS",
-      "25.3",
-      "9th"
+      "24.9",
+      "12th"
      ],
      [
       "REB",
-      "10.1",
-      "11th"
+      "10.3",
+      "10th"
      ],
      [
       "AST",
-      "2.3",
-      "130th"
+      "2.4",
+      "125th"
      ],
      [
       "FG%",
-      "53.1",
-      "19th"
+      "52.6",
+      "22nd"
      ]
     ]
    },
@@ -582,7 +582,7 @@
      [
       "CAR",
       "149",
-      "18th"
+      "19th"
      ],
      [
       "YDS",
@@ -703,7 +703,7 @@
      [
       "TD",
       "7",
-      "Tied-11th"
+      "Tied-12th"
      ],
      [
       "AVG",
@@ -850,8 +850,8 @@
      ],
      [
       "QBR",
-      "46.1",
-      "23rd"
+      "46.0",
+      "24th"
      ]
     ]
    },
@@ -1115,8 +1115,8 @@
    "espnId": "4361741",
    "experience": "5th Season",
    "injury": {
-    "comment": "Purdy (ankle) will take part in Wednesday's practice in a limited capacity, Matt Maiocco of NBC Sports Bay Area reports.",
-    "date": "2026-12-02",
+    "comment": "Purdy (ankle) was listed as a limited participant in Thursday's practice, Eric Branch of the San Francisco Chronicle reports.",
+    "date": "2026-12-03",
     "returnDate": "2026-12-06",
     "status": "Questionable",
     "type": "Ankle"
@@ -1218,7 +1218,7 @@
      [
       "INT",
       "5",
-      "Tied-9th"
+      "Tied-8th"
      ],
      [
       "QBR",
@@ -1440,7 +1440,7 @@
      [
       "REB",
       "5.1",
-      "82nd"
+      "81st"
      ],
      [
       "AST",
@@ -1450,7 +1450,7 @@
      [
       "FG%",
       "46.7",
-      "65th"
+      "63rd"
      ]
     ]
    },
@@ -1588,7 +1588,7 @@
      [
       "INT",
       "6",
-      "Tied-12th"
+      "Tied-11th"
      ],
      [
       "QBR",
@@ -1731,7 +1731,7 @@
      [
       "INT",
       "6",
-      "Tied-12th"
+      "Tied-11th"
      ],
      [
       "QBR",
@@ -1847,7 +1847,7 @@
      [
       "AVG",
       "13.1",
-      "41st"
+      "40th"
      ]
     ]
    },
@@ -2063,7 +2063,7 @@
      [
       "CAR",
       "140",
-      "21st"
+      "22nd"
      ],
      [
       "YDS",
@@ -2211,7 +2211,7 @@
      [
       "YDS",
       "3,002",
-      "5th"
+      "6th"
      ],
      [
       "TD",
@@ -2402,7 +2402,7 @@
      [
       "REB",
       "6.5",
-      "49th"
+      "48th"
      ],
      [
       "AST",
@@ -2412,7 +2412,7 @@
      [
       "FG%",
       "47.0",
-      "61st"
+      "62nd"
      ]
     ]
    },
@@ -2748,17 +2748,17 @@
      [
       "REB",
       "2.9",
-      "204th"
+      "202nd"
      ],
      [
       "AST",
       "5.2",
-      "37th"
+      "36th"
      ],
      [
       "FG%",
       "46.2",
-      "73rd"
+      "72nd"
      ]
     ]
    },
@@ -2817,7 +2817,7 @@
    "season": [
     [
      "PTS",
-     "25.2"
+     "25.0"
     ],
     [
      "REB",
@@ -2825,11 +2825,11 @@
     ],
     [
      "AST",
-     "5.2"
+     "5.1"
     ],
     [
      "FG%",
-     "48.8"
+     "48.5"
     ],
     [
      "3P%",
@@ -2846,23 +2846,23 @@
     "stats": [
      [
       "PTS",
-      "25.2",
-      "10th"
+      "25.0",
+      "Tied-10th"
      ],
      [
       "REB",
       "4.4",
-      "114th"
+      "Tied-108th"
      ],
      [
       "AST",
-      "5.2",
-      "Tied-35th"
+      "5.1",
+      "37th"
      ],
      [
       "FG%",
-      "48.8",
-      "47th"
+      "48.5",
+      "50th"
      ]
     ]
    },
@@ -3093,17 +3093,17 @@
      [
       "PTS",
       "19.0",
-      "40th"
+      "Tied-40th"
      ],
      [
       "REB",
       "5.2",
-      "79th"
+      "78th"
      ],
      [
       "AST",
       "4.5",
-      "49th"
+      "Tied-48th"
      ],
      [
       "FG%",
@@ -3460,7 +3460,7 @@
    "career": [
     [
      "PTS",
-     "24.1"
+     "24.2"
     ],
     [
      "REB",
@@ -3491,23 +3491,23 @@
    "season": [
     [
      "PTS",
-     "28.4"
+     "28.5"
     ],
     [
      "REB",
-     "12.8"
+     "12.9"
     ],
     [
      "AST",
-     "5.2"
+     "5.1"
     ],
     [
      "FG%",
-     "60.2"
+     "60.4"
     ],
     [
      "3P%",
-     "25.0"
+     "26.8"
     ],
     [
      "STL",
@@ -3520,22 +3520,22 @@
     "stats": [
      [
       "PTS",
-      "28.4",
+      "28.5",
       "4th"
      ],
      [
       "REB",
-      "12.8",
+      "12.9",
       "3rd"
      ],
      [
       "AST",
-      "5.2",
+      "5.1",
       "38th"
      ],
      [
       "FG%",
-      "60.2",
+      "60.4",
       "6th"
      ]
     ]
@@ -3684,7 +3684,7 @@
     ],
     [
      "3P%",
-     "31.2"
+     "31.3"
     ],
     [
      "STL",
@@ -3699,27 +3699,27 @@
    "season": [
     [
      "PTS",
-     "16.5"
+     "16.1"
     ],
     [
      "REB",
-     "2.8"
+     "2.6"
     ],
     [
      "AST",
-     "5.8"
+     "5.6"
     ],
     [
      "FG%",
-     "49.4"
+     "47.4"
     ],
     [
      "3P%",
-     "37.5"
+     "36.7"
     ],
     [
      "STL",
-     "0.8"
+     "0.7"
     ]
    ],
    "statsLabel": "Stats",
@@ -3728,22 +3728,22 @@
     "stats": [
      [
       "PTS",
-      "16.5",
+      "16.1",
       ""
      ],
      [
       "REB",
-      "2.8",
+      "2.6",
       ""
      ],
      [
       "AST",
-      "5.8",
+      "5.6",
       ""
      ],
      [
       "FG%",
-      "49.4",
+      "47.4",
       ""
      ]
     ]
@@ -3888,7 +3888,7 @@
    ],
    "draft": "2022: Rd 1, Pk 1 (BAL)",
    "espnId": "5080633",
-   "experience": "3rd Season",
+   "experience": "2nd Season",
    "injury": {
     "comment": "Holliday will undergo left wrist surgery next week, Jake Rill of MLB.com reports.",
     "date": "2026-10-23",
@@ -4052,17 +4052,17 @@
      [
       "REB",
       "3.1",
-      "190th"
+      "189th"
      ],
      [
       "AST",
       "6.0",
-      "21st"
+      "22nd"
      ],
      [
       "FG%",
       "42.5",
-      "100th"
+      "101st"
      ]
     ]
    },
@@ -4216,7 +4216,7 @@
      ],
      [
       "QBR",
-      "55.9",
+      "55.6",
       ""
      ]
     ]
@@ -4480,7 +4480,7 @@
      ],
      [
       "QBR",
-      "60.8",
+      "60.7",
       "15th"
      ]
     ]
@@ -4583,7 +4583,7 @@
      [
       "REB",
       "7.2",
-      "Tied-31st"
+      "Tied-32nd"
      ],
      [
       "AST",
@@ -4639,13 +4639,6 @@
    "draft": "2020: Rd 1, Pk 1 (CIN)",
    "espnId": "3915511",
    "experience": "7th Season",
-   "injury": {
-    "comment": "Burrow (ankle) was listed as a limited participant on Wednesday's practice report, Ben Baby of ESPN.com reports.",
-    "date": "2026-12-02",
-    "returnDate": "2026-12-06",
-    "status": "Questionable",
-    "type": "Ankle"
-   },
    "jersey": "9",
    "last5": [
     [
@@ -4743,7 +4736,7 @@
      [
       "INT",
       "6",
-      "Tied-12th"
+      "Tied-11th"
      ],
      [
       "QBR",
@@ -4810,13 +4803,6 @@
    "draft": "2014: Rd 1, Pk 3 (PHI)",
    "espnId": "3059318",
    "experience": "11th Season",
-   "injury": {
-    "comment": "Embiid (foot) is listed as out for Wednesday's game versus Denver.",
-    "date": "2026-12-03",
-    "returnDate": "2026-12-04",
-    "status": "Day-To-Day",
-    "type": "Foot"
-   },
    "jersey": "21",
    "position": "C",
    "season": [
@@ -5014,7 +5000,7 @@
      ],
      [
       "QBR",
-      "68.4",
+      "68.3",
       "7th"
      ]
     ]
@@ -5274,8 +5260,8 @@
    "espnId": "4038941",
    "experience": "7th Season",
    "injury": {
-    "comment": "Herbert (concussion) was listed as a limited participant in Wednesday's practice.",
-    "date": "2026-12-02",
+    "comment": "Herbert (concussion) was listed as a full participant in Thursday's practice.",
+    "date": "2026-12-03",
     "returnDate": "2026-12-06",
     "status": "Questionable",
     "type": "Concussion"
@@ -5381,8 +5367,8 @@
      ],
      [
       "QBR",
-      "35.8",
-      "27th"
+      "35.7",
+      "28th"
      ]
     ]
    },
@@ -5498,7 +5484,7 @@
      [
       "AVG",
       "11.4",
-      "63rd"
+      "62nd"
      ]
     ]
    },
@@ -5722,17 +5708,17 @@
      [
       "PTS",
       "21.0",
-      "28th"
+      "27th"
      ],
      [
       "REB",
       "5.4",
-      "74th"
+      "73rd"
      ],
      [
       "AST",
       "3.8",
-      "Tied-64th"
+      "Tied-63rd"
      ],
      [
       "FG%",
@@ -5891,7 +5877,7 @@
      ],
      [
       "QBR",
-      "81.9",
+      "81.8",
       ""
      ]
     ]
@@ -5989,7 +5975,7 @@
      [
       "REB",
       "4.4",
-      "Tied-112th"
+      "Tied-111th"
      ],
      [
       "AST",
@@ -6065,13 +6051,6 @@
    "draft": "2003: Rd 1, Pk 1 (CLE)",
    "espnId": "1966",
    "experience": "24th Season",
-   "injury": {
-    "comment": "James (back) won't play in Wednesday's game against the Nuggets, Adam Aaronson of PhillyVoice.com reports.",
-    "date": "2026-12-03",
-    "returnDate": "2026-12-04",
-    "status": "Day-To-Day",
-    "type": "Back"
-   },
    "jersey": "23",
    "position": "F",
    "season": [
@@ -6107,7 +6086,7 @@
      [
       "PTS",
       "17.5",
-      "50th"
+      "49th"
      ],
      [
       "REB",
@@ -6224,7 +6203,7 @@
      [
       "REB",
       "6.6",
-      "Tied-44th"
+      "Tied-45th"
      ],
      [
       "AST",
@@ -6234,7 +6213,7 @@
      [
       "FG%",
       "45.8",
-      "79th"
+      "77th"
      ]
     ]
    },
@@ -6268,8 +6247,8 @@
    "espnId": "4595348",
    "experience": "3rd Season",
    "injury": {
-    "comment": "Nabers was not spotted at Wednesday's practice, Dan Duggan of The Athletic reports.",
-    "date": "2026-12-02",
+    "comment": "Nabers (heel) isn't doing much at Friday's practice but may still play Sunday against the 49ers, according to Art Stapleton of Newsday.",
+    "date": "2026-12-04",
     "returnDate": "2026-12-06",
     "status": "Questionable",
     "type": "Heel"
@@ -6386,8 +6365,8 @@
    "espnId": "4432708",
    "experience": "3rd Season",
    "injury": {
-    "comment": "Harrison (hamstring) was listed as a limited participant in Wednesday's practice.",
-    "date": "2026-12-02",
+    "comment": "Harrison (hamstring) is not practicing Friday, Aaron Wilson of KPRC 2 Houston reports.",
+    "date": "2026-12-04",
     "returnDate": "2026-12-06",
     "status": "Questionable",
     "type": "Hamstring"
@@ -6813,12 +6792,12 @@
      [
       "AST",
       "8.9",
-      "2nd"
+      "3rd"
      ],
      [
       "FG%",
       "53.0",
-      "20th"
+      "19th"
      ]
     ]
    },
@@ -6869,9 +6848,9 @@
    "espnId": "4432573",
    "experience": "5th Season",
    "injury": {
-    "comment": "Banchero (ankle) has been participating in on-court work and remains \"right on schedule,\" Jason Beede of the Orlando Sentinel reports.",
-    "date": "2026-11-29",
-    "returnDate": "2026-12-06",
+    "comment": "Banchero (ankle) is \"progressing well\" in his recovery and has done some on-court work, though head coach Sean Sweeney said Friday that he's still without a timetable to return, Jason Beede of the Orlando Sentinel reports.",
+    "date": "2026-12-04",
+    "returnDate": "2026-12-14",
     "status": "Out",
     "type": "Ankle"
    },
@@ -6953,7 +6932,7 @@
    "career": [
     [
      "YDS",
-     "38,822"
+     "39,137"
     ],
     [
      "TD",
@@ -6961,7 +6940,7 @@
     ],
     [
      "INT",
-     "89"
+     "91"
     ],
     [
      "CMP%",
@@ -6969,11 +6948,11 @@
     ],
     [
      "RTG",
-     "101.1"
+     "100.8"
     ],
     [
      "CAR",
-     "524"
+     "529"
     ]
    ],
    "draft": "2017: Rd 1, Pk 10 (KC)",
@@ -6983,60 +6962,60 @@
    "last5": [
     [
      "YDS",
-     "1,409"
+     "1,403"
     ],
     [
      "TD",
-     "13"
+     "10"
     ],
     [
      "INT",
-     "0"
+     "2"
     ],
     [
      "CMP%",
-     "66.9"
+     "65.3"
     ],
     [
      "RTG",
-     "113.3"
+     "102.8"
     ],
     [
      "CAR",
-     "9"
+     "12"
     ]
    ],
    "position": "QB",
    "projected": [
     [
      "YDS",
-     "4,455"
+     "4,530"
     ],
     [
      "TD",
-     "34"
+     "31"
     ],
     [
      "INT",
-     "6"
+     "8"
     ],
     [
      "CMP%",
-     "66.1"
+     "66.0"
     ],
     [
      "RTG",
-     "105.5"
+     "101.5"
     ],
     [
      "CAR",
-     "43"
+     "46"
     ]
    ],
    "season": [
     [
      "YDS",
-     "2,883"
+     "3,198"
     ],
     [
      "TD",
@@ -7044,19 +7023,19 @@
     ],
     [
      "INT",
-     "4"
+     "6"
     ],
     [
      "CMP%",
-     "66.1"
+     "66.0"
     ],
     [
      "RTG",
-     "105.5"
+     "101.5"
     ],
     [
      "CAR",
-     "28"
+     "33"
     ]
    ],
    "statsLabel": "2026 Passing",
@@ -7065,8 +7044,8 @@
     "stats": [
      [
       "YDS",
-      "2,883",
-      "8th"
+      "3,198",
+      "3rd"
      ],
      [
       "TD",
@@ -7075,13 +7054,13 @@
      ],
      [
       "INT",
-      "4",
-      "Tied-6th"
+      "6",
+      "Tied-11th"
      ],
      [
       "QBR",
-      "63.5",
-      "12th"
+      "64.1",
+      "11th"
      ]
     ]
    },
@@ -7352,19 +7331,19 @@
    "projected": [
     [
      "YDS",
-     "1,105"
+     "1,012"
     ],
     [
      "TD",
-     "6"
+     "5"
     ],
     [
      "REC",
-     "108"
+     "99"
     ],
     [
      "CAR",
-     "10"
+     "9"
     ]
    ],
    "season": [
@@ -7407,7 +7386,7 @@
      [
       "AVG",
       "10.2",
-      "82nd"
+      "83rd"
      ]
     ]
    },
@@ -7664,8 +7643,8 @@
    "espnId": "3929630",
    "experience": "9th Season",
    "injury": {
-    "comment": "Barkley (neck) was listed as a limited participant on Wednesday's injury report.",
-    "date": "2026-12-02",
+    "comment": "Barkley (neck) was listed as a limited participant in Thursday's practice.",
+    "date": "2026-12-03",
     "returnDate": "2026-12-06",
     "status": "Questionable",
     "type": "Neck"
@@ -7854,7 +7833,7 @@
      [
       "REB",
       "4.1",
-      "Tied-121st"
+      "121st"
      ],
      [
       "AST",
@@ -8246,7 +8225,7 @@
      [
       "FG%",
       "50.0",
-      "Tied-36th"
+      "Tied-37th"
      ]
     ]
    },
@@ -8372,7 +8351,7 @@
    "career": [
     [
      "YDS",
-     "13,659"
+     "13,673"
     ],
     [
      "TD",
@@ -8380,7 +8359,7 @@
     ],
     [
      "REC",
-     "1125"
+     "1128"
     ],
     [
      "CAR",
@@ -8394,7 +8373,7 @@
    "last5": [
     [
      "YDS",
-     "314"
+     "261"
     ],
     [
      "TD",
@@ -8402,7 +8381,7 @@
     ],
     [
      "REC",
-     "21"
+     "19"
     ],
     [
      "CAR",
@@ -8413,15 +8392,15 @@
    "projected": [
     [
      "YDS",
-     "1,015"
+     "950"
     ],
     [
      "TD",
-     "6"
+     "5"
     ],
     [
      "REC",
-     "69"
+     "68"
     ],
     [
      "CAR",
@@ -8431,7 +8410,7 @@
    "season": [
     [
      "YDS",
-     "657"
+     "671"
     ],
     [
      "TD",
@@ -8439,7 +8418,7 @@
     ],
     [
      "REC",
-     "45"
+     "48"
     ],
     [
      "CAR",
@@ -8452,13 +8431,13 @@
     "stats": [
      [
       "REC",
-      "45",
-      "Tied-35th"
+      "48",
+      "29th"
      ],
      [
       "YDS",
-      "657",
-      "22nd"
+      "671",
+      "21st"
      ],
      [
       "TD",
@@ -8467,8 +8446,8 @@
      ],
      [
       "AVG",
-      "14.6",
-      "22nd"
+      "14.0",
+      "26th"
      ]
     ]
    },
@@ -8790,7 +8769,7 @@
      [
       "AST",
       "3.2",
-      "Tied-83rd"
+      "Tied-82nd"
      ],
      [
       "FG%",
@@ -9192,12 +9171,12 @@
      [
       "REB",
       "5.8",
-      "65th"
+      "64th"
      ],
      [
       "AST",
       "3.0",
-      "Tied-91st"
+      "Tied-90th"
      ],
      [
       "FG%",
@@ -9213,5 +9192,5 @@
   }
  },
  "source": "ESPN public data feeds (unofficial; replace with a licensed provider before launch)",
- "updated": "2026-12-03T12:40Z"
+ "updated": "2026-12-04T19:11Z"
 }
