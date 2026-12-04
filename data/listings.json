@@ -7,13 +7,6 @@
      {
       "auction": false,
       "ends": "",
-      "price": 455.0,
-      "title": "Giannis Antetokounmpo - 2013 Panini Prizm #290 - Rookie RC - PSA 10 ",
-      "url": "https://www.ebay.com/itm/137874091281?_skw=Giannis+Antetokounmpo+2013+Panini+Prizm+290&hash=item2019efad11:g:dyEAAeSwybpq3iAn"
-     },
-     {
-      "auction": false,
-      "ends": "",
       "price": 545.0,
       "title": "2013 Panini Prizm 290 Giannis Antetokounmpo Rookie RC PSA 10 GEM MINT !",
       "url": "https://www.ebay.com/itm/327450138177?_skw=Giannis+Antetokounmpo+2013+Panini+Prizm+290&hash=item4c3d8c9641:g:BZ0AAeSwX8RqD6Ze"
@@ -24,11 +17,18 @@
       "price": 574.99,
       "title": "2013-14 Panini Prizm #290 Giannis Antetokounmpo PSA 10",
       "url": "https://www.ebay.com/itm/407396633245?_skw=Giannis+Antetokounmpo+2013+Panini+Prizm+290&hash=item5edabb4a9d:g:0egAAeSwcJZrC690"
+     },
+     {
+      "auction": false,
+      "ends": "",
+      "price": 575.0,
+      "title": "PANINI 2013 PRIZM GIANNIS ANTETOKOUNMPO RC ROOKIE #290 BUCKS PSA 10",
+      "url": "https://www.ebay.com/itm/168867366243?_skw=Giannis+Antetokounmpo+2013+Panini+Prizm+290&hash=item2751478563:g:jm4AAeSwpHVq-3wy"
      }
     ],
     "count": 16,
-    "low": 455.0,
-    "typical": 599.99
+    "low": 545.0,
+    "typical": 637.0
    },
    "query": "Giannis Antetokounmpo 2013 Panini Prizm 290",
    "raw": {
@@ -52,7 +52,7 @@
       "auction": false,
       "ends": "",
       "price": 199.99,
-      "title": "2013-14 Panini Prizm - Giannis Antetokounmpo #290 (RC)",
+      "title": "2013-14 Panini Prizm - Giannis Antetokounmpo #290 (RC) NM/Mint *Very Clean*",
       "url": "https://www.ebay.com/itm/800958342597?_skw=Giannis+Antetokounmpo+2013+Panini+Prizm+290&hash=itemba7cd665c5:g:yhUAAeSw~hxrBOMy"
      }
     ],
@@ -98,7 +98,7 @@
      {
       "auction": false,
       "ends": "",
-      "price": 6.32,
+      "price": 6.31,
       "title": "2014-15 Panini Donruss JOEL EMBIID #3 The Rookies  RC  Color Match 76ers",
       "url": "https://www.ebay.com/itm/177671854260?_skw=Joel+Embiid+2014+Donruss+3&hash=item295e1158b4:g:2M0AAeSw1NdpPXh1"
      },
@@ -117,9 +117,9 @@
       "url": "https://www.ebay.com/itm/920109336395?_skw=Joel+Embiid+2014+Donruss+3&hash=itemd63aca474b:g:2ksAAeSw585q7MuM"
      }
     ],
-    "count": 41,
-    "low": 6.32,
-    "typical": 16.57
+    "count": 42,
+    "low": 6.31,
+    "typical": 17.16
    }
   },
   "0c85aa98-e224-4333-981d-a474ebf89127": {
@@ -143,14 +143,14 @@
      {
       "auction": false,
       "ends": "",
-      "price": 46.0,
-      "title": "2018 Topps Chrome Update Edition #HMT98 Juan Soto PSA 10 Gem Mint",
-      "url": "https://www.ebay.com/itm/386493233681?_skw=Juan+Soto+2018+Topps+Chrome+Update+HMT98&hash=item59fccaba11:g:~ZcAAOSwqERliJ7P"
+      "price": 49.99,
+      "title": "2018 TOPPS CHROME UPDATE JUAN SOTO #HMT98 RC PSA 10 GEM MINT ROOKIE CARD",
+      "url": "https://www.ebay.com/itm/327339222417?_skw=Juan+Soto+2018+Topps+Chrome+Update+HMT98&hash=item4c36f02591:g:yj8AAeSwS7ZqmFer"
      }
     ],
     "count": 10,
     "low": 39.99,
-    "typical": 49.99
+    "typical": 50.0
    },
    "query": "Juan Soto 2018 Topps Chrome Update HMT98",
    "raw": {
@@ -178,15 +178,22 @@
       "url": "https://www.ebay.com/itm/267793061417?_skw=Juan+Soto+2018+Topps+Chrome+Update+HMT98&hash=item3e59b5d629:g:IlUAAeSwvuBqszeo"
      }
     ],
-    "count": 48,
+    "count": 47,
     "low": 5.98,
-    "typical": 10.0
+    "typical": 9.99
    }
   },
   "0e7fda20-efa1-495e-ac0d-7bebd9b014a1": {
    "psa10": {
     "auctions": 0,
     "cheapest": [
+     {
+      "auction": false,
+      "ends": "",
+      "price": 465.0,
+      "title": "🔥 2018 PANINI DONRUSS JOSH ALLEN #304 RATED ROOKIE RC GEM MINT PSA 10 🔥",
+      "url": "https://www.ebay.com/itm/860204328588?_skw=Josh+Allen+2018+Donruss+304&hash=itemc8482c668c:g:VVgAAeSwsmVrExcm"
+     },
      {
       "auction": false,
       "ends": "",
@@ -200,18 +207,11 @@
       "price": 475.0,
       "title": "2018 Panini Donruss Josh Allen Rated Rookie RC PSA 10 Buffalo Bills #304",
       "url": "https://www.ebay.com/itm/820419507289?_skw=Josh+Allen+2018+Donruss+304&hash=itembf04d03459:g:OzYAAeSwGQxrDihB"
-     },
-     {
-      "auction": false,
-      "ends": "",
-      "price": 475.0,
-      "title": "2018 Panini Donruss - Rated Rookie Josh Allen #304 (RC) PSA 10",
-      "url": "https://www.ebay.com/itm/377690802701?_skw=Josh+Allen+2018+Donruss+304&hash=item57f0204a0d:g:UcMAAeSw9mZrDgG0"
      }
     ],
-    "count": 11,
-    "low": 475.0,
-    "typical": 499.99
+    "count": 12,
+    "low": 465.0,
+    "typical": 507.5
    },
    "query": "Josh Allen 2018 Donruss 304",
    "raw": {
@@ -220,27 +220,27 @@
      {
       "auction": false,
       "ends": "",
-      "price": 130.0,
-      "title": "Panini Donruss 2018 Rated Rookie Josh Allen Buffalo Bills RC #304",
-      "url": "https://www.ebay.com/itm/407400387553?_skw=Josh+Allen+2018+Donruss+304&hash=item5edaf493e1:g:jY0AAeSw5atrDeV7"
-     },
-     {
-      "auction": false,
-      "ends": "",
-      "price": 130.0,
-      "title": "Panini Donruss 2018 Josh Allen Buffalo Bills Rated Rookie #304 RC",
-      "url": "https://www.ebay.com/itm/407400395788?_skw=Josh+Allen+2018+Donruss+304&hash=item5edaf4b40c:g:rvoAAeSwmnNrDefB"
-     },
-     {
-      "auction": false,
-      "ends": "",
       "price": 159.99,
       "title": "2018 Panini Donruss Josh Allen #304 RC Rated Rookie",
       "url": "https://www.ebay.com/itm/267858590979?_skw=Josh+Allen+2018+Donruss+304&hash=item3e5d9dbd03:g:zHMAAeSwTyprDR8U"
+     },
+     {
+      "auction": false,
+      "ends": "",
+      "price": 164.99,
+      "title": "2018 Donruss Josh Allen #304 RC ***INSANELY clean GEM ++++***",
+      "url": "https://www.ebay.com/itm/287779672985?_skw=Josh+Allen+2018+Donruss+304&hash=item4301015399:g:shAAAeSwWXprEudp"
+     },
+     {
+      "auction": false,
+      "ends": "",
+      "price": 175.0,
+      "title": "Panini 2018 Donruss Rated Rookie Josh Allen RC #304 Buffalo Bills GRADE READY",
+      "url": "https://www.ebay.com/itm/840185144426?_skw=Josh+Allen+2018+Donruss+304&hash=itemc39eefe46a:g:m48AAeSwtPFrEAha"
      }
     ],
-    "count": 13,
-    "low": 130.0,
+    "count": 11,
+    "low": 159.99,
     "typical": 195.0
    }
   },
@@ -262,7 +262,7 @@
    },
    "query": "Mike Trout 2011 Bowman Draft Picks & Prospects 101",
    "raw": {
-    "auctions": 1,
+    "auctions": 0,
     "cheapest": [
      {
       "auction": false,
@@ -286,9 +286,9 @@
       "url": "https://www.ebay.com/itm/267817250275?_skw=Mike+Trout+2011+Bowman+Draft+Picks+%26+Prospects+101&hash=item3e5b26ede3:g:LB0AAeSwTktq1TuQ"
      }
     ],
-    "count": 22,
+    "count": 23,
     "low": 69.99,
-    "typical": 100.0
+    "typical": 99.99
    }
   },
   "2204a45f-651c-43b4-bd17-863af053a3a7": {
@@ -321,13 +321,6 @@
      {
       "auction": false,
       "ends": "",
-      "price": 342.0,
-      "title": "2009-10 Panini - Rookie Stephen Curry #357 (RC)",
-      "url": "https://www.ebay.com/itm/189040092008?_skw=Stephen+Curry+2009+Panini+357&hash=item2c03aae368:g:014AAeSwesVqwehv"
-     },
-     {
-      "auction": false,
-      "ends": "",
       "price": 364.99,
       "title": "2009-10 Panini Stephen Curry Rookie Card #357",
       "url": "https://www.ebay.com/itm/257678830843?_skw=Stephen+Curry+2009+Panini+357&hash=item3bfedaecfb:g:9CMAAeSwEx9qfj2c"
@@ -335,14 +328,21 @@
      {
       "auction": false,
       "ends": "",
-      "price": 400.0,
-      "title": "2009-10 Panini Stephen Curry Rookie #357 Golden State Warriors NBA (RC)",
-      "url": "https://www.ebay.com/itm/407395028690?_skw=Stephen+Curry+2009+Panini+357&hash=item5edaa2ced2:g:3uQAAeSwAANrD9ma"
+      "price": 450.0,
+      "title": "2009-10 Panini - Rookie Stephen Curry #357 (RC)",
+      "url": "https://www.ebay.com/itm/157114093033?_skw=Stephen+Curry+2009+Panini+357&hash=item2494bacde9:g:T2wAAeSwasdoVGFz"
+     },
+     {
+      "auction": false,
+      "ends": "",
+      "price": 525.55,
+      "title": "2009-10 Panini Rookie Stephen Curry #357 Rookie RC h3a",
+      "url": "https://www.ebay.com/itm/257839656324?_skw=Stephen+Curry+2009+Panini+357&hash=item3c0870ed84:g:ZxkAAeSwMLhq7o9o"
      }
     ],
-    "count": 15,
-    "low": 342.0,
-    "typical": 575.5
+    "count": 13,
+    "low": 364.99,
+    "typical": 650.0
    }
   },
   "2735bc7e-51c2-497c-a890-86012b4ff0fc": {
@@ -352,14 +352,14 @@
      {
       "auction": false,
       "ends": "",
-      "price": 14800.0,
-      "title": "2003 Topps Chrome - #111 LeBron James - PSA 10 (JUST GRADED!!)",
-      "url": "https://www.ebay.com/itm/407338041732?_skw=LeBron+James+2003+Topps+Chrome+111&hash=item5ed73d4184:g:8n4AAeSweqdq6nw0"
+      "price": 12499.99,
+      "title": "LEBRON JAMES PSA 10 2003-04 TOPPS CHROME #111 ROOKIE CARD RC CAVALIERS GEM 8697",
+      "url": "https://www.ebay.com/itm/880175473671?_skw=LeBron+James+2003+Topps+Chrome+111&hash=itemccee8be407:g:dTUAAeSwkjZrEb0H"
      }
     ],
     "count": 1,
-    "low": 14800.0,
-    "typical": 14800.0
+    "low": 12499.99,
+    "typical": 12499.99
    },
    "query": "LeBron James 2003 Topps Chrome 111",
    "raw": {
@@ -387,7 +387,7 @@
       "url": "https://www.ebay.com/itm/366767489212?_skw=LeBron+James+2003+Topps+Chrome+111&hash=item55650bc0bc:g:cnoAAeSwY-Fq4mP~"
      }
     ],
-    "count": 9,
+    "count": 7,
     "low": 1800.0,
     "typical": 3495.0
    }
@@ -395,23 +395,22 @@
   "2f9c30c6-9135-4b13-afc4-1dda6802b6ad": {
    "psa10": {
     "auctions": 0,
-    "cheapest": [
-     {
-      "auction": false,
-      "ends": "",
-      "price": 94.99,
-      "title": "2014 PANINI PRIZM #253 JOEL EMBIID ROOKIE RC - PSA 10 Gem Mint",
-      "url": "https://www.ebay.com/itm/840046925289?_skw=Joel+Embiid+2014+Panini+Prizm+253&hash=itemc396b2d5e9:g:jjsAAeSw0wxq2ZOG"
-     }
-    ],
-    "count": 1,
-    "low": 94.99,
-    "typical": 94.99
+    "cheapest": [],
+    "count": 0,
+    "low": null,
+    "typical": null
    },
    "query": "Joel Embiid 2014 Panini Prizm 253",
    "raw": {
     "auctions": 0,
     "cheapest": [
+     {
+      "auction": false,
+      "ends": "",
+      "price": 11.19,
+      "title": "2014-15 Panini Prizm Joel Embiid #253 Philadelphia 76ers",
+      "url": "https://www.ebay.com/itm/960221647277?_skw=Joel+Embiid+2014+Panini+Prizm+253&hash=itemdf91ab91ad:g:JUoAAeSwowZrAG6O"
+     },
      {
       "auction": false,
       "ends": "",
@@ -422,21 +421,14 @@
      {
       "auction": false,
       "ends": "",
-      "price": 11.89,
-      "title": "2014-15 Panini Prizm Joel Embiid #253 Philadelphia 76ers",
-      "url": "https://www.ebay.com/itm/960221647277?_skw=Joel+Embiid+2014+Panini+Prizm+253&hash=itemdf91ab91ad:g:JUoAAeSwowZrAG6O"
-     },
-     {
-      "auction": false,
-      "ends": "",
-      "price": 12.21,
-      "title": "Panini Prizm 2014-15 Joel Embiid Philadelphia 76ers #253 Rookie RC Base",
-      "url": "https://www.ebay.com/itm/267858163148?_skw=Joel+Embiid+2014+Panini+Prizm+253&hash=item3e5d9735cc:g:v9wAAeSwVJJrDGt7"
+      "price": 12.0,
+      "title": "Panini Prizm 2014-15 Joel Embiid RC Rookie Base #253 Philadelphia 76ers",
+      "url": "https://www.ebay.com/itm/168902889325?_skw=Joel+Embiid+2014+Panini+Prizm+253&hash=item2753658f6d:g:cxUAAeSwbIxrEa2S"
      }
     ],
-    "count": 20,
-    "low": 11.5,
-    "typical": 20.74
+    "count": 21,
+    "low": 11.19,
+    "typical": 20.0
    }
   },
   "3e670d25-4a26-47aa-841b-f853f8c62af9": {
@@ -476,7 +468,7 @@
      {
       "auction": false,
       "ends": "",
-      "price": 7.97,
+      "price": 7.95,
       "title": "2014-15 NBA EXCALIBUR BASE TRUE ROOKIE CARD JOEL EMBIID 76ERS ROOKIE #178",
       "url": "https://www.ebay.com/itm/198708938056?_skw=Joel+Embiid+2014+Panini+Excalibur+178&hash=item2e43f9c548:g:Ne8AAeSw-~dqzJ5J"
      },
@@ -495,30 +487,31 @@
       "url": "https://www.ebay.com/itm/960198478514?_skw=Joel+Embiid+2014+Panini+Excalibur+178&hash=itemdf904a0ab2:g:3MoAAeSwe2Rq-Uuo"
      }
     ],
-    "count": 26,
-    "low": 7.97,
-    "typical": 28.04
+    "count": 27,
+    "low": 7.95,
+    "typical": 28.07
    }
   },
   "457f23c3-ff3d-4662-9571-b4210703550a": {
    "psa10": {
     "auctions": 0,
-    "cheapest": [],
-    "count": 0,
-    "low": null,
-    "typical": null
+    "cheapest": [
+     {
+      "auction": false,
+      "ends": "",
+      "price": 28.55,
+      "title": "2020 Panini Chronicles JUSTIN HERBERT #53 Rookie RC Los Angeles Chargers PSA 10",
+      "url": "https://www.ebay.com/itm/377703461233?_skw=Justin+Herbert+2020+Panini+Chronicles+53&hash=item57f0e17171:g:118AAeSw071q5Nme"
+     }
+    ],
+    "count": 1,
+    "low": 28.55,
+    "typical": 28.55
    },
    "query": "Justin Herbert 2020 Panini Chronicles 53",
    "raw": {
     "auctions": 0,
     "cheapest": [
-     {
-      "auction": false,
-      "ends": "",
-      "price": 0.99,
-      "title": "2020 Panini Chronicles Justin Herbert RC #53",
-      "url": "https://www.ebay.com/itm/287535102030?_skw=Justin+Herbert+2020+Panini+Chronicles+53&hash=item42f26d784e:g:VBMAAeSwXm5qhjAT"
-     },
      {
       "auction": false,
       "ends": "",
@@ -532,11 +525,18 @@
       "price": 1.0,
       "title": "2020 Panini Chronicles #53 Justin Herbert",
       "url": "https://www.ebay.com/itm/840136279976?_skw=Justin+Herbert+2020+Panini+Chronicles+53&hash=itemc39c0647a8:g:wmgAAeSwq3Zq-6qX"
+     },
+     {
+      "auction": false,
+      "ends": "",
+      "price": 1.0,
+      "title": "2020 Panini Chronicles Justin Herbert #53 (RC)",
+      "url": "https://www.ebay.com/itm/147653039172?_skw=Justin+Herbert+2020+Panini+Chronicles+53&hash=item2260ce9444:g:rKsAAeSwXctq36Lp"
      }
     ],
-    "count": 62,
+    "count": 63,
     "low": 0.99,
-    "typical": 1.7
+    "typical": 1.78
    }
   },
   "46f5551a-87f0-4845-936e-97f8ef9de1e1": {
@@ -546,14 +546,14 @@
      {
       "auction": false,
       "ends": "",
-      "price": 4999.99,
-      "title": "LeBron James 2003 Topps #221 PSA 10 Rookie RC",
-      "url": "https://www.ebay.com/itm/920203767915?_skw=LeBron+James+2003+Topps+221&hash=itemd6406b306b:g:v-8AAeSwqW5rDjGG"
+      "price": 5149.98,
+      "title": "2003-04 Topps LeBron James Rookie RC #221 Cavaliers PSA 10 GEM MINT",
+      "url": "https://www.ebay.com/itm/377700944751?_skw=LeBron+James+2003+Topps+221&hash=item57f0bb0b6f:g:HIwAAeSwr85rEcvt"
      }
     ],
     "count": 1,
-    "low": 4999.99,
-    "typical": 4999.99
+    "low": 5149.98,
+    "typical": 5149.98
    },
    "query": "LeBron James 2003 Topps 221",
    "raw": {
@@ -562,21 +562,14 @@
      {
       "auction": false,
       "ends": "",
-      "price": 526.91,
+      "price": 525.65,
       "title": "Lebron James 2003-04 Topps NBA Rookie Card #221 VG",
       "url": "https://www.ebay.com/itm/137866891588?_skw=LeBron+James+2003+Topps+221&hash=item201981d144:g:pVEAAeSwx3lq2osd"
-     },
-     {
-      "auction": false,
-      "ends": "",
-      "price": 950.0,
-      "title": "LeBron James 2003-04 Topps #221 Rookie RC",
-      "url": "https://www.ebay.com/itm/267791590999?_skw=LeBron+James+2003+Topps+221&hash=item3e599f6657:g:DMEAAeSwax1qqrhA"
      }
     ],
-    "count": 2,
-    "low": 526.91,
-    "typical": 738.45
+    "count": 1,
+    "low": 525.65,
+    "typical": 525.65
    }
   },
   "4ee19345-d58b-4e4a-afce-a18b5c8cbcb3": {
@@ -608,14 +601,14 @@
      {
       "auction": false,
       "ends": "",
-      "price": 129.95,
+      "price": 125.0,
       "title": "2015-16 PANINI EXCALIBUR NIKOLA JOKIC ROOKIE RC #199 DENVER NUGGETS MVP",
-      "url": "https://www.ebay.com/itm/206486082016?_skw=Nikola+Jokic+2015+Panini+Excalibur+199&hash=item30138791e0:g:5tkAAeSw3bJqfMt5"
+      "url": "https://www.ebay.com/itm/377700722336?_skw=Nikola+Jokic+2015+Panini+Excalibur+199&hash=item57f0b7a6a0:g:6noAAeSw3Q5rEbPr"
      }
     ],
-    "count": 9,
+    "count": 10,
     "low": 99.99,
-    "typical": 155.0
+    "typical": 147.47
    }
   },
   "57adb088-1152-43ad-9204-3c61b410136f": {
@@ -625,40 +618,33 @@
      {
       "auction": false,
       "ends": "",
+      "price": 175.0,
+      "title": "2018 Panini Score Rookies Josh Allen #350 Rookie Base Wyoming Cowboys PSA 10",
+      "url": "https://www.ebay.com/itm/407408772285?_skw=Josh+Allen+2018+Score+350&hash=item5edb7484bd:g:IgwAAeSwIcJrEdQq"
+     },
+     {
+      "auction": false,
+      "ends": "",
+      "price": 199.99,
+      "title": "2018 Panini Score Josh Allen Base Draft RC #350 PSA 10 Gem Mint Bills SUPER HOT",
+      "url": "https://www.ebay.com/itm/960270501776?_skw=Josh+Allen+2018+Score+350&hash=itemdf94950790:g:nn8AAeSwOsFqz8q9"
+     },
+     {
+      "auction": false,
+      "ends": "",
       "price": 199.99,
       "title": "2018 Score - Rookies Josh Allen #350 NFL Draft Wyoming Cowboys (RC) - PSA 10",
       "url": "https://www.ebay.com/itm/820397645168?_skw=Josh+Allen+2018+Score+350&hash=itembf03829d70:g:5QMAAeSweFhrBx-6"
-     },
-     {
-      "auction": false,
-      "ends": "",
-      "price": 200.0,
-      "title": "Panini 2018 Score Josh Allen Rookies RC #350 Base PSA 10 Gem Mint Wyoming - MVP!",
-      "url": "https://www.ebay.com/itm/800821853883?_skw=Josh+Allen+2018+Score+350&hash=itemba74b3bebb:g:v1oAAeSwtaZq2Ojs"
-     },
-     {
-      "auction": false,
-      "ends": "",
-      "price": 249.99,
-      "title": "Panini 2018 Score Josh Allen Rookie RC #350 PSA 10 GEM MT Football NFL",
-      "url": "https://www.ebay.com/itm/366847337591?_skw=Josh+Allen+2018+Score+350&hash=item5569ce2477:g:yv4AAeSwHShrDBjD"
      }
     ],
-    "count": 7,
-    "low": 199.99,
-    "typical": 279.99
+    "count": 10,
+    "low": 175.0,
+    "typical": 215.0
    },
    "query": "Josh Allen 2018 Score 350",
    "raw": {
     "auctions": 0,
     "cheapest": [
-     {
-      "auction": false,
-      "ends": "",
-      "price": 13.5,
-      "title": "2018 Score Josh Allen NFL Draft Rookie Card RC #350 Bills G524",
-      "url": "https://www.ebay.com/itm/204091587681?_skw=Josh+Allen+2018+Score+350&hash=item2f84ce7c61:g:GAQAAOSw4otjH8U4"
-     },
      {
       "auction": false,
       "ends": "",
@@ -672,11 +658,18 @@
       "price": 16.0,
       "title": "2018 Panini Score - Rookies Josh Allen #350 (RC) Wyoming Cowboys",
       "url": "https://www.ebay.com/itm/800940772255?_skw=Josh+Allen+2018+Score+350&hash=itemba7bca4b9f:g:yVAAAeSwb~hq~7lK"
+     },
+     {
+      "auction": false,
+      "ends": "",
+      "price": 17.99,
+      "title": "2018 Score - Rookies Josh Allen #350 (RC)",
+      "url": "https://www.ebay.com/itm/900097165010?_skw=Josh+Allen+2018+Score+350&hash=itemd191f8c6d2:g:EZUAAeSwI8Nq-4av"
      }
     ],
-    "count": 38,
-    "low": 13.5,
-    "typical": 22.49
+    "count": 36,
+    "low": 15.49,
+    "typical": 25.99
    }
   },
   "5b5670c2-3380-4649-88da-3c83f7612f1a": {
@@ -730,14 +723,14 @@
      {
       "auction": false,
       "ends": "",
-      "price": 6.49,
-      "title": "Juan Soto 2018 Topps Archives RC #73 Washington Nationals rookie",
-      "url": "https://www.ebay.com/itm/257878534671?_skw=Juan+Soto+2018+Topps+Archives+73&hash=item3c0ac22a0f:g:3BUAAeSwRHhrDP8y"
+      "price": 6.99,
+      "title": "2018 Topps Archives #73 Juan Soto - Washington Nationals",
+      "url": "https://www.ebay.com/itm/278441154592?_skw=Juan+Soto+2018+Topps+Archives+73&hash=item40d462d820:g:K7gAAeSwjnBqxare"
      }
     ],
-    "count": 61,
+    "count": 64,
     "low": 6.0,
-    "typical": 13.0
+    "typical": 13.95
    }
   },
   "6162c768-7946-4872-bc8e-3c80662e2043": {
@@ -747,7 +740,14 @@
      {
       "auction": false,
       "ends": "",
-      "price": 45.0,
+      "price": 35.0,
+      "title": "2018 Topps Update Series - Ronald Acuna Jr. US250 (RC) PSA 10",
+      "url": "https://www.ebay.com/itm/880152875283?_skw=Ronald+Acuna+2018+Topps+Update+US250&hash=itemcced331113:g:9YoAAeSwaw5rB1lf"
+     },
+     {
+      "auction": false,
+      "ends": "",
+      "price": 40.0,
       "title": "2018 TOPPS UPDATE RONALD ACUNA JR. RC #US250 PSA 10 ATLANTA BRAVES",
       "url": "https://www.ebay.com/itm/287715037056?_skw=Ronald+Acuna+2018+Topps+Update+US250&hash=item42fd270f80:g:tQkAAeSwJAZq8R-U"
      },
@@ -757,18 +757,11 @@
       "price": 54.99,
       "title": "2018 Ronald Acuna Jr. Topps Update  #US250 PSA 10 Gem Mint",
       "url": "https://www.ebay.com/itm/227578972550?_skw=Ronald+Acuna+2018+Topps+Update+US250&hash=item34fcc38986:g:BR8AAeSwVxZq2lkP"
-     },
-     {
-      "auction": false,
-      "ends": "",
-      "price": 95.0,
-      "title": "2018 TOPPS UPDATE #US250 RONALD ACUNA JR. ROOKIE RC PSA 10",
-      "url": "https://www.ebay.com/itm/297535144704?_skw=Ronald+Acuna+2018+Topps+Update+US250&hash=item45467a0300:g:TKoAAOSwj59nW6Av"
      }
     ],
     "count": 4,
-    "low": 45.0,
-    "typical": 75.0
+    "low": 35.0,
+    "typical": 47.5
    },
    "query": "Ronald Acuna 2018 Topps Update US250",
    "raw": {
@@ -778,27 +771,27 @@
       "auction": false,
       "ends": "",
       "price": 5.0,
-      "title": "Ronald Acuna Jr. Topps 2018 Update Series #US250 RC Rookie Atlanta Braves",
-      "url": "https://www.ebay.com/itm/377698351942?_skw=Ronald+Acuna+2018+Topps+Update+US250&hash=item57f0937b46:g:DAEAAeSwba9rEO0N"
-     },
-     {
-      "auction": false,
-      "ends": "",
-      "price": 5.0,
-      "title": "Topps 2018 Update Series Ronald Acuna Jr. #US250 RC Rookie Atlanta Braves",
-      "url": "https://www.ebay.com/itm/227640594844?_skw=Ronald+Acuna+2018+Topps+Update+US250&hash=item35006fd19c:g:C8QAAeSwyndrDjog"
-     },
-     {
-      "auction": false,
-      "ends": "",
-      "price": 5.0,
       "title": "2018 Topps Update #US250 Ronald Acuna Jr. RC",
       "url": "https://www.ebay.com/itm/136852004218?_skw=Ronald+Acuna+2018+Topps+Update+US250&hash=item1fdd03dd7a:g:ossAAeSwi4VpQFci"
+     },
+     {
+      "auction": false,
+      "ends": "",
+      "price": 5.49,
+      "title": "Topps 2018 Update Series Ronald Acuna Jr. Braves RC Rookie Base Set US250",
+      "url": "https://www.ebay.com/itm/237103041411?_skw=Ronald+Acuna+2018+Topps+Update+US250&hash=item3734714b83:g:z4AAAeSwButqwIQi"
+     },
+     {
+      "auction": false,
+      "ends": "",
+      "price": 6.99,
+      "title": "2018 Topps Update Series Ronald Acuna Jr. RC #US250 Braves",
+      "url": "https://www.ebay.com/itm/327468554618?_skw=Ronald+Acuna+2018+Topps+Update+US250&hash=item4c3ea5997a:g:7rAAAeSw~yJrAaHW"
      }
     ],
-    "count": 30,
+    "count": 27,
     "low": 5.0,
-    "typical": 9.5
+    "typical": 9.0
    }
   },
   "62c1ac80-5986-4803-ab24-1929e0cc55c1": {
@@ -822,7 +815,7 @@
      {
       "auction": false,
       "ends": "",
-      "price": 884.92,
+      "price": 858.37,
       "title": "2015-16 Donruss #215 Nikola Jokic PSA 10 ROOKIE RC 9",
       "url": "https://www.ebay.com/itm/880114155154?_skw=Nikola+Jokic+2015+Donruss+215&hash=itemcceae43e92:g:JlwAAeSwpj5q94uS"
      }
@@ -899,9 +892,9 @@
      {
       "auction": false,
       "ends": "",
-      "price": 295.0,
+      "price": 280.0,
       "title": "2018 Josh Allen Panini Donruss Optic Rated Rookie #154",
-      "url": "https://www.ebay.com/itm/117554446020?_skw=Josh+Allen+2018+Donruss+Optic+154&hash=item1b5eca7ec4:g:DAoAAeSwUJJrDke8"
+      "url": "https://www.ebay.com/itm/117554446020?_skw=Josh+Allen+2018+Donruss+Optic+154&hash=item1b5eca7ec4:g:apIAAeSwaSprEuDM"
      },
      {
       "auction": false,
@@ -913,14 +906,14 @@
      {
       "auction": false,
       "ends": "",
-      "price": 350.0,
-      "title": "Panini 2018 Donruss Optic Josh Allen Rated Rookie RC Base #154 Bills",
-      "url": "https://www.ebay.com/itm/900076254191?_skw=Josh+Allen+2018+Donruss+Optic+154&hash=itemd190b9b3ef:g:EPUAAeSwkAVq8P2a"
+      "price": 325.0,
+      "title": "Panini 2018 Donruss Optic Josh Allen #154 Buffalo Bills Rated Rookie RC Card",
+      "url": "https://www.ebay.com/itm/377703799504?_skw=Josh+Allen+2018+Donruss+Optic+154&hash=item57f0e69ad0:g:UGIAAeSwd3RrEuw2"
      }
     ],
-    "count": 14,
-    "low": 295.0,
-    "typical": 421.0
+    "count": 15,
+    "low": 280.0,
+    "typical": 417.0
    }
   },
   "68684d71-fda7-4ac3-bfdc-d91ac5d11122": {
@@ -965,9 +958,9 @@
       "url": "https://www.ebay.com/itm/137971195846?_skw=LeBron+James+2003+Upper+Deck+Victory+101&hash=item201fb95fc6:g:V~MAAeSwpgRq5ipt"
      }
     ],
-    "count": 47,
+    "count": 48,
     "low": 23.0,
-    "typical": 51.31
+    "typical": 51.08
    }
   },
   "69079f8d-a5c6-417b-9344-58cfb2dc4eb2": {
@@ -977,7 +970,7 @@
      {
       "auction": false,
       "ends": "",
-      "price": 175.64,
+      "price": 175.22,
       "title": "Topps 2011 Bowman's Best Prospects RC Mike Trout #BBP9 Angels PSA 10",
       "url": "https://www.ebay.com/itm/880026296384?_skw=Mike+Trout+2011+Bowman+BBP9&hash=itemcce5a7a040:g:WgQAAeSwQV1q1A-G"
      },
@@ -997,7 +990,7 @@
      }
     ],
     "count": 16,
-    "low": 175.64,
+    "low": 175.22,
     "typical": 299.99
    },
    "query": "Mike Trout 2011 Bowman BBP9",
@@ -1007,7 +1000,7 @@
      {
       "auction": false,
       "ends": "",
-      "price": 24.59,
+      "price": 24.53,
       "title": "2011 Bowman's Best Prospects Mike Trout (RC) ANGELS #BBP9 MLB",
       "url": "https://www.ebay.com/itm/880011527076?_skw=Mike+Trout+2011+Bowman+BBP9&hash=itemcce4c643a4:g:oUwAAeSwOW9qzTaR"
      },
@@ -1027,25 +1020,17 @@
      }
     ],
     "count": 27,
-    "low": 24.59,
-    "typical": 70.25
+    "low": 24.53,
+    "typical": 70.08
    }
   },
   "6b45d67b-60e4-4270-b7ec-9297a484a22c": {
    "psa10": {
     "auctions": 0,
-    "cheapest": [
-     {
-      "auction": false,
-      "ends": "",
-      "price": 61.0,
-      "title": "Panini 2020 Prizm Football Justin Herbert RC Base #325 Chargers PSA 10",
-      "url": "https://www.ebay.com/itm/366711406072?_skw=Justin+Herbert+2020+Panini+Prizm+325&hash=item5561b3fdf8:g:mrAAAeSw~fxqwtOF"
-     }
-    ],
-    "count": 1,
-    "low": 61.0,
-    "typical": 61.0
+    "cheapest": [],
+    "count": 0,
+    "low": null,
+    "typical": null
    },
    "query": "Justin Herbert 2020 Panini Prizm 325",
    "raw": {
@@ -1061,9 +1046,9 @@
      {
       "auction": false,
       "ends": "",
-      "price": 6.99,
-      "title": "2020 Panini Prizm - Rookie Justin Herbert #325 (RC) Chargers",
-      "url": "https://www.ebay.com/itm/920211639573?_skw=Justin+Herbert+2020+Panini+Prizm+325&hash=itemd640e34d15:g:2EwAAeSwszVrELoG"
+      "price": 5.99,
+      "title": "2020 Panini Prizm Justin Herbert Rookie Base #325 (RC) Los Angeles Chargers",
+      "url": "https://www.ebay.com/itm/840192378912?_skw=Justin+Herbert+2020+Panini+Prizm+325&hash=itemc39f5e4820:g:tUIAAeSwyDxrExEJ"
      },
      {
       "auction": false,
@@ -1073,7 +1058,7 @@
       "url": "https://www.ebay.com/itm/377689659363?_skw=Justin+Herbert+2020+Panini+Prizm+325&hash=item57f00ed7e3:g:7OAAAeSwdwtrDZ9W"
      }
     ],
-    "count": 15,
+    "count": 13,
     "low": 4.99,
     "typical": 10.0
    }
@@ -1134,9 +1119,9 @@
       "url": "https://www.ebay.com/itm/377626847306?_skw=Ronald+Acuna+2018+Donruss+Optic+63&hash=item57ec50684a:g:UBkAAeSwhRxq7hLI"
      }
     ],
-    "count": 24,
+    "count": 21,
     "low": 3.99,
-    "typical": 7.73
+    "typical": 7.28
    }
   },
   "779c9bea-a3b5-476f-9538-2927a8619859": {
@@ -1146,16 +1131,9 @@
      {
       "auction": false,
       "ends": "",
-      "price": 740.0,
+      "price": 725.0,
       "title": "2018 Panini Prizm Josh Allen #205 Rookie Base Set PSA 10 Buffalo Bills NFL MVP",
       "url": "https://www.ebay.com/itm/860188313384?_skw=Josh+Allen+2018+Panini+Prizm+205&hash=itemc847380728:g:1kwAAeSwaO5rDJ32"
-     },
-     {
-      "auction": false,
-      "ends": "",
-      "price": 743.99,
-      "title": "2018 Panini Prizm Josh Allen Rookie RC #205 PSA 10 GEM MINT Buffalo Bills",
-      "url": "https://www.ebay.com/itm/128225424704?_skw=Josh+Allen+2018+Panini+Prizm+205&hash=item1ddad4b540:g:TRIAAeSwJX1rDYur"
      },
      {
       "auction": false,
@@ -1163,10 +1141,17 @@
       "price": 824.99,
       "title": "2018 Panini Prizm #205 Josh Allen PSA 10 Buffalo Bills Rookie",
       "url": "https://www.ebay.com/itm/860183307804?_skw=Josh+Allen+2018+Panini+Prizm+205&hash=itemc846eba61c:g:w3YAAeSwJQlrCg1z"
+     },
+     {
+      "auction": false,
+      "ends": "",
+      "price": 825.0,
+      "title": "2018 Panini Prizm Josh Allen #205 Rookie RC Card PSA 10 Gem Mint",
+      "url": "https://www.ebay.com/itm/206713117724?_skw=Josh+Allen+2018+Panini+Prizm+205&hash=item30210fdc1c:g:V9YAAeSw9rpq~xoZ"
      }
     ],
-    "count": 13,
-    "low": 740.0,
+    "count": 9,
+    "low": 725.0,
     "typical": 850.0
    },
    "query": "Josh Allen 2018 Panini Prizm 205",
@@ -1176,16 +1161,16 @@
      {
       "auction": false,
       "ends": "",
-      "price": 149.99,
-      "title": "2018 Panini Prizm Football #205 - Josh Allen Rookie (RC) - Buffalo Bills",
-      "url": "https://www.ebay.com/itm/840182937483?_skw=Josh+Allen+2018+Panini+Prizm+205&hash=itemc39ece378b:g:uOAAAeSw9xVq7SwA"
+      "price": 128.4,
+      "title": "2018 PaniniPrizm Josh Allen #205 Rookie RC Investment!",
+      "url": "https://www.ebay.com/itm/267843962981?_skw=Josh+Allen+2018+Panini+Prizm+205&hash=item3e5cbe8865:g:h-0AAeSws8Rq-SSF"
      },
      {
       "auction": false,
       "ends": "",
-      "price": 159.0,
-      "title": "2018 PaniniPrizm Josh Allen #205 Rookie RC Investment! Clean",
-      "url": "https://www.ebay.com/itm/267843962981?_skw=Josh+Allen+2018+Panini+Prizm+205&hash=item3e5cbe8865:g:h-0AAeSws8Rq-SSF"
+      "price": 160.0,
+      "title": "2018 Panini Prizm - Rookie Josh Allen #205 (RC)",
+      "url": "https://www.ebay.com/itm/147712470461?_skw=Josh+Allen+2018+Panini+Prizm+205&hash=item2264596dbd:g:idQAAeSwX2trEY-h"
      },
      {
       "auction": false,
@@ -1195,9 +1180,9 @@
       "url": "https://www.ebay.com/itm/287757954955?_skw=Josh+Allen+2018+Panini+Prizm+205&hash=item42ffb5ef8b:g:zL4AAeSwdd1rBuEc"
      }
     ],
-    "count": 18,
-    "low": 149.99,
-    "typical": 189.99
+    "count": 15,
+    "low": 128.4,
+    "typical": 180.0
    }
   },
   "81fa9251-c969-4776-b51f-12c5bc18091b": {
@@ -1288,9 +1273,9 @@
       "url": "https://www.ebay.com/itm/800719428031?_skw=Justin+Herbert+2020+Donruss+Optic+153&hash=itemba6e98d9bf:g:304AAeSw~UZquAso"
      }
     ],
-    "count": 16,
+    "count": 15,
     "low": 8.99,
-    "typical": 10.38
+    "typical": 10.0
    }
   },
   "95363662-33bf-440c-afdb-88c3939e351d": {
@@ -1300,9 +1285,16 @@
      {
       "auction": false,
       "ends": "",
-      "price": 319.44,
+      "price": 309.86,
       "title": "2018 Panini Prizm #212 Lamar Jackson PSA 10 ROOKIE RC",
       "url": "https://www.ebay.com/itm/178496351885?_skw=Lamar+Jackson+2018+Panini+Prizm+212&hash=item298f362e8d:g:T7oAAeSweKZqqB3l"
+     },
+     {
+      "auction": false,
+      "ends": "",
+      "price": 309.86,
+      "title": "2018 Panini Prizm #212 Lamar Jackson PSA 10 ROOKIE RC",
+      "url": "https://www.ebay.com/itm/178524986159?_skw=Lamar+Jackson+2018+Panini+Prizm+212&hash=item2990eb1b2f:g:rlsAAeSwUtBqtUDN"
      },
      {
       "auction": false,
@@ -1310,18 +1302,11 @@
       "price": 349.95,
       "title": "2018 Panini Prizm #212 Lamar Jackson Rookie RC Ravens PSA 10 Gem Free Shipping",
       "url": "https://www.ebay.com/itm/960185121356?_skw=Lamar+Jackson+2018+Panini+Prizm+212&hash=itemdf8f7e3a4c:g:06IAAeSwJzhq9SYx"
-     },
-     {
-      "auction": false,
-      "ends": "",
-      "price": 350.0,
-      "title": "2018 PANINI PRIZM #212 LAMAR JACKSON ROOKIE RC PSA 10",
-      "url": "https://www.ebay.com/itm/307307776146?_skw=Lamar+Jackson+2018+Panini+Prizm+212&hash=item478cf88892:g:d6UAAeSwa9trC43j"
      }
     ],
-    "count": 4,
-    "low": 319.44,
-    "typical": 349.98
+    "count": 5,
+    "low": 309.86,
+    "typical": 349.95
    },
    "query": "Lamar Jackson 2018 Panini Prizm 212",
    "raw": {
@@ -1345,8 +1330,8 @@
       "auction": false,
       "ends": "",
       "price": 28.99,
-      "title": "⭐️Lamar Jackson #212 - 2018 Panini Prizm Rookie Base RC Baltimore Ravens",
-      "url": "https://www.ebay.com/itm/147253998579?_skw=Lamar+Jackson+2018+Panini+Prizm+212&hash=item224905b3f3:g:88EAAeSwCmBp3SUt"
+      "title": "Panini 2018 Prizm Lamar Jackson RC Base #212 Baltimore Ravens",
+      "url": "https://www.ebay.com/itm/147712567079?_skw=Lamar+Jackson+2018+Panini+Prizm+212&hash=item22645ae727:g:Mm8AAeSwpiZrEaJ8"
      }
     ],
     "count": 20,
@@ -1363,21 +1348,21 @@
       "ends": "",
       "price": 91.99,
       "title": "2018 LAMAR JACKSON PSA 10 Gem Mint Panini Score #352 (RC)",
-      "url": "https://www.ebay.com/itm/117432400976?_skw=Lamar+Jackson+2018+Score+352&hash=item1b57843c50:g:yN4AAeSwVqpqt5u-&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kqvZx0RytiJa6qDCt8tNx0r5fEE%2BsXfsfYfuUNaDByrrA1lRssLGvWVy2aghbgLdopTUMwQdvGqIvtFF7lM7ppKQo6ljBOToglpwv%2FORNfZ9uBsIPypdEGFnupGsD%2BD%2BW3nn1qeap%2Bjm5ddwM9uUQaywTaVSIRPqqF1QmzHkJ6IVHyY9Z%2B%2FfTgt4kTxS6GQF2cvk%2Fj1YZOZ39Iu6Qf05doCryerYRddrNZlbrYEzFfs7IrL10cjk3e0oXc2OD1Q03VL72weYA6H%2F9Z9YfxT33QqMK7TEsLj8eD3Tu565brDwfHRe7NNo8k3GgleYIB1I0%3D"
+      "url": "https://www.ebay.com/itm/117432400976?_skw=Lamar+Jackson+2018+Score+352&hash=item1b57843c50:g:yN4AAeSwVqpqt5u-&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kqvZx0RytiJa6qDCt8tNx0r5fEE%2BsXfsfYfuUNaDByrrA1lRssLGvWVy2aghbgLdopTUMwQdvGqIvtFF7lM7ppKQo6ljBOToglpwv%2FORNfZ9uBsIPypdEGFnupGsD%2BD%2BUsg8Tf2peL3TRh9MK5D9%2BVnNDo%2FkWbmuH%2FdgPvP%2FenVdHOtCkuGHk5fCVJZIqezjDU9G8Kk%2FKsshCc9MPswNqpo70R%2Bn28BjjhfmmIsT0nlnvvjXJsDGce%2FQP0PBRpbLvnQECaUW8sr322c3%2F070l8p3wHfN7671g5blLrI9QHtP91uSk2Tv5yR9SjzmqQVco%3D"
      },
      {
       "auction": false,
       "ends": "",
       "price": 125.0,
       "title": "2018 Panini Score Lamar Jackson #352 Rookie RC PSA 10",
-      "url": "https://www.ebay.com/itm/137688258776?_skw=Lamar+Jackson+2018+Score+352&hash=item200edc18d8:g:dlcAAeSwKX9ql3El&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7k25sTU2CrYIuiAmc9BnOgmTs4MgyhpPFBcw%2FElhV3U9MR70Tml%2B6Wvoqq%2BgOg0uvRkCbvKNVsrEK4LtpDWIv5JtgLTESHgcsykIUOMDGLoPWK4mfzwFEjQviHvVgx2FSQaB%2FFccaaACysaXFgnUzgK2SbsxrkzempcR1ecLrnKRV23KKVBg3TobauARCtB3TSjglSFRokNpGT%2F%2BHgGxWtIn9deXLdCIU2eD0GCPvQJ9xNAtPBjyrlL1t27ZTKeptZPUv3BlkJPpZgPUxVSOqVFVySui5H2UzT60qtR5O8Paaf1cVRotPEsfzcNQPtf650%3D"
+      "url": "https://www.ebay.com/itm/137688258776?_skw=Lamar+Jackson+2018+Score+352&hash=item200edc18d8:g:dlcAAeSwKX9ql3El&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7k25sTU2CrYIuiAmc9BnOgmTs4MgyhpPFBcw%2FElhV3U9MR70Tml%2B6Wvoqq%2BgOg0uvRkCbvKNVsrEK4LtpDWIv5JtgLTESHgcsykIUOMDGLoPWK4mfzwFEjQviHvVgx2FSTsuVsj7L2Rr1AaBS4QTq8BfOq4Lw%2FtJ8v2Q1RbOPeSJOB7zMbgelWXyVSQEBJMfUREos4Xbd2W7rVByxlrXBl7DmqD9vBAXOGTPcFqPIzgY792NkaAWeFYl4KvPTLNcBcR20Ep6YdCa%2FdvmeCeF%2BnCJxtYUQRUOBNfo3iyuBYwrByY%2B%2B%2B9bdTI6lmEjQ%2FBDlw%3D"
      },
      {
       "auction": false,
       "ends": "",
       "price": 184.99,
       "title": "LAMAR JACKSON Rookie Rc 2018 Panini Score #352 PSA 10 GEM MT Ravens",
-      "url": "https://www.ebay.com/itm/324828374732?_skw=Lamar+Jackson+2018+Score+352&hash=item4ba147a6cc:g:Uf8AAOSwIs9fgedj&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nGp3an0gWHa6agBmX%2Blq%2B5IH2kA69Lv8xndn9q%2BIv1CMNMnj1PkmYx61gkeKRn8UC7gZHpqByiKkX%2BpqXRfqm0oujir5SbKSFYxWc4F3GB5g8eqYGZNgk9lmYjKR8ln4Jb7JaDh8vSi8TVn025Vo9zVqS1oNq39sMjtqjCl%2FeEqi6XEyTQ%2BgTgco38lvxzumx9NFrv%2Bz0%2FVTSogWaRUaPcfk4gaSe1swISEWHtW5ssC%2F2A8%2Bxl48Y7HWDu0q2nUeLLg6ZuC14%2Bqf8WPSgdZW%2BV4mMfwmi1NfH5nvxkxec0dxzDy53jOrURKkW6nRnq0xg%3D"
+      "url": "https://www.ebay.com/itm/324828374732?_skw=Lamar+Jackson+2018+Score+352&hash=item4ba147a6cc:g:Uf8AAOSwIs9fgedj&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nGp3an0gWHa6agBmX%2Blq%2B5IH2kA69Lv8xndn9q%2BIv1CMNMnj1PkmYx61gkeKRn8UC7gZHpqByiKkX%2BpqXRfqm0oujir5SbKSFYxWc4F3GB5g8eqYGZNgk9lmYjKR8ln4Lu8nlRnUWsWM2G76qY8QdVUrDwMUDeimQlMh8lct7xtDPiKr1DxI4QCAZkUMh7%2FmqzFu%2F6Wo6OpsNH1reATo2aA76k2sy6AHKBPIyvGfZKSEDuvnq2uQeaxrgLBFR8FAdPH0KDZrIG7hpE38szMEvgYjHsBZKk7QlKwKoqJP8U%2F6MRtV3O%2BoUyMeNE%2FRDa2XI%3D"
      }
     ],
     "count": 3,
@@ -1412,7 +1397,7 @@
     ],
     "count": 74,
     "low": 2.99,
-    "typical": 5.36
+    "typical": 5.49
    }
   },
   "96f7eaa7-7c0b-4284-95ac-056d5b923893": {
@@ -1483,40 +1468,33 @@
      {
       "auction": false,
       "ends": "",
+      "price": 924.95,
+      "title": "2015 PANINI PRIZM NIKOLA JOKIC #335 PRIZM ROOKIE RC GEM MINT PSA 10",
+      "url": "https://www.ebay.com/itm/900142941222?_skw=Nikola+Jokic+2015+Panini+Prizm+335&hash=itemd194b34426:g:e4QAAeSwcYNrEYnY"
+     },
+     {
+      "auction": false,
+      "ends": "",
+      "price": 990.0,
+      "title": "Panini 2015 Prizm Nikola Jokic RC Base #335 PSA 10 Denver Nuggets",
+      "url": "https://www.ebay.com/itm/206727270363?_skw=Nikola+Jokic+2015+Panini+Prizm+335&hash=item3021e7cfdb:g:QfQAAeSwsF5rBzlC"
+     },
+     {
+      "auction": false,
+      "ends": "",
       "price": 995.0,
       "title": "2015 PANINI PRIZM #335 NIKOLA JOKIC ROOKIE RC PSA 10",
       "url": "https://www.ebay.com/itm/900121423895?_skw=Nikola+Jokic+2015+Panini+Prizm+335&hash=itemd1936af017:g:j9MAAeSw-WFrBxZS"
-     },
-     {
-      "auction": false,
-      "ends": "",
-      "price": 999.99,
-      "title": "2015-16 Panini Prizm Nikola Jokic #335 RC Nuggets PSA 10",
-      "url": "https://www.ebay.com/itm/960267570176?_skw=Nikola+Jokic+2015+Panini+Prizm+335&hash=itemdf94684c00:g:lhIAAeSwC7FrEQBY"
-     },
-     {
-      "auction": false,
-      "ends": "",
-      "price": 1050.0,
-      "title": "2015 PANINI PRIZM #335 NIKOLA JOKIC ROOKIE RC PSA 10",
-      "url": "https://www.ebay.com/itm/900099786073?_skw=Nikola+Jokic+2015+Panini+Prizm+335&hash=itemd19220c559:g:0iQAAeSw9mFq~Mf8"
      }
     ],
-    "count": 12,
-    "low": 995.0,
-    "typical": 1239.99
+    "count": 14,
+    "low": 924.95,
+    "typical": 1199.49
    },
    "query": "Nikola Jokic 2015 Panini Prizm 335",
    "raw": {
     "auctions": 0,
     "cheapest": [
-     {
-      "auction": false,
-      "ends": "",
-      "price": 157.99,
-      "title": "Panini Prizm 2015-16 Nikola Jokic Rookie RC #335 Rookies Base Denver Nuggets",
-      "url": "https://www.ebay.com/itm/960247218247?_skw=Nikola+Jokic+2015+Panini+Prizm+335&hash=itemdf9331c047:g:qFIAAeSwX59rCfLD"
-     },
      {
       "auction": false,
       "ends": "",
@@ -1529,25 +1507,25 @@
       "ends": "",
       "price": 250.0,
       "title": "Panini 2015-16 Prizm Rookies Nikola Jokic RC #335 Denver Nuggets Base Set",
-      "url": "https://www.ebay.com/itm/336878399136?_skw=Nikola+Jokic+2015+Panini+Prizm+335&hash=item4e6f846ea0:g:nTgAAeSw4k9q6qtl&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lHqt11T4dLwxjsfV7u1tQGRCeQtOd5D4%2FuEzTFbH440fSfdlM1nQcKDIqzOAoZtOZxxtjfaPhP5YPEf7DenyYDg6dFMfFkhIDlrxZkqear%2FG4lrkY1NHtZjE%2FCIMFUGDNzRaYUZnG%2Fx1Nfo%2BMm3zTtBqZQxAidzYb0WFscM3euZahKmveDQYyAwoAL4LfIa5dLjJ3v9ww%2FcmqHTtaPbKX288nnpZN7tUTQIE1MbpADwTlk99OPKVl6OfWNkrJJot3QS5dN81LwmKHIHoV%2FnN7EF%2BOsO4b4EzFCjK5n0mIAynya2%2B7lkUq3tgZfcSE53EU%3D"
+      "url": "https://www.ebay.com/itm/336878399136?_skw=Nikola+Jokic+2015+Panini+Prizm+335&hash=item4e6f846ea0:g:nTgAAeSw4k9q6qtl&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lHqt11T4dLwxjsfV7u1tQGRCeQtOd5D4%2FuEzTFbH440fSfdlM1nQcKDIqzOAoZtOZxxtjfaPhP5YPEf7DenyYDg6dFMfFkhIDlrxZkqear%2FG4lrkY1NHtZjE%2FCIMFUGDMwxbRoK1wMh1zli4N6tUel7k1TEe9smWQXKUGp4ptmVzFmwmdGECBaYvoidfrS3MSw4L576QOrao9MivgrYV%2FwXtvEJlt3iqWRTKq97r0QJo6RMd5GNvPJ2rYYg2ygSz50bkgaK9Jltx2ybgqSxmIwdRPSXnknvV%2FJiYFEjJAHc3BlDMz1Jt2BRihiY1qW%2BKQ%3D"
+     },
+     {
+      "auction": false,
+      "ends": "",
+      "price": 259.95,
+      "title": "Nikola Jokic 2015-16 Panini Prizm Rookie Card #335 (Scratches)",
+      "url": "https://www.ebay.com/itm/317993463793?_skw=Nikola+Jokic+2015+Panini+Prizm+335&hash=item4a09e32ff1:g:~JAAAeSwKO1psw0n"
      }
     ],
-    "count": 13,
-    "low": 157.99,
-    "typical": 349.99
+    "count": 12,
+    "low": 249.99,
+    "typical": 359.3
    }
   },
   "a3f0e0f7-560f-4cfc-a7ea-2d56bf05f7e9": {
    "psa10": {
     "auctions": 0,
     "cheapest": [
-     {
-      "auction": false,
-      "ends": "",
-      "price": 1388.99,
-      "title": "2009 Upper Deck Stephen Curry Rookie Card #234 -PSA 10",
-      "url": "https://www.ebay.com/itm/820206447598?_skw=Stephen+Curry+2009+Upper+Deck+234&hash=itembef81d2bee:g:5XIAAeSwBk1qvdoh"
-     },
      {
       "auction": false,
       "ends": "",
@@ -1558,14 +1536,14 @@
      {
       "auction": false,
       "ends": "",
-      "price": 2000.0,
+      "price": 1800.0,
       "title": "Upper Deck 2009-10 Star Rookies Stephen Curry RC #234 PSA 10 Warriors",
       "url": "https://www.ebay.com/itm/206600996858?_skw=Stephen+Curry+2009+Upper+Deck+234&hash=item301a6107fa:g:cYMAAeSwh3Zqwdth"
      }
     ],
-    "count": 3,
-    "low": 1388.99,
-    "typical": 1659.0
+    "count": 2,
+    "low": 1659.0,
+    "typical": 1729.5
    },
    "query": "Stephen Curry 2009 Upper Deck 234",
    "raw": {
@@ -1589,13 +1567,13 @@
       "auction": false,
       "ends": "",
       "price": 200.0,
-      "title": "2009-10 Upper Deck - Star Rookies Stephen Curry #234 (RC)",
-      "url": "https://www.ebay.com/itm/358537550388?_skw=Stephen+Curry+2009+Upper+Deck+234&hash=item537a80da34:g:tQsAAeSwwplp~4nj"
+      "title": "Upper Deck 2009-10 - Star Rookies Stephen Curry #234 Rookie Base Set",
+      "url": "https://www.ebay.com/itm/860201709638?_skw=Stephen+Curry+2009+Upper+Deck+234&hash=itemc848047046:g:nPcAAeSwhpdrEhDl"
      }
     ],
-    "count": 19,
+    "count": 20,
     "low": 180.0,
-    "typical": 300.0
+    "typical": 299.98
    }
   },
   "a73bbc75-1a41-4023-9251-f4243c013952": {
@@ -1608,18 +1586,11 @@
       "price": 5500.0,
       "title": "LeBron James 2003 Bowman #123 ROOKIE PSA 10 🐐💎📈",
       "url": "https://www.ebay.com/itm/960136509415?_skw=LeBron+James+2003+Bowman+123&hash=itemdf8c9877e7:g:QuYAAeSwu5FqsifQ"
-     },
-     {
-      "auction": false,
-      "ends": "",
-      "price": 5750.0,
-      "title": "2003 Lebron James Bowman PSA 10 #123 RC ",
-      "url": "https://www.ebay.com/itm/267828368770?_skw=LeBron+James+2003+Bowman+123&hash=item3e5bd09582:g:mZQAAeSwc8Nq5ORG"
      }
     ],
-    "count": 2,
+    "count": 1,
     "low": 5500.0,
-    "typical": 5625.0
+    "typical": 5500.0
    },
    "query": "LeBron James 2003 Bowman 123",
    "raw": {
@@ -1628,16 +1599,16 @@
      {
       "auction": false,
       "ends": "",
-      "price": 425.0,
-      "title": "2003-04 Bowman Rookies & Stars - Rookies LeBron James #123 (RC)",
-      "url": "https://www.ebay.com/itm/800994703597?_skw=LeBron+James+2003+Bowman+123&hash=itemba7f0138ed:g:h0gAAeSwba9rEIMy"
+      "price": 400.0,
+      "title": "Topps 2003-04 Bowman Rookies & Stars LeBron James #123 Rookie Cavaliers",
+      "url": "https://www.ebay.com/itm/336920469594?_skw=LeBron+James+2003+Bowman+123&hash=item4e7206605a:g:micAAeSw73tq35DN"
      },
      {
       "auction": false,
       "ends": "",
-      "price": 490.0,
-      "title": "Topps 2003-04 Bowman Rookies & Stars LeBron James #123 Rookie Cavaliers",
-      "url": "https://www.ebay.com/itm/336920469594?_skw=LeBron+James+2003+Bowman+123&hash=item4e7206605a:g:micAAeSw73tq35DN&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kYGhyZjfifZHAl%2Fpge7zmGffExTerM%2BiPQ49Y%2B0%2FdsfJU%2FmRSK2UsCHUHy56YQbr2329ST%2BknFSD8MB3yTktRinmvBO3ABnG1FasuxOZSFTWIi%2BtaqOuNGoB9375edr1zKBGaMj8gY5LA8oMzKvoprzf4DiXSZz3oYTlcM3zPbc5qDX4cZnL48XTUeeSLZwN1gUP42hRwACLwZ5M9XwGRoOOm0kJkAaIsj83lp1w7qbP3178N9Ky2z%2FmDKmcEfsPRaT4DSfxJ9DEb%2Fjtq1ZpnM5wqsd0gh14K1qaBuRU9IKzPyAsojrg70C4ZPPwK28FY%3D"
+      "price": 445.0,
+      "title": "LeBron James 2003-04 Bowman Rookies and Stars #123 Rookie Cavaliers Topps",
+      "url": "https://www.ebay.com/itm/137954162247?_skw=LeBron+James+2003+Bowman+123&hash=item201eb57647:g:D6cAAeSwwG9rA5A2"
      },
      {
       "auction": false,
@@ -1648,7 +1619,7 @@
      }
     ],
     "count": 15,
-    "low": 425.0,
+    "low": 400.0,
     "typical": 699.0
    }
   },
@@ -1689,16 +1660,16 @@
      {
       "auction": false,
       "ends": "",
-      "price": 3.99,
-      "title": "2018 Topps Chrome Update #HMT31 Ronald Acuna Jr. RC Atlanta Braves Rookie",
-      "url": "https://www.ebay.com/itm/168879593283?_skw=Ronald+Acuna+2018+Topps+Chrome+Update+HMT31&hash=item2752021743:g:d3cAAeSwl3JrAsZ8"
+      "price": 2.99,
+      "title": "2018 Topps Chrome Update #HMT31 Ronald Acuna Jr. Atlanta Braves J02",
+      "url": "https://www.ebay.com/itm/137806487034?_skw=Ronald+Acuna+2018+Topps+Chrome+Update+HMT31&hash=item2015e81dfa:g:pJsAAeSwPD5qsabO"
      },
      {
       "auction": false,
       "ends": "",
       "price": 3.99,
-      "title": "2018 Topps Chrome Update #HMT31 Ronald Acuna Jr. Atlanta Braves J02",
-      "url": "https://www.ebay.com/itm/137806487034?_skw=Ronald+Acuna+2018+Topps+Chrome+Update+HMT31&hash=item2015e81dfa:g:pJsAAeSwPD5qsabO"
+      "title": "2018 Topps Chrome Update #HMT31 Ronald Acuna Jr. RC Atlanta Braves Rookie",
+      "url": "https://www.ebay.com/itm/168879593283?_skw=Ronald+Acuna+2018+Topps+Chrome+Update+HMT31&hash=item2752021743:g:d3cAAeSwl3JrAsZ8"
      },
      {
       "auction": false,
@@ -1708,8 +1679,8 @@
       "url": "https://www.ebay.com/itm/158020813179?_skw=Ronald+Acuna+2018+Topps+Chrome+Update+HMT31&hash=item24cac6417b:g:aiwAAeSwzEZqOutx"
      }
     ],
-    "count": 43,
-    "low": 3.99,
+    "count": 44,
+    "low": 2.99,
     "typical": 8.0
    }
   },
@@ -1739,7 +1710,7 @@
       "url": "https://www.ebay.com/itm/940126043865?_skw=Giannis+Antetokounmpo+2013+Panini+Prestige+175&hash=itemdae3e0fed9:g:HzsAAeSw5ktq3Mw-"
      }
     ],
-    "count": 9,
+    "count": 7,
     "low": 225.0,
     "typical": 249.99
    },
@@ -1758,20 +1729,20 @@
       "auction": false,
       "ends": "",
       "price": 30.0,
-      "title": "Panini 2013-14 Prestige Giannis Antetokounmpo #175 Rookie RC Base Bucks",
-      "url": "https://www.ebay.com/itm/900128082601?_skw=Giannis+Antetokounmpo+2013+Panini+Prestige+175&hash=itemd193d08aa9:g:SXgAAeSwq0JrCmTE"
+      "title": "Panini 2013-14 Prestige Giannis Antetokounmpo RC Base #175 Bucks",
+      "url": "https://www.ebay.com/itm/800948702460?_skw=Giannis+Antetokounmpo+2013+Panini+Prestige+175&hash=itemba7c434cfc:g:HQsAAeSwzIZrAhzF"
      },
      {
       "auction": false,
       "ends": "",
       "price": 30.0,
-      "title": "Panini 2013-14 Prestige Giannis Antetokounmpo RC Base #175 Bucks",
-      "url": "https://www.ebay.com/itm/800948702460?_skw=Giannis+Antetokounmpo+2013+Panini+Prestige+175&hash=itemba7c434cfc:g:HQsAAeSwzIZrAhzF"
+      "title": "Panini 2013-14 Prestige Giannis Antetokounmpo #175 Rookie RC Base Bucks",
+      "url": "https://www.ebay.com/itm/900128082601?_skw=Giannis+Antetokounmpo+2013+Panini+Prestige+175&hash=itemd193d08aa9:g:SXgAAeSwq0JrCmTE"
      }
     ],
-    "count": 30,
+    "count": 40,
     "low": 22.0,
-    "typical": 39.99
+    "typical": 44.99
    }
   },
   "bee4e4b6-e71c-43c5-8859-a0db8739517a": {
@@ -1825,20 +1796,13 @@
     ],
     "count": 8,
     "low": 222.15,
-    "typical": 316.59
+    "typical": 316.58
    }
   },
   "d0543e9e-5cd5-4ed3-922e-31a2172c47ad": {
    "psa10": {
     "auctions": 0,
     "cheapest": [
-     {
-      "auction": false,
-      "ends": "",
-      "price": 39.0,
-      "title": "2018 Topps Update #US300 Juan Soto PSA 10",
-      "url": "https://www.ebay.com/itm/128143257342?_skw=Juan+Soto+2018+Topps+Update+US300&hash=item1dd5eeeefe:g:6P4AAeSwo-lqqT6a"
-     },
      {
       "auction": false,
       "ends": "",
@@ -1849,26 +1813,26 @@
      {
       "auction": false,
       "ends": "",
+      "price": 44.99,
+      "title": "2018 Topps Update #US300 Juan Soto Batting Nationals RC Rookie PSA 10 GEM MINT",
+      "url": "https://www.ebay.com/itm/398434612947?_skw=Juan+Soto+2018+Topps+Update+US300&hash=item5cc48db6d3:g:~cwAAeSw4z9quADD"
+     },
+     {
+      "auction": false,
+      "ends": "",
       "price": 45.0,
-      "title": "2018 TOPPS UPDATE #US300 JUAN SOTO ROOKIE RC PSA 10",
-      "url": "https://www.ebay.com/itm/880170190791?_skw=Juan+Soto+2018+Topps+Update+US300&hash=itemccee3b47c7:g:SIkAAeSwR~lrD5Qw"
+      "title": "2018 Topps Update #US300 Juan Soto PSA 10",
+      "url": "https://www.ebay.com/itm/177334154165?_skw=Juan+Soto+2018+Topps+Update+US300&hash=item2949f073b5:g:jmQAAeSwjHtom7Sp"
      }
     ],
-    "count": 8,
-    "low": 39.0,
+    "count": 4,
+    "low": 44.99,
     "typical": 45.0
    },
    "query": "Juan Soto 2018 Topps Update US300",
    "raw": {
     "auctions": 0,
     "cheapest": [
-     {
-      "auction": false,
-      "ends": "",
-      "price": 5.0,
-      "title": "Topps 2018 Update Series Juan Soto RC Base Set #US300 Nationals Vertical",
-      "url": "https://www.ebay.com/itm/147710010551?_skw=Juan+Soto+2018+Topps+Update+US300&hash=item226433e4b7:g:6ewAAeSwDvZrEENy"
-     },
      {
       "auction": false,
       "ends": "",
@@ -1882,11 +1846,18 @@
       "price": 7.99,
       "title": "2018 Topps Update Juan Soto Rookie RC #US300 Nationals",
       "url": "https://www.ebay.com/itm/364250417998?_skw=Juan+Soto+2018+Topps+Update+US300&hash=item54cf044b4e:g:AnYAAOSws-9kWcRY"
+     },
+     {
+      "auction": false,
+      "ends": "",
+      "price": 8.75,
+      "title": "2018 Topps Juan Soto (RC) #US300",
+      "url": "https://www.ebay.com/itm/336840095362?_skw=Juan+Soto+2018+Topps+Update+US300&hash=item4e6d3bf682:g:GLUAAeSwygRqy~AR"
      }
     ],
     "count": 17,
-    "low": 5.0,
-    "typical": 10.0
+    "low": 7.3,
+    "typical": 10.8
    }
   },
   "d6962c21-6e1a-4832-a894-69350de92fbf": {
@@ -1923,7 +1894,7 @@
       "url": "https://www.ebay.com/itm/900127434306?_skw=Joel+Embiid+2014+NBA+Hoops+263&hash=itemd193c6a642:g:~o4AAeSwHwlrChJ2"
      }
     ],
-    "count": 44,
+    "count": 45,
     "low": 3.99,
     "typical": 9.99
    }
@@ -1951,7 +1922,7 @@
       "ends": "",
       "price": 50.0,
       "title": "2018 Topps Allen & Ginter Ronald Acuna Jr. ROOKIE #207 PSA 10 GEM MINT",
-      "url": "https://www.ebay.com/itm/358121540867?_skw=Ronald+Acuna+2018+Topps+Allen+%26+Ginter+207&hash=item5361b50d03:g:oAoAAeSwtJ1ocCns&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7kwIzXrF0ldfojkgw07am%2Bv0yptbvWTNWWIno1EkVKqpH5hm%2FA33sRlZN3OCU%2FRO0Gz%2FcMZbjtpog%2BnRnUPmwNTgGToAN%2FFv3XWzzcjlBXjLBiz3aFx16wNGUOk8PIpjWGMQGDNcrcMluxVh%2F0PTRX0S8i5yDXQPdK%2Bi9LAY5vT6gKwI6%2BZbk21sjw5dltR9sLYD%2FHMuY7c5F3sOE4qMVtXIGtGwkzO3PLl%2FLMdXduweIKoAiUqfgsLXNdv7d7loCMrusg%2BHLziVb%2BZ7eEb0%2BZvlQ9lCk6xvuRqpz5QLIcvYQ3Iy32dReN2%2FTeXSNT%2FxP1nU3OTf3BjT3MJMP%2F9PEJS"
+      "url": "https://www.ebay.com/itm/358121540867?_skw=Ronald+Acuna+2018+Topps+Allen+%26+Ginter+207&hash=item5361b50d03:g:oAoAAeSwtJ1ocCns&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7kwIzXrF0ldfojkgw07am%2Bv0yptbvWTNWWIno1EkVKqpH5hm%2FA33sRlZN3OCU%2FRO0Gz%2FcMZbjtpog%2BnRnUPmwNTgGToAN%2FFv3XWzzcjlBXjLBiz3aFx16wNGUOk8PIpjWGuc2zHmwyQfNuwun4FhDb2QvLD%2FDtJ%2FWeEJXtXvdaLQUkw9AKrAGl5NDD2jFTlfpaXVJJLn1vwJaq%2F0bORlR%2BKmvzckQsvKZe68j%2FCNkSFFIK6C1fKWwrgJZzyQuSw47Fx7Ai2EyJTFqtAqP2W5XhAG6AESWgcEqj%2BYjyD1%2BeBf%2Bgk25zI4qgNSkhmHmtX1TKJLdeR%2Bv%2BFAjarF4keRpWD"
      }
     ],
     "count": 8,
@@ -1980,13 +1951,13 @@
       "auction": false,
       "ends": "",
       "price": 5.0,
-      "title": "RONALD ACUNA JR 2018 TOPPS ALLEN & GINTER RC ROOKIE #207 ATLANTA BRAVES",
-      "url": "https://www.ebay.com/itm/298536876053?_skw=Ronald+Acuna+2018+Topps+Allen+%26+Ginter+207&hash=item45822f3815:g:vBIAAeSwYexqZ3Oj"
+      "title": "2018 Topps Allen & Ginter Ronald Acuna Jr. #207 Rookie",
+      "url": "https://www.ebay.com/itm/147445468172?_skw=Ronald+Acuna+2018+Topps+Allen+%26+Ginter+207&hash=item22546f4c0c:g:TMMAAeSwqrFqW94U"
      }
     ],
-    "count": 48,
+    "count": 46,
     "low": 3.99,
-    "typical": 11.05
+    "typical": 10.3
    }
   },
   "e267487e-63a8-47d6-bad3-caa3e59ca905": {
@@ -2031,7 +2002,7 @@
       "url": "https://www.ebay.com/itm/860111442305?_skw=Justin+Herbert+2020+Panini+Absolute+167&hash=itemc842a31181:g:ymAAAeSwZJxq6rvA"
      }
     ],
-    "count": 80,
+    "count": 78,
     "low": 0.99,
     "typical": 1.99
    }
@@ -2080,7 +2051,7 @@
      {
       "auction": false,
       "ends": "",
-      "price": 281.53,
+      "price": 280.81,
       "title": "Panini Prestige 2009 Stephen Curry Rookie Golden State Warriors #157",
       "url": "https://www.ebay.com/itm/198824093901?_skw=Stephen+Curry+2009+Panini+Prestige+157&hash=item2e4ad6e8cd:g:TM8AAeSwTJJrBvHj"
      },
@@ -2092,9 +2063,9 @@
       "url": "https://www.ebay.com/itm/198786018605?_skw=Stephen+Curry+2009+Panini+Prestige+157&hash=item2e4891ed2d:g:CAgAAeSw8Ztq81KI"
      }
     ],
-    "count": 10,
+    "count": 11,
     "low": 249.0,
-    "typical": 362.5
+    "typical": 369.99
    }
   },
   "eb02f801-3ae9-4e2f-8acd-9d0302abe6a6": {
@@ -2153,7 +2124,7 @@
       "url": "https://www.ebay.com/itm/840173344377?_skw=Juan+Soto+2018+Bowman%27s+Best+29&hash=itemc39e3bd679:g:YgAAAeSwOlhrCvYB"
      }
     ],
-    "count": 39,
+    "count": 38,
     "low": 5.75,
     "typical": 15.99
    }
@@ -2162,13 +2133,6 @@
    "psa10": {
     "auctions": 0,
     "cheapest": [
-     {
-      "auction": false,
-      "ends": "",
-      "price": 175.99,
-      "title": "Panini 2013 Select Giannis Antetokounmpo #178 Rookie PSA 10 2013-14 READ DESC",
-      "url": "https://www.ebay.com/itm/840177163860?_skw=Giannis+Antetokounmpo+2013+Panini+Select+178&hash=itemc39e761e54:g:g-sAAeSwrV1q778v"
-     },
      {
       "auction": false,
       "ends": "",
@@ -2182,10 +2146,17 @@
       "price": 296.99,
       "title": "2013 PANINI SELECT GIANNIS ANTETOKOUNMPO #178 ROOKIE RC BUCKS PSA 10 GEM MT",
       "url": "https://www.ebay.com/itm/168857202134?_skw=Giannis+Antetokounmpo+2013+Panini+Select+178&hash=item2750ac6dd6:g:gKMAAeSwEQFq9bcY"
+     },
+     {
+      "auction": false,
+      "ends": "",
+      "price": 299.99,
+      "title": "Giannis Antetokounmpo 2013 Panini Select NBA RC Rookie #178 PSA 10 Gem Mt Bucks",
+      "url": "https://www.ebay.com/itm/407394112464?_skw=Giannis+Antetokounmpo+2013+Panini+Select+178&hash=item5eda94d3d0:g:dgEAAeSwP3prChvw"
      }
     ],
-    "count": 19,
-    "low": 175.99,
+    "count": 18,
+    "low": 270.0,
     "typical": 350.0
    },
    "query": "Giannis Antetokounmpo 2013 Panini Select 178",
@@ -2216,7 +2187,7 @@
     ],
     "count": 19,
     "low": 126.75,
-    "typical": 214.05
+    "typical": 208.55
    }
   },
   "f1661f13-de6e-469b-9cd6-d36fb04c718b": {
@@ -2245,7 +2216,7 @@
       "url": "https://www.ebay.com/itm/227627058130?_skw=Giannis+Antetokounmpo+2013+NBA+Hoops+275&hash=item34ffa143d2:g:pzIAAeSw6OJrA6C9"
      }
     ],
-    "count": 9,
+    "count": 10,
     "low": 150.0,
     "typical": 185.0
    },
@@ -2253,6 +2224,13 @@
    "raw": {
     "auctions": 1,
     "cheapest": [
+     {
+      "auction": false,
+      "ends": "",
+      "price": 29.99,
+      "title": "2013-14 Panini NBA Hoops - Giannis Antetokounmpo #275 (RC)",
+      "url": "https://www.ebay.com/itm/800958355158?_skw=Giannis+Antetokounmpo+2013+NBA+Hoops+275&hash=itemba7cd696d6:g:p2IAAeSwQBlrBORU"
+     },
      {
       "auction": false,
       "ends": "",
@@ -2266,18 +2244,11 @@
       "price": 33.48,
       "title": "2013-14 Panini Nba Hoops - Giannis Antetokounmpo #275 (RC)",
       "url": "https://www.ebay.com/itm/206684564597?_skw=Giannis+Antetokounmpo+2013+NBA+Hoops+275&hash=item301f5c2c75:g:bzQAAeSw3EBq8ISe"
-     },
-     {
-      "auction": false,
-      "ends": "",
-      "price": 34.99,
-      "title": "2013-14 Panini NBA Hoops - Giannis Antetokounmpo #275 (RC)",
-      "url": "https://www.ebay.com/itm/800958355158?_skw=Giannis+Antetokounmpo+2013+NBA+Hoops+275&hash=itemba7cd696d6:g:p2IAAeSwQBlrBORU"
      }
     ],
-    "count": 40,
+    "count": 37,
     "low": 29.99,
-    "typical": 49.99
+    "typical": 49.95
    }
   },
   "f74d5b3e-417b-4ebe-930b-edeec87dc3ab": {
@@ -2310,13 +2281,6 @@
      {
       "auction": false,
       "ends": "",
-      "price": 2400.0,
-      "title": "2009-10 Topps Stephen Curry #321 Rookie Amazing Eye Appeal",
-      "url": "https://www.ebay.com/itm/287582684419?_skw=Stephen+Curry+2009+Topps+321&hash=item42f5438503:g:lDUAAeSwPn5qpaqZ"
-     },
-     {
-      "auction": false,
-      "ends": "",
       "price": 2485.0,
       "title": "2009-10 Topps Stephen Curry RC #321",
       "url": "https://www.ebay.com/itm/336911674530?_skw=Stephen+Curry+2009+Topps+321&hash=item4e71802ca2:g:rxgAAeSwOj9rA6~Y"
@@ -2327,17 +2291,31 @@
       "price": 2900.0,
       "title": "Topps Stephen Curry Rookie Card 2009-10 Golden State Warriors #321",
       "url": "https://www.ebay.com/itm/307295608102?_skw=Stephen+Curry+2009+Topps+321&hash=item478c3edd26:g:0MwAAeSw~hxrAwdD"
+     },
+     {
+      "auction": false,
+      "ends": "",
+      "price": 3200.0,
+      "title": "Topps Stephen Curry Rookie Card 2009-10 Golden State Warriors #321",
+      "url": "https://www.ebay.com/itm/920188750903?_skw=Stephen+Curry+2009+Topps+321&hash=itemd63f860c37:g:u8YAAeSwJ1ZrCKtg"
      }
     ],
     "count": 6,
-    "low": 2400.0,
-    "typical": 3050.0
+    "low": 2485.0,
+    "typical": 3600.0
    }
   },
   "fbbde729-5afe-412e-b612-8bde026f0827": {
    "psa10": {
     "auctions": 0,
     "cheapest": [
+     {
+      "auction": false,
+      "ends": "",
+      "price": 189.99,
+      "title": "Lamar Jackson 2018 Donruss Optic #167 Rated Rookie RC PSA 10 Gem Mint Ravens",
+      "url": "https://www.ebay.com/itm/137983952170?_skw=Lamar+Jackson+2018+Donruss+Optic+167&hash=item20207c052a:g:06wAAeSwoM5rEbUl"
+     },
      {
       "auction": false,
       "ends": "",
@@ -2351,18 +2329,11 @@
       "price": 215.0,
       "title": "2018 PANINI DONRUSS OPTIC #167 LAMAR JACKSON ROOKIE RC PSA 10",
       "url": "https://www.ebay.com/itm/307314553264?_skw=Lamar+Jackson+2018+Donruss+Optic+167&hash=item478d5ff1b0:g:364AAeSwDAFrEEMo"
-     },
-     {
-      "auction": false,
-      "ends": "",
-      "price": 215.0,
-      "title": "2018 Donruss Optic Lamar Jackson #167 Rated Rookie PSA 10 GEM MINT Ravens RC",
-      "url": "https://www.ebay.com/itm/267857525699?_skw=Lamar+Jackson+2018+Donruss+Optic+167&hash=item3e5d8d7bc3:g:oMAAAeSweIZrC2pK"
      }
     ],
-    "count": 10,
-    "low": 200.0,
-    "typical": 230.64
+    "count": 9,
+    "low": 189.99,
+    "typical": 229.88
    },
    "query": "Lamar Jackson 2018 Donruss Optic 167",
    "raw": {
@@ -2390,9 +2361,9 @@
       "url": "https://www.ebay.com/itm/237115511179?_skw=Lamar+Jackson+2018+Donruss+Optic+167&hash=item37352f918b:g:67IAAeSwVRNqyHvx"
      }
     ],
-    "count": 18,
+    "count": 20,
     "low": 49.99,
-    "typical": 69.62
+    "typical": 72.5
    }
   },
   "fda530ab-e925-460e-ab88-63199ef975e9": {
@@ -2416,26 +2387,19 @@
      {
       "auction": false,
       "ends": "",
-      "price": 940.0,
-      "title": "2011 Topps Update - Mike Trout #US175 (RC) Base Baseball Card PSA 10",
-      "url": "https://www.ebay.com/itm/880143919216?_skw=Mike+Trout+2011+Topps+Update+US175&hash=itemccecaa6870:g:iCMAAeSw3iRrAyFv"
+      "price": 932.0,
+      "title": "2011 TOPPS UPDATE #US175 MIKE TROUT ROOKIE RC PSA 10 GEM MT MINT",
+      "url": "https://www.ebay.com/itm/128230435738?_skw=Mike+Trout+2011+Topps+Update+US175&hash=item1ddb212b9a:g:Vt0AAeSwh95rENgK"
      }
     ],
-    "count": 7,
+    "count": 6,
     "low": 895.0,
-    "typical": 949.0
+    "typical": 936.0
    },
    "query": "Mike Trout 2011 Topps Update US175",
    "raw": {
     "auctions": 0,
     "cheapest": [
-     {
-      "auction": false,
-      "ends": "",
-      "price": 254.99,
-      "title": "2011 Topps Update Series - Mike Trout #US175 (RC)",
-      "url": "https://www.ebay.com/itm/147705569024?_skw=Mike+Trout+2011+Topps+Update+US175&hash=item2263f01f00:g:SqwAAeSwLSdrDcLC"
-     },
      {
       "auction": false,
       "ends": "",
@@ -2446,17 +2410,24 @@
      {
       "auction": false,
       "ends": "",
-      "price": 274.99,
-      "title": "Topps 2011 Update Series Mike Trout RC Base #US175 Los Angeles Angels",
-      "url": "https://www.ebay.com/itm/336871907899?_skw=Mike+Trout+2011+Topps+Update+US175&hash=item4e6f21623b:g:7WwAAeSw5xJq5ccV"
+      "price": 299.99,
+      "title": "2011 Topps Update Mike Trout #US175 RC Angels",
+      "url": "https://www.ebay.com/itm/198843589853?_skw=Mike+Trout+2011+Topps+Update+US175&hash=item2e4c0064dd:g:7vMAAeSwT1ZrDd6P"
+     },
+     {
+      "auction": false,
+      "ends": "",
+      "price": 300.0,
+      "title": "Topps 2011 Update Series Mike Trout #US175 Rookie Base Los Angeles Angels",
+      "url": "https://www.ebay.com/itm/206733814575?_skw=Mike+Trout+2011+Topps+Update+US175&hash=item30224bab2f:g:gykAAeSwge1rC5hu"
      }
     ],
-    "count": 21,
-    "low": 254.99,
+    "count": 20,
+    "low": 265.0,
     "typical": 400.0
    }
   }
  },
  "source": "eBay Browse API (active listings, eBay US)",
- "updated": "2026-12-03T13:51Z"
+ "updated": "2026-12-04T19:53Z"
 }
