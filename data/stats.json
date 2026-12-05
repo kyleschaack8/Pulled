@@ -370,12 +370,12 @@
      [
       "AST",
       "2.4",
-      "125th"
+      "124th"
      ],
      [
       "FG%",
       "52.6",
-      "22nd"
+      "24th"
      ]
     ]
    },
@@ -1115,11 +1115,11 @@
    "espnId": "4361741",
    "experience": "5th Season",
    "injury": {
-    "comment": "Purdy (ankle) was listed as a limited participant in Thursday's practice, Eric Branch of the San Francisco Chronicle reports.",
-    "date": "2026-12-03",
+    "comment": "Head coach Kyle Shanahan said Friday that Purdy (ankle) will start Sunday's game at the Giants, Matt Barrows of The Athletic reports.",
+    "date": "2026-12-04",
     "returnDate": "2026-12-06",
     "status": "Questionable",
-    "type": "Ankle"
+    "type": "Personal"
    },
    "jersey": "13",
    "last5": [
@@ -1394,9 +1394,9 @@
    "espnId": "4432166",
    "experience": "6th Season",
    "injury": {
-    "comment": "Cunningham (knee) is listed as out for Wednesday's game versus Memphis.",
-    "date": "2026-12-02",
-    "returnDate": "2026-12-05",
+    "comment": "Cunningham (knee) won't play Saturday against the Celtics.",
+    "date": "2026-12-04",
+    "returnDate": "2026-12-13",
     "status": "Out",
     "type": "Knee"
    },
@@ -1440,7 +1440,7 @@
      [
       "REB",
       "5.1",
-      "81st"
+      "82nd"
      ],
      [
       "AST",
@@ -2336,7 +2336,7 @@
    "career": [
     [
      "PTS",
-     "21.8"
+     "22.0"
     ],
     [
      "REB",
@@ -2344,11 +2344,11 @@
     ],
     [
      "AST",
-     "5.0"
+     "5.1"
     ],
     [
      "FG%",
-     "46.9"
+     "47.0"
     ],
     [
      "3P%",
@@ -2367,7 +2367,7 @@
    "season": [
     [
      "PTS",
-     "24.6"
+     "25.2"
     ],
     [
      "REB",
@@ -2379,15 +2379,15 @@
     ],
     [
      "FG%",
-     "47.0"
+     "47.4"
     ],
     [
      "3P%",
-     "31.6"
+     "31.4"
     ],
     [
      "STL",
-     "2.2"
+     "2.1"
     ]
    ],
    "statsLabel": "Stats",
@@ -2396,23 +2396,23 @@
     "stats": [
      [
       "PTS",
-      "24.6",
-      "Tied-13th"
+      "25.2",
+      "9th"
      ],
      [
       "REB",
       "6.5",
-      "48th"
+      "49th"
      ],
      [
       "AST",
       "6.9",
-      "13th"
+      "12th"
      ],
      [
       "FG%",
-      "47.0",
-      "62nd"
+      "47.4",
+      "60th"
      ]
     ]
    },
@@ -2598,9 +2598,9 @@
    "espnId": "6606",
    "experience": "15th Season",
    "injury": {
-    "comment": "Lillard (calf) is listed as out for Thursday's game against Utah.",
-    "date": "2026-12-03",
-    "returnDate": "2026-12-05",
+    "comment": "Lillard (calf) has been ruled out for Saturday's game against Memphis.",
+    "date": "2026-12-05",
+    "returnDate": "2026-12-12",
     "status": "Out",
     "type": "Calf"
    },
@@ -2644,17 +2644,17 @@
      [
       "REB",
       "3.2",
-      "183rd"
+      "182nd"
      ],
      [
       "AST",
       "4.2",
-      "55th"
+      "57th"
      ],
      [
       "FG%",
       "39.1",
-      "128th"
+      "130th"
      ]
     ]
    },
@@ -2748,7 +2748,7 @@
      [
       "REB",
       "2.9",
-      "202nd"
+      "203rd"
      ],
      [
       "AST",
@@ -2758,7 +2758,7 @@
      [
       "FG%",
       "46.2",
-      "72nd"
+      "73rd"
      ]
     ]
    },
@@ -2852,7 +2852,7 @@
      [
       "REB",
       "4.4",
-      "Tied-108th"
+      "Tied-109th"
      ],
      [
       "AST",
@@ -2862,7 +2862,7 @@
      [
       "FG%",
       "48.5",
-      "50th"
+      "51st"
      ]
     ]
    },
@@ -3032,7 +3032,7 @@
    "career": [
     [
      "PTS",
-     "13.3"
+     "13.5"
     ],
     [
      "REB",
@@ -3044,7 +3044,7 @@
     ],
     [
      "FG%",
-     "51.0"
+     "51.2"
     ],
     [
      "3P%",
@@ -3063,11 +3063,11 @@
    "season": [
     [
      "PTS",
-     "19.0"
+     "19.6"
     ],
     [
      "REB",
-     "5.2"
+     "5.1"
     ],
     [
      "AST",
@@ -3075,11 +3075,11 @@
     ],
     [
      "FG%",
-     "52.5"
+     "53.0"
     ],
     [
      "3P%",
-     "31.7"
+     "31.9"
     ],
     [
      "STL",
@@ -3092,23 +3092,23 @@
     "stats": [
      [
       "PTS",
-      "19.0",
-      "Tied-40th"
+      "19.6",
+      "37th"
      ],
      [
       "REB",
-      "5.2",
-      "78th"
+      "5.1",
+      "81st"
      ],
      [
       "AST",
       "4.5",
-      "Tied-48th"
+      "50th"
      ],
      [
       "FG%",
-      "52.5",
-      "23rd"
+      "53.0",
+      "20th"
      ]
     ]
    },
@@ -3536,7 +3536,7 @@
      [
       "FG%",
       "60.4",
-      "6th"
+      "7th"
      ]
     ]
    },
@@ -4052,7 +4052,7 @@
      [
       "REB",
       "3.1",
-      "189th"
+      "188th"
      ],
      [
       "AST",
@@ -4062,7 +4062,7 @@
      [
       "FG%",
       "42.5",
-      "101st"
+      "104th"
      ]
     ]
    },
@@ -4109,8 +4109,8 @@
    "espnId": "4040715",
    "experience": "7th Season",
    "injury": {
-    "comment": "Hurts (calf) is expected to be held out of football activities for multiple months and miss the rest of the season after new imaging over the weekend revealed several blood clots in his lungs, Tom Pelissero of Netflix reports.",
-    "date": "2026-10-19",
+    "comment": "The NFL and NFLPA have launched an independent review of how the Eagles handled Hurts' blood clot diagnosis, Brooks Kubena, Jonathan Jones and Zach Berman of The Athletic report.",
+    "date": "2026-12-05",
     "returnDate": "2027-02-15",
     "status": "Injured Reserve",
     "type": "Calf"
@@ -4583,17 +4583,17 @@
      [
       "REB",
       "7.2",
-      "Tied-32nd"
+      "Tied-33rd"
      ],
      [
       "AST",
       "6.9",
-      "12th"
+      "13th"
      ],
      [
       "FG%",
       "42.0",
-      "105th"
+      "107th"
      ]
     ]
    },
@@ -4639,6 +4639,13 @@
    "draft": "2020: Rd 1, Pk 1 (CIN)",
    "espnId": "3915511",
    "experience": "7th Season",
+   "injury": {
+    "comment": "Burrow (ankle) is expected to play Sunday against the Browns, Geoff Hobson of the Bengals' official site reports.",
+    "date": "2026-12-04",
+    "returnDate": "2026-12-06",
+    "status": "Questionable",
+    "type": "Ankle"
+   },
    "jersey": "9",
    "last5": [
     [
@@ -4808,27 +4815,27 @@
    "season": [
     [
      "PTS",
-     "19.6"
+     "19.9"
     ],
     [
      "REB",
-     "9.2"
+     "9.1"
     ],
     [
      "AST",
-     "4.4"
+     "4.6"
     ],
     [
      "FG%",
-     "39.3"
+     "39.8"
     ],
     [
      "3P%",
-     "14.9"
+     "17.6"
     ],
     [
      "STL",
-     "0.9"
+     "1.0"
     ]
    ],
    "statsLabel": "Stats",
@@ -4837,22 +4844,22 @@
     "stats": [
      [
       "PTS",
-      "19.6",
-      ""
+      "19.9",
+      "35th"
      ],
      [
       "REB",
-      "9.2",
-      ""
+      "9.1",
+      "14th"
      ],
      [
       "AST",
-      "4.4",
-      ""
+      "4.6",
+      "44th"
      ],
      [
       "FG%",
-      "39.3",
+      "39.8",
       "127th"
      ]
     ]
@@ -5260,8 +5267,8 @@
    "espnId": "4038941",
    "experience": "7th Season",
    "injury": {
-    "comment": "Herbert (concussion) was listed as a full participant in Thursday's practice.",
-    "date": "2026-12-03",
+    "comment": "Herbert (concussion) is expected to start Sunday's game against the Buccaneers, Adam Schefter of ESPN reports.",
+    "date": "2026-12-05",
     "returnDate": "2026-12-06",
     "status": "Questionable",
     "type": "Concussion"
@@ -5551,9 +5558,9 @@
    "espnId": "6450",
    "experience": "16th Season",
    "injury": {
-    "comment": "Leonard (knee) is anticipated to be cleared for live contact this week, Blake Murphy of Sportsnet.ca reports.",
-    "date": "2026-12-02",
-    "returnDate": "2026-12-07",
+    "comment": "Leonard (knee) is expected to return in the coming weeks, per Shams Charania of ESPN.",
+    "date": "2026-12-04",
+    "returnDate": "2026-12-13",
     "status": "Out",
     "type": "Knee"
    },
@@ -5713,17 +5720,17 @@
      [
       "REB",
       "5.4",
-      "73rd"
+      "74th"
      ],
      [
       "AST",
       "3.8",
-      "Tied-63rd"
+      "Tied-64th"
      ],
      [
       "FG%",
       "52.3",
-      "24th"
+      "25th"
      ]
     ]
    },
@@ -5970,22 +5977,22 @@
      [
       "PTS",
       "17.3",
-      "51st"
+      "52nd"
      ],
      [
       "REB",
       "4.4",
-      "Tied-111th"
+      "Tied-112th"
      ],
      [
       "AST",
       "5.7",
-      "26th"
+      "25th"
      ],
      [
       "FG%",
       "40.7",
-      "117th"
+      "119th"
      ]
     ]
    },
@@ -6029,7 +6036,7 @@
     ],
     [
      "REB",
-     "7.5"
+     "7.4"
     ],
     [
      "AST",
@@ -6041,7 +6048,7 @@
     ],
     [
      "3P%",
-     "34.8"
+     "34.9"
     ],
     [
      "STL",
@@ -6056,23 +6063,23 @@
    "season": [
     [
      "PTS",
-     "17.5"
+     "18.1"
     ],
     [
      "REB",
-     "6.9"
-    ],
-    [
-     "AST",
      "6.8"
     ],
     [
+     "AST",
+     "6.7"
+    ],
+    [
      "FG%",
-     "50.7"
+     "51.5"
     ],
     [
      "3P%",
-     "34.8"
+     "38.4"
     ],
     [
      "STL",
@@ -6085,23 +6092,23 @@
     "stats": [
      [
       "PTS",
-      "17.5",
-      "49th"
+      "18.1",
+      "45th"
      ],
      [
       "REB",
-      "6.9",
-      "38th"
+      "6.8",
+      "41st"
      ],
      [
       "AST",
-      "6.8",
-      "14th"
+      "6.7",
+      "15th"
      ],
      [
       "FG%",
-      "50.7",
-      "31st"
+      "51.5",
+      "29th"
      ]
     ]
    },
@@ -6203,7 +6210,7 @@
      [
       "REB",
       "6.6",
-      "Tied-45th"
+      "Tied-46th"
      ],
      [
       "AST",
@@ -6213,7 +6220,7 @@
      [
       "FG%",
       "45.8",
-      "77th"
+      "79th"
      ]
     ]
    },
@@ -6365,8 +6372,8 @@
    "espnId": "4432708",
    "experience": "3rd Season",
    "injury": {
-    "comment": "Harrison (hamstring) is not practicing Friday, Aaron Wilson of KPRC 2 Houston reports.",
-    "date": "2026-12-04",
+    "comment": "Harrison (hamstring) is questionable for Sunday's game against the Steelers but is expected to play, Aaron Wilson of KPRC 2 Houston reports.",
+    "date": "2026-12-05",
     "returnDate": "2026-12-06",
     "status": "Questionable",
     "type": "Hamstring"
@@ -6797,7 +6804,7 @@
      [
       "FG%",
       "53.0",
-      "19th"
+      "21st"
      ]
     ]
    },
@@ -7642,13 +7649,6 @@
    "draft": "2018: Rd 1, Pk 2 (NYG)",
    "espnId": "3929630",
    "experience": "9th Season",
-   "injury": {
-    "comment": "Barkley (neck) was listed as a limited participant in Thursday's practice.",
-    "date": "2026-12-03",
-    "returnDate": "2026-12-06",
-    "status": "Questionable",
-    "type": "Neck"
-   },
    "jersey": "26",
    "last5": [
     [
@@ -7833,7 +7833,7 @@
      [
       "REB",
       "4.1",
-      "121st"
+      "122nd"
      ],
      [
       "AST",
@@ -8225,7 +8225,7 @@
      [
       "FG%",
       "50.0",
-      "Tied-37th"
+      "Tied-39th"
      ]
     ]
    },
@@ -8698,7 +8698,7 @@
    "career": [
     [
      "PTS",
-     "24.2"
+     "24.3"
     ],
     [
      "REB",
@@ -8710,11 +8710,11 @@
     ],
     [
      "FG%",
-     "49.1"
+     "49.2"
     ],
     [
      "3P%",
-     "34.0"
+     "34.1"
     ],
     [
      "STL",
@@ -8729,23 +8729,23 @@
    "season": [
     [
      "PTS",
-     "31.0"
+     "31.4"
     ],
     [
      "REB",
-     "12.5"
+     "12.2"
     ],
     [
      "AST",
-     "3.2"
+     "3.1"
     ],
     [
      "FG%",
-     "53.8"
+     "54.1"
     ],
     [
      "3P%",
-     "32.6"
+     "33.1"
     ],
     [
      "STL",
@@ -8758,22 +8758,22 @@
     "stats": [
      [
       "PTS",
-      "31.0",
+      "31.4",
       "3rd"
      ],
      [
       "REB",
-      "12.5",
+      "12.2",
       "4th"
      ],
      [
       "AST",
-      "3.2",
-      "Tied-82nd"
+      "3.1",
+      "86th"
      ],
      [
       "FG%",
-      "53.8",
+      "54.1",
       "16th"
      ]
     ]
@@ -9171,17 +9171,17 @@
      [
       "REB",
       "5.8",
-      "64th"
+      "65th"
      ],
      [
       "AST",
       "3.0",
-      "Tied-90th"
+      "Tied-91st"
      ],
      [
       "FG%",
       "60.5",
-      "5th"
+      "6th"
      ]
     ]
    },
@@ -9192,5 +9192,5 @@
   }
  },
  "source": "ESPN public data feeds (unofficial; replace with a licensed provider before launch)",
- "updated": "2026-12-04T19:11Z"
+ "updated": "2026-12-05T18:47Z"
 }
