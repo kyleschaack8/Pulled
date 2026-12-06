@@ -370,7 +370,7 @@
      [
       "AST",
       "2.4",
-      "124th"
+      "123rd"
      ],
      [
       "FG%",
@@ -1114,13 +1114,6 @@
    "draft": "2022: Rd 7, Pk 262 (SF)",
    "espnId": "4361741",
    "experience": "5th Season",
-   "injury": {
-    "comment": "Head coach Kyle Shanahan said Friday that Purdy (ankle) will start Sunday's game at the Giants, Matt Barrows of The Athletic reports.",
-    "date": "2026-12-04",
-    "returnDate": "2026-12-06",
-    "status": "Questionable",
-    "type": "Personal"
-   },
    "jersey": "13",
    "last5": [
     [
@@ -1396,7 +1389,7 @@
    "injury": {
     "comment": "Cunningham (knee) won't play Saturday against the Celtics.",
     "date": "2026-12-04",
-    "returnDate": "2026-12-13",
+    "returnDate": "2026-12-10",
     "status": "Out",
     "type": "Knee"
    },
@@ -1435,17 +1428,17 @@
      [
       "PTS",
       "24.2",
-      "16th"
+      ""
      ],
      [
       "REB",
       "5.1",
-      "82nd"
+      ""
      ],
      [
       "AST",
       "8.3",
-      "5th"
+      ""
      ],
      [
       "FG%",
@@ -2407,7 +2400,7 @@
      [
       "AST",
       "6.9",
-      "12th"
+      "11th"
      ],
      [
       "FG%",
@@ -2600,7 +2593,7 @@
    "injury": {
     "comment": "Lillard (calf) has been ruled out for Saturday's game against Memphis.",
     "date": "2026-12-05",
-    "returnDate": "2026-12-12",
+    "returnDate": "2026-12-10",
     "status": "Out",
     "type": "Calf"
    },
@@ -2639,17 +2632,17 @@
      [
       "PTS",
       "20.9",
-      "29th"
+      "28th"
      ],
      [
       "REB",
       "3.2",
-      "182nd"
+      "Tied-182nd"
      ],
      [
       "AST",
       "4.2",
-      "57th"
+      "56th"
      ],
      [
       "FG%",
@@ -2753,7 +2746,7 @@
      [
       "AST",
       "5.2",
-      "36th"
+      "35th"
      ],
      [
       "FG%",
@@ -2852,12 +2845,12 @@
      [
       "REB",
       "4.4",
-      "Tied-109th"
+      "Tied-108th"
      ],
      [
       "AST",
       "5.1",
-      "37th"
+      "36th"
      ],
      [
       "FG%",
@@ -3093,22 +3086,22 @@
      [
       "PTS",
       "19.6",
-      "37th"
+      "36th"
      ],
      [
       "REB",
       "5.1",
-      "81st"
+      "82nd"
      ],
      [
       "AST",
       "4.5",
-      "50th"
+      "49th"
      ],
      [
       "FG%",
       "53.0",
-      "20th"
+      "19th"
      ]
     ]
    },
@@ -3531,7 +3524,7 @@
      [
       "AST",
       "5.1",
-      "38th"
+      "37th"
      ],
      [
       "FG%",
@@ -3684,7 +3677,7 @@
     ],
     [
      "3P%",
-     "31.3"
+     "31.4"
     ],
     [
      "STL",
@@ -3699,7 +3692,7 @@
    "season": [
     [
      "PTS",
-     "16.1"
+     "17.4"
     ],
     [
      "REB",
@@ -3707,7 +3700,7 @@
     ],
     [
      "AST",
-     "5.6"
+     "5.0"
     ],
     [
      "FG%",
@@ -3715,11 +3708,11 @@
     ],
     [
      "3P%",
-     "36.7"
+     "39.5"
     ],
     [
      "STL",
-     "0.7"
+     "0.8"
     ]
    ],
    "statsLabel": "Stats",
@@ -3728,7 +3721,7 @@
     "stats": [
      [
       "PTS",
-      "16.1",
+      "17.4",
       ""
      ],
      [
@@ -3738,7 +3731,7 @@
      ],
      [
       "AST",
-      "5.6",
+      "5.0",
       ""
      ],
      [
@@ -4057,12 +4050,12 @@
      [
       "AST",
       "6.0",
-      "22nd"
+      "21st"
      ],
      [
       "FG%",
       "42.5",
-      "104th"
+      "105th"
      ]
     ]
    },
@@ -4533,7 +4526,7 @@
     ],
     [
      "3P%",
-     "36.6"
+     "36.7"
     ],
     [
      "STL",
@@ -4552,7 +4545,7 @@
     ],
     [
      "REB",
-     "7.2"
+     "7.1"
     ],
     [
      "AST",
@@ -4560,15 +4553,15 @@
     ],
     [
      "FG%",
-     "42.0"
+     "42.3"
     ],
     [
      "3P%",
-     "31.1"
+     "32.4"
     ],
     [
      "STL",
-     "1.0"
+     "0.9"
     ]
    ],
    "statsLabel": "Stats",
@@ -4582,17 +4575,17 @@
      ],
      [
       "REB",
-      "7.2",
-      "Tied-33rd"
+      "7.1",
+      "35th"
      ],
      [
       "AST",
       "6.9",
-      "13th"
+      "12th"
      ],
      [
       "FG%",
-      "42.0",
+      "42.3",
       "107th"
      ]
     ]
@@ -4639,13 +4632,6 @@
    "draft": "2020: Rd 1, Pk 1 (CIN)",
    "espnId": "3915511",
    "experience": "7th Season",
-   "injury": {
-    "comment": "Burrow (ankle) is expected to play Sunday against the Browns, Geoff Hobson of the Bengals' official site reports.",
-    "date": "2026-12-04",
-    "returnDate": "2026-12-06",
-    "status": "Questionable",
-    "type": "Ankle"
-   },
    "jersey": "9",
    "last5": [
     [
@@ -4845,7 +4831,7 @@
      [
       "PTS",
       "19.9",
-      "35th"
+      "34th"
      ],
      [
       "REB",
@@ -4855,7 +4841,7 @@
      [
       "AST",
       "4.6",
-      "44th"
+      "43rd"
      ],
      [
       "FG%",
@@ -5266,13 +5252,6 @@
    "draft": "2020: Rd 1, Pk 6 (LAC)",
    "espnId": "4038941",
    "experience": "7th Season",
-   "injury": {
-    "comment": "Herbert (concussion) is expected to start Sunday's game against the Buccaneers, Adam Schefter of ESPN reports.",
-    "date": "2026-12-05",
-    "returnDate": "2026-12-06",
-    "status": "Questionable",
-    "type": "Concussion"
-   },
    "jersey": "10",
    "last5": [
     [
@@ -5715,17 +5694,17 @@
      [
       "PTS",
       "21.0",
-      "27th"
+      "26th"
      ],
      [
       "REB",
       "5.4",
-      "74th"
+      "73rd"
      ],
      [
       "AST",
       "3.8",
-      "Tied-64th"
+      "Tied-63rd"
      ],
      [
       "FG%",
@@ -5936,9 +5915,9 @@
    "espnId": "4432816",
    "experience": "7th Season",
    "injury": {
-    "comment": "Head coach Chris Finch said Ball (ankle) won't play in Wednesday's game against the Clippers, Charlie Walton of ZoneCoverage.com reports.",
-    "date": "2026-12-02",
-    "returnDate": "2026-12-06",
+    "comment": "Ball (ankle) has been ruled out for Sunday's game against the Clippers.",
+    "date": "2026-12-05",
+    "returnDate": "2026-12-10",
     "status": "Out",
     "type": "Ankle"
    },
@@ -5977,22 +5956,22 @@
      [
       "PTS",
       "17.3",
-      "52nd"
+      "51st"
      ],
      [
       "REB",
       "4.4",
-      "Tied-112th"
+      "Tied-111th"
      ],
      [
       "AST",
       "5.7",
-      "25th"
+      "24th"
      ],
      [
       "FG%",
       "40.7",
-      "119th"
+      "120th"
      ]
     ]
    },
@@ -6093,7 +6072,7 @@
      [
       "PTS",
       "18.1",
-      "45th"
+      "44th"
      ],
      [
       "REB",
@@ -6103,7 +6082,7 @@
      [
       "AST",
       "6.7",
-      "15th"
+      "14th"
      ],
      [
       "FG%",
@@ -6215,7 +6194,7 @@
      [
       "AST",
       "7.9",
-      "Tied-6th"
+      "Tied-5th"
      ],
      [
       "FG%",
@@ -6253,13 +6232,6 @@
    "draft": "2024: Rd 1, Pk 6 (NYG)",
    "espnId": "4595348",
    "experience": "3rd Season",
-   "injury": {
-    "comment": "Nabers (heel) isn't doing much at Friday's practice but may still play Sunday against the 49ers, according to Art Stapleton of Newsday.",
-    "date": "2026-12-04",
-    "returnDate": "2026-12-06",
-    "status": "Questionable",
-    "type": "Heel"
-   },
    "jersey": "1",
    "last5": [
     [
@@ -6372,8 +6344,8 @@
    "espnId": "4432708",
    "experience": "3rd Season",
    "injury": {
-    "comment": "Harrison (hamstring) is questionable for Sunday's game against the Steelers but is expected to play, Aaron Wilson of KPRC 2 Houston reports.",
-    "date": "2026-12-05",
+    "comment": "Harrison (hamstring) remains questionable for Sunday's game against the Steelers but is expected to play, Ian Rapoport of NFL Network reports.",
+    "date": "2026-12-06",
     "returnDate": "2026-12-06",
     "status": "Questionable",
     "type": "Hamstring"
@@ -6789,7 +6761,7 @@
      [
       "PTS",
       "24.1",
-      "17th"
+      "16th"
      ],
      [
       "REB",
@@ -6804,7 +6776,7 @@
      [
       "FG%",
       "53.0",
-      "21st"
+      "20th"
      ]
     ]
    },
@@ -7833,12 +7805,12 @@
      [
       "REB",
       "4.1",
-      "122nd"
+      "121st"
      ],
      [
       "AST",
       "5.0",
-      "39th"
+      "38th"
      ],
      [
       "FG%",
@@ -8169,8 +8141,8 @@
    "espnId": "3975",
    "experience": "18th Season",
    "injury": {
-    "comment": "Curry is expected to join the Warriors in full practices at the end of the week and could return as soon as next Monday against the Pelicans, Nick Friedell of The Athletic reports.",
-    "date": "2026-11-30",
+    "comment": "Head coach Steve Kerr said Saturday that Curry (abdomen) will be listed as questionable for Monday's game against the Pelicans, Luca Evans of the San Francisco Chronicle reports.",
+    "date": "2026-12-05",
     "returnDate": "2026-12-07",
     "status": "Out",
     "type": "Abdomen"
@@ -8225,7 +8197,7 @@
      [
       "FG%",
       "50.0",
-      "Tied-39th"
+      "Tied-38th"
      ]
     ]
    },
@@ -8769,7 +8741,7 @@
      [
       "AST",
       "3.1",
-      "86th"
+      "85th"
      ],
      [
       "FG%",
@@ -9166,7 +9138,7 @@
      [
       "PTS",
       "22.5",
-      "21st"
+      "20th"
      ],
      [
       "REB",
@@ -9176,7 +9148,7 @@
      [
       "AST",
       "3.0",
-      "Tied-91st"
+      "Tied-90th"
      ],
      [
       "FG%",
@@ -9192,5 +9164,5 @@
   }
  },
  "source": "ESPN public data feeds (unofficial; replace with a licensed provider before launch)",
- "updated": "2026-12-05T18:47Z"
+ "updated": "2026-12-06T18:45Z"
 }
