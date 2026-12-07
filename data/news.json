@@ -110,6 +110,18 @@
   "anthony-davis": {
    "news": [
     {
+     "date": "2026-12-07",
+     "desc": "Anthony Davis gets the hoop and the harm",
+     "title": "Anthony Davis gets the hoop and the harm",
+     "url": "https://www.espn.com/video/clip/_/id/50709796/anthony-davis-gets-hoop-harm"
+    },
+    {
+     "date": "2026-12-07",
+     "desc": "Anthony Davis throws down powerful dunk vs. New York Knicks",
+     "title": "Anthony Davis gets up for the beautiful flush",
+     "url": "https://www.espn.com/video/clip/_/id/50709712/anthony-davis-gets-beautiful-flush"
+    },
+    {
      "date": "2026-12-04",
      "desc": "Anthony Davis takes flight for alley-oop jam",
      "title": "Anthony Davis takes flight for alley-oop jam",
@@ -132,28 +144,16 @@
      "desc": "Anthony Davis gets up for alley-oop vs. Chicago Bulls",
      "title": "Anthony Davis gets up for alley-oop vs. Chicago Bulls",
      "url": "https://www.espn.com/video/clip/_/id/50546148/anthony-davis-gets-alley-oop-vs-chicago-bulls"
-    },
-    {
-     "date": "2026-11-21",
-     "desc": "Anthony Davis gets up for alley-oop slam vs. Chicago Bulls",
-     "title": "Anthony Davis gets up for alley-oop dunk vs. Chicago Bulls",
-     "url": "https://www.espn.com/video/clip/_/id/50545987/anthony-davis-gets-alley-oop-dunk-vs-chicago-bulls"
-    },
-    {
-     "date": "2026-11-21",
-     "desc": "Anthony Davis with the and-1 bucket",
-     "title": "Anthony Davis with the and-1 bucket",
-     "url": "https://www.espn.com/video/clip/_/id/50545520/anthony-davis-1-bucket"
     }
    ],
    "nextGame": {
-    "date": "2026-12-06T23:00",
-    "name": "WSH @ NY"
+    "date": "2026-12-11T00:00",
+    "name": "IND @ WSH"
    },
    "note": {
-    "date": "Fri Dec 04",
-    "headline": "Davis chipped in 19 points (8-18 FG, 0-1 3Pt, 3-4 FT), 14 rebounds, four assists, three blocks and one steal in 37 minutes during Thursday's 125-121 loss to the Heat.",
-    "story": "Davis held his own against Miami's formidable frontcourt pairing of Giannis Antetokounmpo and Bam Adebayo, matching AJ Dybantsa for the team lead in rebounds and accounting for three of Washington's four blocks. Even on a night when three teammates surpassed him in scoring, Davis delivered the kind of comprehensive statistical production that makes him an elite fantasy asset. He has five double-doubles over his last six appearances, averaging 25.8 points, 11.5 rebounds, 3.0 assists and 1.7 blocks per game over that span."
+    "date": "Sun Dec 06",
+    "headline": "Davis finished with 37 points (14-23 FG, 0-1 3Pt, 9-13 FT), 16 rebounds, four assists, one steal and one block across 40 minutes in Sunday's 115-112 win over the Knicks.",
+    "story": "Davis ended the night with his second-highest scoring performance of the year. He also picked up his 13th double-double of the season, good enough for the No. 7 spot in the league in that category. The 33-year-old has appeared in 20 regular-season games in 2026-27, as many as he had during the 2025-26 campaign with the Mavericks, and this season he's averaging 25.6 points, 10.6 rebounds, 2.5 assists, 1.2 steals and 1.3 blocks over 34.7 minutes per contest."
    }
   },
   "anthony-edwards": {
@@ -196,8 +196,8 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-07T00:00",
-    "name": "LAC @ MIN"
+    "date": "2026-12-11T03:00",
+    "name": "MIN @ SAC"
    },
    "note": {
     "date": "Thu Oct 29",
@@ -292,13 +292,19 @@
     "name": "DET @ ATL"
    },
    "note": {
-    "date": "Sun Nov 29",
-    "headline": "Robinson rushed 27 times for 151 yards and a touchdown and brought in both targets for 32 yards in the Falcons' 28-14 loss to the Vikings on Sunday.",
-    "story": "Despite the matchup against an aggressive Vikings defense, Robinson delivered an outstanding performance on the ground while also making very good use of his pair of pass-catching opportunities. His yardage tally was his second highest of the season and best since Week 3, and the same held true for his carry total. He also added his seventh rush TD of the campaign on a three-yard run early in the second quarter, and he supplied a game-high 36-yard scamper in the process. Robinson is up to 1,102 rushing yards heading into a Week 13 home matchup against the Lions next Sunday."
+    "date": "Sun Dec 06",
+    "headline": "Robinson rushed 15 times for 18 yards and brought in six of 11 targets for 74 yards in the Falcons' 20-12 loss to the Lions on Sunday. He also committed a fumble that remained with Atlanta.",
+    "story": "As his final numbers illustrate, Robinson was repeatedly stymied on the ground by a Lions defense that held him to a season-low rushing yardage total. However, the versatile back was able to partly make up for the shortfall on the ground with his work through the air, which included a season-high target total, his second-best reception and receiving yardage tallies of the current campaign and an impressive one-handed stab down the right sideline in the fourth quarter. Robinson draws another tough on-paper matchup in Week 14, as Atlanta travels to face a tough Browns defense next Sunday."
    }
   },
   "bo-nix": {
    "news": [
+    {
+     "date": "2026-12-07",
+     "desc": "The linemen believed they were being interviewed for the team's website -- but their QB was finding out which coach meant the most to them.",
+     "title": "Bo Nix flies in Broncos linemen's youth coaches for Sunday's win",
+     "url": "https://www.espn.com/nfl/story/_/id/50714953/bo-nix-denver-broncos-linemen-youth-coaches"
+    },
     {
      "date": "2026-11-28",
      "desc": "After one of the most difficult starts of his NFL career, Broncos quarterback Bo Nix said \"I let the team down'' in a 27-5 loss to the Steelers on Friday.",
@@ -328,12 +334,6 @@
      "desc": "Denver's QB is ready to heat up, and the Rams RB duo and Bengals top two WRs could finish in the top 10.",
      "title": "Don't be surprised if ... Nix gets hot, both Rams RBs star, Higgins outdoes Chase",
      "url": "https://www.espn.com/fantasy/football/story/_/id/50390704/fantasy-football-start-sit-sleepers-breakouts-week-9"
-    },
-    {
-     "date": "2026-10-30",
-     "desc": "Can the Broncos slow Kenneth Walker III? Can the Chiefs' pass rush fluster Bo Nix? Answering the biggest questions in Sunday's AFC West showdown.",
-     "title": "Answering 10 questions about Chiefs-Broncos showdown for first place in AFC West",
-     "url": "https://www.espn.com/nfl/story/_/id/50319759/kansas-city-chiefs-denver-broncos-afc-west-division-lead"
     }
    ],
    "nextGame": {
@@ -341,9 +341,9 @@
     "name": "MIA @ DEN"
    },
    "note": {
-    "date": "Fri Nov 27",
-    "headline": "Nix completed 22 of 40 passes for 169 yards, no touchdowns and two interceptions in Friday's 27-5 loss to the Steelers. He also rushed once for seven yards and lost a fumble.",
-    "story": "Nix was directly responsible for two first-half Pittsburgh touchdowns, as T.J. Watt recovered a Nix fumble in the end zone to open the scoring and Jalen Ramsey scored on a pick-six to extend Pittsburgh's lead to 24-5. Neither offense did much after halftime as Nix continued to struggle. Friday's dud drops Nix's season average to just 193 passing yards per game to go with a 12:7 TD:INT through 11 starts, but the Broncos still boast an excellent 8-3 record heading into a Week 13 home game against the Dolphins."
+    "date": "Sun Dec 06",
+    "headline": "Nix completed 23 of 27 passes for 258 yards with three touchdowns and no interceptions and logged two rushes for one yard in the Broncos' 41-10 win over the Dolphins on Sunday.",
+    "story": "As his final line implies, Nix was near perfect in an emotional victory for the Broncos. The third-year signal-caller connected with Pat Bryant for scoring tosses from three and one yards out in the second and third quarter, respectively, and he capped off the three-touchdown effort with a 27-yard strike to RJ Harvey in the latter portion of the third period. Nix's 85.2 percent completion rate was easily a season-high figure, and Sunday marked his first three-touchdown-pass tally of the season. Nix will aim to carry over the momentum into a Week 14 road matchup against the Jets next Sunday."
    }
   },
   "bobby-witt-jr": {
@@ -410,6 +410,24 @@
   "brock-purdy": {
    "news": [
     {
+     "date": "2026-12-07",
+     "desc": "What separates Brock Purdy from the other NFL MVP candidates?",
+     "title": "What separates Brock Purdy from the other NFL MVP candidates?",
+     "url": "https://www.espn.com/video/clip/_/id/50713982/what-separates-brock-purdy-other-nfl-mvp-candidates"
+    },
+    {
+     "date": "2026-12-07",
+     "desc": "Brock Purdy made it from the Bay Area to the East Coast after the birth of his daughter Friday night to lead the Niners to a win over the Giants.",
+     "title": "Brock Purdy caps whirlwind weekend by leading 49ers to win",
+     "url": "https://www.espn.com/nfl/story/_/id/50708996/brock-purdy-whirlwind-weekend-49ers-win-giants"
+    },
+    {
+     "date": "2026-12-06",
+     "desc": "Brock Purdy connects with Keenan Allen to extend 49ers' lead",
+     "title": "Brock Purdy connects with Keenan Allen to extend 49ers' lead",
+     "url": "https://www.espn.com/video/clip/_/id/50706871/brock-purdy-connects-keenan-allen-extend-49ers-lead"
+    },
+    {
      "date": "2026-12-06",
      "desc": "Brock Purdy, listed as questionable for Sunday's game against the Giants as he awaited the birth of his second child, has arrived in N.J. and is set to play.",
      "title": "49ers' Brock Purdy arrives in New Jersey, to play Sunday vs. Giants",
@@ -422,28 +440,10 @@
      "url": "https://www.espn.com/nfl/story/_/id/50686648/49ers-qb-purdy-ankle-good-go-vs-giants-says-shanahan"
     },
     {
-     "date": "2026-12-04",
-     "desc": "49ers QB Purdy (ankle) 'good to go' vs. Giants, says Shanahan",
-     "title": "49ers QB Purdy (ankle) 'good to go' vs. Giants, says Shanahan",
-     "url": "https://www.espn.com/video/clip/_/id/50686739/49ers-qb-purdy-ankle-good-go-vs-giants-says-shanahan"
-    },
-    {
      "date": "2026-11-30",
      "desc": "49ers quarterback Brock Purdy could return to practice as early as Wednesday this week, Kyle Shanahan said Monday.",
      "title": "49ers optimistic QB Purdy will return to practice this week",
      "url": "https://www.espn.com/nfl/story/_/id/50647675/49ers-optimistic-qb-purdy-return-practice-week"
-    },
-    {
-     "date": "2026-11-28",
-     "desc": "49ers quarterback Brock Purdy (ankle) will not play Sunday against the Seahawks, according to coach Kyle Shanahan, paving the way for Mac Jones to start.",
-     "title": "49ers rule QB Brock Purdy (ankle) out; Mac Jones to start vs. Seahawks",
-     "url": "https://www.espn.com/nfl/story/_/id/50615653/49ers-rule-qb-purdy-ankle-start-jones-vs-seahawks"
-    },
-    {
-     "date": "2026-11-26",
-     "desc": "49ers quarterback Brock Purdy did not practice Wednesday as he deals with an ankle injury suffered in Sunday night's game against the Vikings.",
-     "title": "49ers QB Brock Purdy has ankle injury, sits out practice Wednesday",
-     "url": "https://www.espn.com/nfl/story/_/id/50596930/49ers-brock-purdy-ankle-injury-practice-wednesday"
     }
    ],
    "nextGame": {
@@ -451,9 +451,9 @@
     "name": "SF @ NYG"
    },
    "note": {
-    "date": "Sat Dec 05",
-    "headline": "Purdy (personal) has joined the 49ers in New Jersey and will start Sunday's game against the Giants, Dianna Russini of BetUS TV reports.",
-    "story": "Purdy didn't join the rest of the 49ers' travel party to New Jersey while attending to the birth of his second child, but the fifth-year quarterback flew separately Saturday and no longer has an injury designation ahead of Sunday's game, per Mike Garafolo of NFL Network. Mac Jones (ankle) remains listed as questionable, and if he's not cleared to play, the 49ers would turn to Kurtis Rourke to serve as Purdy's backup."
+    "date": "Sun Dec 06",
+    "headline": "Purdy (ankle/personal) completed 25 of 34 passes for 308 yards and four touchdowns in Sunday's 33-23 win over the Giants. He added five rushing attempts for 10 yards.",
+    "story": "Purdy missed the Week 12 win over Seattle due to an ankle injury and didn't join his teammates in the tri-state area until Saturday as he waited for the birth of his second child, but he certainly came ready to play. The star QB threw a one-yard touchdown pass to Luke Farrell in the first quarter before adding four-yard touchdown passes to Christian McCaffrey and George Kittle in the second quarter to take a 20-16 lead into the locker room. San Francisco led the entire second half, and Purdy's five-yard touchdown pass to Keenan Allen in the fourth quarter was the cherry on top as the 49ers imp"
    }
   },
   "bryce-harper": {
@@ -533,6 +533,30 @@
   "caleb-williams": {
    "news": [
     {
+     "date": "2026-12-07",
+     "desc": "Caleb Williams played through the injury on his right hand in Sunday's win against the Jaguars but had his lowest completion percentage of the season.",
+     "title": "Bears coach Ben Johnson unconcerned about Caleb Williams' finger injury",
+     "url": "https://www.espn.com/nfl/story/_/id/50717005/bears-johnson-unconcerned-caleb-williams-finger-injury"
+    },
+    {
+     "date": "2026-12-06",
+     "desc": "Caleb Williams finds Rome Odunze wide open for another Bears TD",
+     "title": "Caleb Williams finds Rome Odunze wide open for another Bears TD",
+     "url": "https://www.espn.com/video/clip/_/id/50706738/caleb-williams-finds-rome-odunze-wide-open-another-bears-td"
+    },
+    {
+     "date": "2026-12-06",
+     "desc": "Caleb Williams links up with Zavion Thomas for his 1st NFL TD",
+     "title": "Caleb Williams links up with Zavion Thomas for his 1st NFL TD",
+     "url": "https://www.espn.com/video/clip/_/id/50705484/caleb-williams-links-zavion-thomas-1st-nfl-td"
+    },
+    {
+     "date": "2026-12-06",
+     "desc": "Caleb Williams airs it out to Rome Odunze for a 49-yard Bears TD",
+     "title": "Caleb Williams airs it out to Rome Odunze for a 49-yard Bears TD",
+     "url": "https://www.espn.com/video/clip/_/id/50705152/caleb-williams-airs-rome-odunze-49-yard-bears-td"
+    },
+    {
      "date": "2026-11-27",
      "desc": "QB Caleb Williams and WR Rome Odunze leaned on their chemistry and trust to secure Chicago's ninth win of the season.",
      "title": "QB Caleb Williams, WR Rome Odunze's chemistry helps Bears stun Lions",
@@ -543,30 +567,6 @@
      "desc": "Caleb Williams turned into the 'Iceman' once again to give the Bears a dramatic late win over the Lions.",
      "title": "Caleb Williams' late TD to Rome Odunze gives Bears dramatic win over Lions",
      "url": "https://www.espn.com/nfl/story/_/id/50605750/jahmyr-gibbs-lions-caleb-williams-bears-thanksgiving-game"
-    },
-    {
-     "date": "2026-11-18",
-     "desc": "Caleb Williams spent his bye week resting his ailing hamstring, supporting his close friend Pete Crow-Armstrong as the Cubs outfielder was named NL MVP, and putting one of the worst games of his career in the rearview mirror.",
-     "title": "Bears QB Caleb Williams has moved on from 4-INT game, but frustration lingers",
-     "url": "https://www.espn.com/nfl/story/_/id/50515291/bears-caleb-williams-moved-4-interception-game-frustration-lingers"
-    },
-    {
-     "date": "2026-11-09",
-     "desc": "Caleb Williams refused to let his four interceptions rattle his confidence as he put the Bears in position to beat the Buccaneers on a walk-off field goal.",
-     "title": "Caleb Williams unfazed by 4 interceptions as Bears pull out win vs. Bucs",
-     "url": "https://www.espn.com/nfl/story/_/id/50430415/caleb-williams-4-interceptions-bears-win-buccaneers"
-    },
-    {
-     "date": "2026-11-07",
-     "desc": "Williams has the fourth-shortest odds to win MVP as the Bears are currently favored to win the NFC.",
-     "title": "Inside the evolution of Caleb Williams' MVP candidacy",
-     "url": "https://www.espn.com/nfl/story/_/id/50402109/bears-caleb-williams-mvp"
-    },
-    {
-     "date": "2026-11-03",
-     "desc": "Williams wore Caddix cleats Monday night in Seattle, but the logo was not visible as he tries to 'calm things down.'",
-     "title": "Cleats, controversy and the choice of Bears QB Caleb Williams",
-     "url": "https://www.espn.com/nfl/story/_/id/50320658/caddix-shoes-bears-caleb-williams-fines"
     }
    ],
    "nextGame": {
@@ -574,36 +574,42 @@
     "name": "JAX @ CHI"
    },
    "note": {
-    "date": "Fri Dec 04",
-    "headline": "Head coach Ben Johnson said Friday that Williams' middle finger injury \"hasn't been an issue\" during practice ahead of Sunday's game against the Jaguars, Dan Wiederer of the Chicago Tribune reports.",
-    "story": "Williams popped up on Wednesday's injury report, but his middle finger injury didn't prevent him from missing practice reps during Week 13 prep. He will be without tight end Colston Loveland (knee) for Sunday's game, so Williams' top targets will be Luther Burden, Rome Odunze and Kalif Raymond, and rookie third-round tight end Sam Roush also is in the mix for more work on offense. In his six outings since returning from a three-game absence due to a right hamstring injury, Williams has completed 69.1 percent of his passes for 1,665 yards, 10 touchdowns and five interceptions while adding 64 ya"
+    "date": "Sun Dec 06",
+    "headline": "Williams said after Sunday's 27-9 win against the Jaguars that he's dealing with a mallet sprain of his right middle finger, but he noted that it hasn't been bothersome and added that he'll continue to wear a splint or tape job for stability while he waits for the injury to subside over the next 4-to-6 weeks, Chris Emma of 104.3 The Score Chicago reports.",
+    "story": "Williams underwent X-rays on the finger after the Bears' Thanksgiving Day win at Detroit, but he proceeded to practice fully during Week 13 and played without limitations Sunday, when he completed 17 of 34 passes for 234 yards and two long touchdowns to wideout Rome Odunze while rushing three times for minus-2 yards in rainy conditions. Considering Williams' postgame comments, he seems likely to be listed on Bears injury reports in Week 14 and beyond, but he doesn't appear to be in any danger of missing games."
    }
   },
   "cam-ward": {
    "news": [
     {
+     "date": "2026-12-06",
+     "desc": "Why Eric Moody is excited about Cam Ward, Carnell Tate moving forward",
+     "title": "Why Eric Moody is excited about Cam Ward, Carnell Tate moving forward",
+     "url": "https://www.espn.com/video/clip/_/id/50707490/why-eric-moody-excited-cam-ward-carnell-tate-moving-forward"
+    },
+    {
+     "date": "2026-12-06",
+     "desc": "Cam Ward gave something for Titans fans to be excited about after throwing for 285 yards and two TDs while connecting on big plays with rookie Carnell Tate.",
+     "title": "Titans' Saleh enthused by QB Ward's play, connection with WR Tate",
+     "url": "https://www.espn.com/nfl/story/_/id/50708457/saleh-enthused-qb-ward-play-connection-wr-tate"
+    },
+    {
+     "date": "2026-12-06",
+     "desc": "Cam Ward finds Elic Ayomanor to pad the Titans' lead late",
+     "title": "Cam Ward finds Elic Ayomanor to pad the Titans' lead late",
+     "url": "https://www.espn.com/video/clip/_/id/50706402/cam-ward-finds-elic-ayomanor-pad-titans-lead-late"
+    },
+    {
+     "date": "2026-12-06",
+     "desc": "Cam Ward keeps it himself for a Titans TD",
+     "title": "Cam Ward keeps it himself for a Titans TD",
+     "url": "https://www.espn.com/video/clip/_/id/50705640/cam-ward-keeps-a-titans-td"
+    },
+    {
      "date": "2026-12-01",
      "desc": "Need to know how to value players from this point forward for production or trade discussions? Eric Karabell has you covered.",
      "title": "Rest-of-season rankings: Cam Ward, Blake Corum continue climb, Chase Brown falls",
      "url": "https://www.espn.com/fantasy/football/story/_/id/49949224/fantasy-football-2026-updated-rest-season-rankings"
-    },
-    {
-     "date": "2026-11-30",
-     "desc": "Titans quarterback Cam Ward set an NFL record Sunday with his 24th loss in first two seasons.",
-     "title": "Titans' Cam Ward on record 24th loss in 1st two seasons: 'It's a stat'",
-     "url": "https://www.espn.com/nfl/story/_/id/50638960/titans-qb-ward-sets-nfl-record-24th-loss-2nd-season"
-    },
-    {
-     "date": "2026-11-20",
-     "desc": "Adam Rank catches you up on the vital information and insights before you make your toughest lineup decisions.",
-     "title": "What to know to set your lineup: Nix, Ward viable options if your QB is on bye",
-     "url": "https://www.espn.com/fantasy/football/story/_/id/50531472/fantasy-football-start-sit-week-11-need-know"
-    },
-    {
-     "date": "2026-11-16",
-     "desc": "The Titans offense has functioned better since putting more on quarterback Cam Ward's plate, even if it hasn't led to more wins yet.",
-     "title": "Titans getting more after adding more to QB Cam Ward's plate",
-     "url": "https://www.espn.com/nfl/story/_/id/50502385/titans-getting-more-adding-more-qb-cam-ward-plate"
     }
    ],
    "nextGame": {
@@ -611,13 +617,19 @@
     "name": "WSH @ TEN"
    },
    "note": {
-    "date": "Sun Nov 29",
-    "headline": "Ward completed 27 of 36 passes for 253 yards with one touchdown and no interceptions and added seven carries for 43 yards and another score in the Titans' 37-20 loss to the Jaguars on Sunday.",
-    "story": "Ward battled against a talented Jaguars defense all afternoon and managed to put together another very fantasy-friendly performance. The 2025 first overall pick now has a 7:1 TD:INT over the last four games, a stretch in which he's thrown for at least 231 yards in each contest while completing 70.0 percent of his passes or better in three straight. Ward was especially clicking with top target Carnell Tate, whom he hit for eight completions totaling 141 yards. Ward opened the scoring with a nine-yard scoring run and added a one-yard touchdown pass to Elic Ayomanor in the third quarter, and the "
+    "date": "Sun Dec 06",
+    "headline": "Ward completed 19 of 25 passes for 285 yards and two touchdowns in Sunday's 27-20 win over the Commanders. He added seven yards and a TD on six carries.",
+    "story": "The second-year QB put the Titans in the lead for good on the team's very first play, as he connected with Carnell Tate for an 83-yard score on a play-action pass that caught the defense napping. Ward then ran in a three-yard touchdown in the third quarter before finding Elic Ayomanor in the end zone for a 15-yard strike in the fourth. Ward has turned a corner over the last five games, completing 71.2 percent of his passes with a 7.8 YPA and 9:1 TD:INT while chipping in rushing scores in each of the last three contests. He'll look to stay locked in during a Week 14 trip to Detroit."
    }
   },
   "ceedee-lamb": {
    "news": [
+    {
+     "date": "2026-12-07",
+     "desc": "Lamb doesn't like needles but has leaned into acupuncture as part of a weeklong process to be at his peak.",
+     "title": "How Cowboys' CeeDee Lamb 'upped the ante' to stay healthy",
+     "url": "https://www.espn.com/nfl/story/_/id/50702167/dallas-cowboys-ceedee-lamb-acupuncture-staying-healthy"
+    },
     {
      "date": "2026-11-23",
      "desc": "Dak Prescott, CeeDee Lamb and Jonah Coleman put fantasy teams on their backs in Week 11, while Josh Allen, Jonathan Taylor and Tony Pollard disappointed.",
@@ -647,12 +659,6 @@
      "desc": "From family reunions to postgame trash talk, here are some of the sharpest sound bites and one-liners from around the league in Week 4.",
      "title": "NFL Week 4: CeeDee Lamb, Joe Burrow and more fuel best quotes",
      "url": "https://www.espn.com/nfl/story/_/id/50112467/nfl-week-4-top-quotes-ceedee-lamb-joe-burrow-cj-gardner-johnson-mike-vrabel"
-    },
-    {
-     "date": "2026-10-05",
-     "desc": "CeeDee Lamb and Kyren Williams came up big in Week 4, while Jaxon Smith-Njigba and D'Andre Swift had disappointing days.",
-     "title": "Week 4 winners and losers: Tetairoa McMillan, CeeDee Lamb dominate; Jaxon Smith-Njigba struggles",
-     "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50102250/nfl-week-4-fantasy-football-winners-losers-injuries-rankings-more"
     }
    ],
    "nextGame": {
@@ -699,8 +705,8 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-07T00:00",
-    "name": "LAL @ OKC"
+    "date": "2026-12-11T02:00",
+    "name": "OKC @ PHX"
    },
    "note": {
     "date": "Fri Oct 30",
@@ -710,6 +716,12 @@
   },
   "christian-mccaffrey": {
    "news": [
+    {
+     "date": "2026-12-06",
+     "desc": "Brock Purdy darts a pass to Christian McCaffrey for a 49ers TD",
+     "title": "Brock Purdy darts a pass to Christian McCaffrey for a 49ers TD",
+     "url": "https://www.espn.com/video/clip/_/id/50705082/brock-purdy-darts-pass-christian-mccaffrey-49ers-td"
+    },
     {
      "date": "2026-11-16",
      "desc": "Christian McCafffrey, Jahmyr Gibbs and Patrick Mahomes put fantasy teams on their back in Week 10, while Jonathan Taylor and the Packers and Panthers' passing games had quiet days.",
@@ -734,9 +746,9 @@
     "name": "SF @ NYG"
    },
    "note": {
-    "date": "Sun Nov 29",
-    "headline": "McCaffrey rushed 13 times for 55 yards and brought in five of six targets for 26 yards and a touchdown in the 49ers' 20-17 win over the Seahawks on Sunday.",
-    "story": "McCaffrey saw a relatively abbreviated workload that has essentially become the norm for him this season, but the star running back was efficient with his opportunities. McCaffrey added his fourth receiving touchdown of the campaign by corralling a nine-yard pass from fill-in starter Mac Jones early in the fourth quarter that erased a 17-10 deficit for San Francisco, but he's now logged 13 carries or fewer in three straight games. McCaffrey will remain in clear control of the 49ers backfield in a Week 13 road matchup against the Giants, who just allowed 179 scrimmage yards and two rushing touc"
+    "date": "Sun Dec 06",
+    "headline": "McCaffrey rushed 15 times for 95 yards while catching five of eight targets for 43 yards and a touchdown in Sunday's 33-23 win over the Giants.",
+    "story": "McCaffrey extended his touchdown streak to 11 games with a four-yard touchdown catch in the second quarter. He also reached 100 scrimmage yards for the fifth time this season and set a new season high in rushing yards. The versatile running back remains among the elite options at his position heading into a Week 14 home game against the Rams, who were the only team this season to hold McCaffrey without a TD back in Week 1."
    }
   },
   "cj-stroud": {
@@ -746,12 +758,6 @@
      "desc": "Keep an eye on these players in Week 13, including Zach Charbonnet's usage and Sam Roush's emergence.",
      "title": "Don't be surprised if Stroud finishes as QB 2, Cousins leads two teams in TD passes",
      "url": "https://www.espn.com/fantasy/football/story/_/id/50678526/fantasy-football-start-sit-sleepers-breakouts-nfl-week-13"
-    },
-    {
-     "date": "2026-11-30",
-     "desc": "Why fantasy managers should start C.J. Stroud during fantasy playoffs",
-     "title": "Why fantasy managers should start C.J. Stroud during fantasy playoffs",
-     "url": "https://www.espn.com/video/clip/_/id/50639742/why-fantasy-managers-start-cj-stroud-fantasy-playoffs"
     },
     {
      "date": "2026-11-20",
@@ -776,6 +782,12 @@
      "desc": "C.J. Stroud and the Texans crushed the Colts on Thursday Night Football.",
      "title": "Colts-Texans highlights: Best plays, moments, touchdowns, more",
      "url": "https://www.espn.com/nfl/story/_/id/50535018/colts-texans-highlights-best-plays-moments-touchdowns"
+    },
+    {
+     "date": "2026-11-10",
+     "desc": "Stroud matched his career high with five TD passes and added 384 passing yards in the win.",
+     "title": "A 'confident' C.J. Stroud soaks in five-TD day against Chargers",
+     "url": "https://www.espn.com/nfl/story/_/id/50434826/texans-cj-stroud-five-tds-chargers"
     }
    ],
    "nextGame": {
@@ -783,9 +795,9 @@
     "name": "HOU @ PIT"
    },
    "note": {
-    "date": "Sun Nov 29",
-    "headline": "Stroud completed 26 of 42 passes for 346 yards and two touchdowns in Sunday's 26-23 overtime win over the Ravens. He added 27 rushing yards on five carries.",
-    "story": "With the Texans down 23-13 early in the fourth quarter, Stroud engineered an impressive comeback, highlighted by a 32-yard TD strike to Marvin Harrison with exactly three minutes left in regulation to tie it up. It's the fifth time this season Stroud has thrown for more than 300 yards, and the touchdown to Harrison was his 24th of the season, establishing a new career high. He's tossed multiple scores in six straight games, posting an 18:4 TD:INT over that stretch, and he'll look to extend that streak in Week 13 against the Steelers."
+    "date": "Sun Dec 06",
+    "headline": "Stroud completed 25 of 39 passes for 238 yards, one touchdown and one interception while taking two carries for three yards during Sunday's 13-10 defeat at Pittsburgh.",
+    "story": "On an evening in which the Texans (3.1 YPC) collectively couldn't generate much on the ground, Stroud wasn't shy about taking things to the air, resulting in his third-most throws in a game this season. His 6.1 yards per attempt marked his third lowest in his 12 appearances, but he salvaged the performance somewhat by spreading the ball around to nine different pass catchers and connecting with rookie TE Marlin Klein to extend his streak with a TD toss to 10 straight contests. Stroud and company will look to stay in the playoff hunt next Sunday in Washington."
    }
   },
   "clayton-kershaw": {
@@ -982,13 +994,13 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-06T20:30",
-    "name": "PHX @ HOU"
+    "date": "2026-12-11T02:00",
+    "name": "OKC @ PHX"
    },
    "note": {
-    "date": "Wed Dec 02",
-    "headline": "Booker finished with 13 points (5-16 FG, 2-8 3Pt, 1-2 FT), two rebounds, six assists and one block across 36 minutes during Tuesday's 104-94 loss to the Clippers.",
-    "story": "Booker missed all eight of his first-half field-goal attempts before finding his rhythm after intermission. The star guard has shot below 35.0 percent from the field in two of his last four appearances."
+    "date": "Sun Dec 06",
+    "headline": "Booker tallied 31 points (8-17 FG, 1-6 3Pt, 14-15 FT) and five assists across 35 minutes during Sunday's 121-110 loss to the Rockets.",
+    "story": "Booker recorded his second straight outing with 31 points while setting new season highs in made free throws (14) and attempts (15). Sunday marked the eighth time Booker has eclipsed the 30-point threshold in 2026-27, with three of those coming over his last five contests. During that five-game span, Booker is averaging 25.8 points, 3.2 rebounds, 4.4 assists and 2.6 triples in 35.8 minutes."
    }
   },
   "donovan-mitchell": {
@@ -1019,19 +1031,19 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-06T23:00",
-    "name": "ORL @ CLE"
+    "date": "2026-12-11T00:30",
+    "name": "CLE @ MIA"
    },
    "note": {
-    "date": "Fri Dec 04",
-    "headline": "Mitchell amassed 22 points (9-21 FG, 2-6 3Pt, 2-2 FT), six rebounds, four assists, one block and three steals in 36 minutes during Thursday's 116-104 win over the Bulls.",
-    "story": "Mitchell tied Jarrett Allen for the team lead in scoring and paced Cleveland in playing time as the Cavaliers snapped a four-game losing streak. The veteran guard compensated for his modest shooting efficiency with strong defensive production."
+    "date": "Sun Dec 06",
+    "headline": "Mitchell compiled 31 points (10-20 FG, 4-10 3Pt, 7-8 FT), five rebounds and eight assists across 37 minutes during Sunday's 118-105 loss to Orlando.",
+    "story": "Mitchell led his team in scoring and assists while posting efficient shooting numbers across the board. His four triples were his most in a single game since Nov. 13 against Miami, as Mitchell had failed to net more than three three-pointers in eight consecutive outings. Cleveland has lost five of the last six games, and Mitchell should continue to see a high usage rate while the Cavs fight through a difficult stretch."
    }
   },
   "drake-maye": {
    "news": [
     {
-     "date": "2026-12-03",
+     "date": "2026-12-07",
      "desc": "Here's every recipe Ann Michael Maye posted during her annual 'Bakemas' tradition.",
      "title": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
      "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas"
@@ -1198,6 +1210,12 @@
   "giannis-antetokounmpo": {
    "news": [
     {
+     "date": "2026-12-07",
+     "desc": "Heat star Giannis Antetokounmpo missed his second game of the season after he was scratched from Monday's game with left toe soreness.",
+     "title": "Heat rule Giannis Antetokounmpo out vs. Pacers with toe soreness",
+     "url": "https://www.espn.com/nba/story/_/id/50717428/heat-rule-antetokounmpo-vs-pacers-toe-soreness"
+    },
+    {
      "date": "2026-12-04",
      "desc": "Giannis Antetokounmpo gets the basket plus the foul",
      "title": "Giannis Antetokounmpo gets the basket plus the foul",
@@ -1233,9 +1251,9 @@
     "name": "MIA @ IND"
    },
    "note": {
-    "date": "Thu Dec 03",
-    "headline": "Antetokounmpo tallied 29 points (13-20 FG, 1-1 3Pt, 2-6 FT), 13 rebounds, three assists and two blocks in 34 minutes during Thursday's 125-121 win over the Wizards.",
-    "story": "Antetokounmpo turned in an efficient shooting performance from the field, extending his streak of 20-plus-point games to 17 while leading all players in scoring Thursday. The superstar also tied for the team highs in rebounds and blocks, swatting multiple shots for the first time since Nov. 16. Additionally, he recorded his sixth double-double over the last eight games, and he's averaging 28.4 points, 13.6 rebounds, 5.3 assists, 1.4 blocks and 1.0 steals per tilt during that span."
+    "date": "Mon Dec 07",
+    "headline": "Antetokounmpo (toe) has been ruled out for Monday's game against the Pacers.",
+    "story": "Antetokounmpo will miss just his second game of the 2026-27 campaign due to left toe soreness. Bobby Portis is the likely candidate to join Miami's starting five, while Andrew Wiggins and Nikola Jovic should earn additional opportunities off the bench."
    }
   },
   "gunnar-henderson": {
@@ -1363,6 +1381,12 @@
   "jalen-brunson": {
    "news": [
     {
+     "date": "2026-12-07",
+     "desc": "Jalen Brunson gets the hoop and the harm",
+     "title": "Jalen Brunson gets the hoop and the harm",
+     "url": "https://www.espn.com/video/clip/_/id/50709853/jalen-brunson-gets-hoop-harm"
+    },
+    {
      "date": "2026-11-30",
      "desc": "Jalen Brunson with the and-1 bucket",
      "title": "Jalen Brunson somehow gets the and-1 to fall",
@@ -1373,12 +1397,6 @@
      "desc": "Jalen Brunson nails the 3-point shot vs. Atlanta Hawks",
      "title": "Jalen Brunson is automatic from 3-point land",
      "url": "https://www.espn.com/video/clip/_/id/50639751/jalen-brunson-automatic-3-point-land"
-    },
-    {
-     "date": "2026-11-29",
-     "desc": "Jalen Brunson gets the hoop and the harm",
-     "title": "Jalen Brunson gets the hoop and the harm",
-     "url": "https://www.espn.com/video/clip/_/id/50639410/jalen-brunson-gets-hoop-harm"
     },
     {
      "date": "2026-11-28",
@@ -1400,17 +1418,23 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-06T23:00",
-    "name": "WSH @ NY"
+    "date": "2026-12-11T00:00",
+    "name": "NY @ CHA"
    },
    "note": {
-    "date": "Thu Dec 03",
-    "headline": "Brunson supplied 13 points (6-18 FG, 1-3 3Pt), three rebounds and nine assists across 38 minutes during Wednesday's 114-103 loss to the Bucks.",
-    "story": "Brunson struggled to score efficiently and failed to attempt a free throw despite playing a team-high 38 minutes. However, the star point guard remained effective as a facilitator, accounting for 30 percent of New York's assists while committing just one turnover. Since this was the first time Brunson failed to reach the 15-point mark, and he's scored under 20 points just four times all season, there's a good chance this was just an off night for the star floor general."
+    "date": "Sun Dec 06",
+    "headline": "Brunson produced 37 points (15-26 FG, 3-7 3Pt, 4-5 FT), three rebounds, seven assists and one steal in 38 minutes during Sunday's 115-112 loss to Washington.",
+    "story": "Brunson led New York in scoring after he tallied a season-low 13 points during Wednesday's loss to Milwaukee. His 37 points were his most in a game since he poured in 38 on Oct. 28, and it was a welcomed outing following Brunson's recent struggles from the field. Over five contests prior to Sunday, he averaged 21.2 points, 3.0 rebounds, 6.2 assists and 1.4 triples on 38.7/23.3/85.0 shooting splits in 35.9 minutes. Brunson was able to turn it around against the Wizards, but the Knicks have now lost five straight after a six-game winning streak."
    }
   },
   "jalen-hurts": {
    "news": [
+    {
+     "date": "2026-12-07",
+     "desc": "Eagles quarterback Jalen Hurts is making positive progress in his recovery from blood clots, his agent said Monday.",
+     "title": "Testing shows Eagles QB Jalen Hurts' blood clots have decreased, agent says",
+     "url": "https://www.espn.com/nfl/story/_/id/50716959/agent-eagles-jalen-hurts-making-positive-progress-recovery"
+    },
     {
      "date": "2026-12-04",
      "desc": "Rapoport: NFL, NFLPA launching review into Jalen Hurts' medical diagnosis",
@@ -1440,12 +1464,6 @@
      "desc": "Sources said Wednesday was the first time some players had seen Jalen Hurts since he was put on injured reserve because of blood clots in his lungs.",
      "title": "Sources: Jalen Hurts makes appearance at Eagles facility",
      "url": "https://www.espn.com/nfl/story/_/id/50383350/jalen-hurts-makes-appearance-eagles-facility"
-    },
-    {
-     "date": "2026-10-27",
-     "desc": "Pamela Hurts, a schoolteacher, was clearly touched by the cards from her students on \"Jalen Hurts Day.\"",
-     "title": "'You can overcome this': Students of Jalen Hurts' mom wrote get-well cards for QB",
-     "url": "https://www.espn.com/nfl/story/_/id/50298232/jalen-hurts-philadelphia-eagles-mom-get-well-cards"
     }
    ],
    "nextGame": {
@@ -1453,13 +1471,19 @@
     "name": "PHI @ ARI"
    },
    "note": {
-    "date": "Fri Dec 04",
-    "headline": "The NFL and NFLPA have launched an independent review of how the Eagles handled Hurts' blood clot diagnosis, Brooks Kubena, Jonathan Jones and Zach Berman of The Athletic report.",
-    "story": "To conduct the review, the league and the players union have jointly chosen a trio of independent medical experts to investigate the circumstances that began with Hurts informing Philadelphia's medical staff about a left calf issue and that ended with the discovery that a blood clot had traveled from that calf to his lungs, blocking blood flow. In between, the star quarterback was cleared to travel overseas to London and played every offensive snap there during a loss to Jacksonville despite having been identified as dealing with a superficial blood clot in his calf the day before the contest."
+    "date": "Mon Dec 07",
+    "headline": "Hurts' agent, Nicole Lynn, announced Monday via social media that the quarterback underwent additional routine testing last week that showed \"positive progress in his recovery,\" including a decrease in his number of blood clots.",
+    "story": "Hurts will remain on injured reserve for the rest of the season and is without a set timeline to resume full football activities, but he seems to be trending positively in his recovery and \"is gradually increasing his rehabilitation and conditioning under medical guidance,\" according to Lynn. The Eagles initially ruled Hurts out ahead of their Week 6 loss to the Panthers due to a superficial blood clot in his left calf before placing him on IR when he was determined to have multiple clots in his lungs."
    }
   },
   "jamarr-chase": {
    "news": [
+    {
+     "date": "2026-12-06",
+     "desc": "Eric Moody: You never bench a guy like Ja'Marr Chase in fantasy",
+     "title": "Eric Moody: You never bench a guy like Ja'Marr Chase in fantasy",
+     "url": "https://www.espn.com/video/clip/_/id/50707106/never-bench-guy-jamarr-chase-fantasy"
+    },
     {
      "date": "2026-12-01",
      "desc": "Ja'Marr Chase: I've never seen anybody work harder than Joe Burrow",
@@ -1489,12 +1513,6 @@
      "desc": "Ja'Marr Chase's skill set suggests formal gymnastics training, but the reality isn't quite that simple.",
      "title": "Inside the gymnastics lore of Bengals star Ja'Marr Chase",
      "url": "https://www.espn.com/nfl/story/_/id/50565876/bengals-jamarr-chase-gymnastics"
-    },
-    {
-     "date": "2026-11-08",
-     "desc": "The Bengals' first-half lead called for celebrations inspired by being in Spain.",
-     "title": "Bengals' Burrow, Chase, Higgins add Spanish flair to TD celebrations in Madrid",
-     "url": "https://www.espn.com/nfl/story/_/id/50421721/cincinnati-bengals-real-madrid-spain-touchdown-celebrations"
     }
    ],
    "nextGame": {
@@ -1502,13 +1520,31 @@
     "name": "CIN @ CLE"
    },
    "note": {
-    "date": "Sun Nov 29",
-    "headline": "Chase caught just one of five targets for 15 yards in Sunday's 19-9 win over the Saints.",
-    "story": "The superstar wideout posted his worst numbers of the season on a rainy day in Cincinnati, as Joe Burrow (ankle) completed a season-low 11 passes. Chase has gone three straight games without getting into the end zone, and over the last two contests he's produced a shockingly poor 6-46-0 line on 14 targets, Look for Chase to bounce back in Week 13 against a Browns team he's had plenty of success against in his career -- he's scored a TD in three of his last four games against the Bengals' AFC North rivals."
+    "date": "Sun Dec 06",
+    "headline": "Chase secured 12 of 23 targets for 172 yards in the Bengals' 27-10 loss to the Browns on Sunday.",
+    "story": "Chase led the Bengals in receptions, receiving yards and targets by massive margins in what was his second-most productive game of the season. His reception and target totals also were season-high figures, and the latter tied his single-game career high. With Sunday's standout performance, Chase also became the first player in league history to record at least 80 receptions, 1,000 receiving yards and seven receiving touchdowns in each of his first five seasons, and he'll take an 82-1,096-7 line into a Week 14 home showdown against the Chiefs next Sunday."
    }
   },
   "jayden-daniels": {
    "news": [
+    {
+     "date": "2026-12-07",
+     "desc": "The MRI on Commanders QB Jayden Daniels' injured ankle came back clean, and the plan is for him to practice this week and prepare to play vs. the Texans.",
+     "title": "Commanders' Dan Quinn: QB Jayden Daniels' MRI on ankle comes back clean",
+     "url": "https://www.espn.com/nfl/story/_/id/50716323/commanders-qb-daniels-mri-ankle-comes-back-clean"
+    },
+    {
+     "date": "2026-12-06",
+     "desc": "Jayden Daniels exits after 1st quarter injury",
+     "title": "Jayden Daniels exits after 1st quarter injury",
+     "url": "https://www.espn.com/video/clip/_/id/50704498/jayden-daniels-exits-1st-quarter-injury"
+    },
+    {
+     "date": "2026-12-06",
+     "desc": "Commanders quarterback Jayden Daniels was unable to return to Sunday's game against the Titans because of an ankle injury.",
+     "title": "Commanders' Jayden Daniels unable to return against Titans due to ankle injury",
+     "url": "https://www.espn.com/nfl/story/_/id/50705257/commanders-jayden-daniels-unable-return-due-ankle-injury"
+    },
     {
      "date": "2026-12-03",
      "desc": "In fantasy crunch time, there are some players you can feel good about starting, and some that you should not. Liz Loza breaks down Jayden Daniels, Chase Brown, Zach Charbonnet, Rome Odunze, Rashee Rice, Josh Cameron and Greg Dulcich ahead of Week 13.",
@@ -1526,24 +1562,6 @@
      "desc": "After failing multiple times in late-game situations earlier this season, Commanders quarterback Jayden Daniels put together a second consecutive winning drive Monday night as Washington kicked a last-second field goal to beat Cincinnati 22-20.",
      "title": "Jayden Daniels again delivers in 'high-pressure' situation for Commanders",
      "url": "https://www.espn.com/nfl/story/_/id/50580514/jayden-daniels-delivers-another-late-game-drive-commanders-win-vs-bengals-mnf"
-    },
-    {
-     "date": "2026-11-24",
-     "desc": "Jayden Daniels reacts to Countdown crew picking Bengals over Commanders",
-     "title": "Jayden Daniels reacts to Countdown crew picking Bengals over Commanders",
-     "url": "https://www.espn.com/video/clip/_/id/50580069/jayden-daniels-reacts-countdown-crew-picking-bengals-commanders"
-    },
-    {
-     "date": "2026-11-18",
-     "desc": "Brandon Aiyuk and Jayden Daniels have patched up their relationship after a falling out earlier this year, sources told ESPN.",
-     "title": "Sources: Brandon Aiyuk contacted Jayden Daniels to mend friendship with star QB",
-     "url": "https://www.espn.com/nfl/story/_/id/50522814/sources-brandon-aiyuk-mended-friendship-jayden-daniels"
-    },
-    {
-     "date": "2026-11-13",
-     "desc": "Commanders quarterback Jayden Daniels shook off two interceptions and multiple weeks of failed late-game drives to deliver when Washington needed him most.",
-     "title": "Commanders QB Jayden Daniels finds redemption with game-winning drive",
-     "url": "https://www.espn.com/nfl/story/_/id/50469451/commanders-jayden-daniels-redemption-game-winning-drive"
     }
    ],
    "nextGame": {
@@ -1551,9 +1569,9 @@
     "name": "WSH @ TEN"
    },
    "note": {
-    "date": "Sun Dec 06",
-    "headline": "Daniels is questionable to return to Sunday's game in Tennessee, Adam Schefter of ESPN reports.",
-    "story": "Daniels suffered an apparent left ankle injury when starting left tackle Brandon Coleman was pushed into him early on, forcing the QB to limp to the sideline and eventually be carted to the locker room. For as long as Daniels is sidelined, Marcus Mariota will direct the Commanders offense, while Athan Kaliakmanis is on hand as the emergency third quarterback if he's needed."
+    "date": "Mon Dec 07",
+    "headline": "Commanders head coach Dan Quinn said that Daniels will practice this week an MRI on his left ankle came back clean Monday, Nicki Jhabvala of The Athletic reports.",
+    "story": "Daniels played just nine total snaps before leaving Sunday's 27-20 loss to the Titans, after initially spraining his left ankle when he got inadvertently stepped on by a teammate on the Commanders' opening drive. Fortunately for the oft-injured Daniels, follow-up tests on his ankle revealed nothing concerning, and the quarterback looks like he'll be on the practice field in some capacity when the Commanders kick off Week 14 prep Wednesday. So long as he steers clear of setbacks as the week unfolds, Daniels should be in line to start this weekend's game against the Texans."
    }
   },
   "jayson-tatum": {
@@ -1608,6 +1626,12 @@
   "joe-burrow": {
    "news": [
     {
+     "date": "2026-12-07",
+     "desc": "Justin Jefferson, Carnell Tate and Rome Odunze propelled fantasy teams in Week 13, and Joe Burrow led the biggest disappointments.",
+     "title": "Fantasy winners and losers: Jefferson, Tate, Odunze shine; Gibbs injury scare",
+     "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50707586/nfl-week-13-fantasy-football-winners-losers-injuries-rankings-more"
+    },
+    {
      "date": "2026-12-05",
      "desc": "Joe Burrow has dealt with enough injuries in his career to know when something is worth worrying about.",
      "title": "Bengals' Joe Burrow navigates ankle injury like wily vet",
@@ -1636,12 +1660,6 @@
      "desc": "Zac Taylor said there isn't any concern from his end about whether Joe Burrow will be able to play against the Browns in Cleveland this weekend.",
      "title": "Bengals' Joe Burrow (ankle) in line to face Browns, coach Zac Taylor says",
      "url": "https://www.espn.com/nfl/story/_/id/50647418/bengals-joe-burrow-ankle-line-face-browns"
-    },
-    {
-     "date": "2026-11-29",
-     "desc": "How Joe Burrow's mechanics have evolved",
-     "title": "How Joe Burrow's mechanics have evolved",
-     "url": "https://www.espn.com/video/clip/_/id/50629839/how-joe-burrow-mechanics-evolved"
     }
    ],
    "nextGame": {
@@ -1650,8 +1668,8 @@
    },
    "note": {
     "date": "Sun Dec 06",
-    "headline": "Burrow (ankle) is listed as active for Sunday's game against the Browns.",
-    "story": "Burrow had been officially listed as questionable for the contest, but as Sunday's kickoff approached, Adam Schefter of ESPN reported that the QB was set to start against Cleveland. While the QB is available for Week 13 action, starting WR Tee Higgins (hamstring) won't be, in a game that could be impacted by rainy conditions. Through 11 games to date, Burrow's average of 294.2 pass yards per game is tops among NFL signal-callers, plus he leads the league with 30 TD passes, versus six picks."
+    "headline": "Burrow completed 24 of 46 passes for 306 yards with no touchdowns and one interception while rushing once for no gain in the Bengals' 27-10 loss to the Browns on Sunday.",
+    "story": "Burrow had one of the more ragged 300-yard efforts of his storied career, as the 2020 first overall pick took five sacks in addition to throwing a highly untimely interception with 5:59 remaining with the Bengals trying to narrow a 24-10 deficit. With Tee Higgins (hamstring) sidelined for a second straight game, Burrow focused a bulk of his attention on Ja'Marr Chase, who posted a 12-172-0 line on 23 targets. Burrow has eclipsed 300 passing yards in three of the last four games, and while Sunday marked his first game this season without a single passing touchdown, the star signal-caller still "
    }
   },
   "joel-embiid": {
@@ -1706,6 +1724,18 @@
   "josh-allen": {
    "news": [
     {
+     "date": "2026-12-07",
+     "desc": "Joe Brady stood by his decision to try a fourth-and-goal sneak with Josh Allen rather than a field goal in the closing minutes Sunday with Buffalo down by just two points.",
+     "title": "Bills' Joe Brady: No regrets not trying go-ahead field goal against Patriots",
+     "url": "https://www.espn.com/nfl/story/_/id/50710552/bills-joe-brady-stands-late-decisions-patriots"
+    },
+    {
+     "date": "2026-12-07",
+     "desc": "Bills' fourth-down gamble backfires as Pats deny Josh Allen at goal line",
+     "title": "Bills' fourth-down gamble backfires as Pats deny Josh Allen at goal line",
+     "url": "https://www.espn.com/video/clip/_/id/50709252/bills-fourth-gamble-backfires-pats-deny-josh-allen-goal-line"
+    },
+    {
      "date": "2026-12-01",
      "desc": "As the number of teams shrink, the number of stars available in Knockout leagues grows. Here are the ones to get.",
      "title": "Allen, Chase, Likely and more Knockout league pickups for Week 13",
@@ -1728,12 +1758,6 @@
      "desc": "Dak Prescott, CeeDee Lamb and Jonah Coleman put fantasy teams on their backs in Week 11, while Josh Allen, Jonathan Taylor and Tony Pollard disappointed.",
      "title": "Week 11 winners and losers: Cowboys put up points while Josh Allen does not",
      "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50564270/nfl-week-11-fantasy-football-winners-losers-injuries-rankings-more"
-    },
-    {
-     "date": "2026-11-10",
-     "desc": "As the number of teams shrink, the number of stars available in Knockout leagues grows. Here are the ones to get.",
-     "title": "Gibbs, Allen, JSN and more Knockout league pickups for Week 10",
-     "url": "https://www.espn.com/fantasy/football/story/_/id/50442966/2026-fantasy-football-knockout-leagues-pickups-week-10"
     }
    ],
    "nextGame": {
@@ -1741,9 +1765,9 @@
     "name": "BUF @ NE"
    },
    "note": {
-    "date": "Thu Nov 26",
-    "headline": "Allen completed 10 of 21 passes for 81 yards with no touchdowns and two interceptions and added seven carries for 43 yards in the Bills' 13-10 win over the Chiefs on Thursday.",
-    "story": "Allen's abysmal numbers tell the tale of how difficult a night it was for the star signal-caller under less-than-ideal weather conditions and while facing a talented veteran defense. Allen's passing yardage total was a season low, and the two-interception  tally was his second straight. Allen also took a pair of sacks and completed a season-worst 47.6 percent of his passes, but he helped bring Buffalo back from a 10-7 fourth-quarter deficit. Allen's lackluster showing aside, he'll remain an elite option in all formats for a Week 13 road divisional clash against the Patriots on Sunday, Dec. 6."
+    "date": "Sun Dec 06",
+    "headline": "Allen completed 18 of 31 passes for 217 yards, two touchdowns and one interception and turned eight carries into 70 yards during the Bills' 26-24 loss to the Patriots on Sunday.",
+    "story": "Allen's 70 rushing yards led the Bills and were more than what he accumulated in his five games prior to Week 13. He got Buffalo on the board with a 61-yard touchdown pass to Khalil Shakir in the first quarter before connecting with Dalton Kincaid for a seven-yard touchdown pass in the third. The Bills looked to be in control down the stretch, but Allen failed to get into the end zone on a fourth-and-1 tush push, and the Patriots converted two first downs to run out the clock and seal their second win over Buffalo this season. It was just the fifth time in 12 games that Allen tossed at least t"
    }
   },
   "juan-soto": {
@@ -1792,12 +1816,6 @@
      "url": "https://www.espn.com/nfl/story/_/id/50693557/sources-chargers-qb-herbert-return-buccaneers"
     },
     {
-     "date": "2026-12-05",
-     "desc": "Sources: Chargers QB Herbert set to return against Buccaneers",
-     "title": "Sources: Chargers QB Herbert set to return against Buccaneers",
-     "url": "https://www.espn.com/video/clip/_/id/50693662/chargers-qb-herbert-set-return-buccaneers"
-    },
-    {
      "date": "2026-12-03",
      "desc": "Chargers quarterback Justin Herbert returned to practice on a limited basis on Wednesday but still hasn't cleared concussion protocol.",
      "title": "Chargers QB Justin Herbert returns to practice on limited basis",
@@ -1820,6 +1838,12 @@
      "desc": "The Chargers' defense stifles Baltimore's running backs, and Justin Herbert steps up in Los Angeles' first win.",
      "title": "Justin Herbert, defense help lift Chargers past Ravens on MNF",
      "url": "https://www.espn.com/nfl/story/_/id/50506286/ravens-chargers-mnf-herbert-first-win"
+    },
+    {
+     "date": "2026-11-16",
+     "desc": "Are injuries the biggest reason behind the Chargers' offensive struggles? Are Justin Herbert and Omarion Hampton both taking steps back? We looked at the tape for answers.",
+     "title": "Five reasons why Chargers' offense, Justin Herbert have struggled in 2026 season",
+     "url": "https://www.espn.com/nfl/story/_/id/50462293/los-angeles-chargers-offensive-struggles-herbert-mcdaniel-hampton"
     }
    ],
    "nextGame": {
@@ -1828,12 +1852,36 @@
    },
    "note": {
     "date": "Sun Dec 06",
-    "headline": "Herbert (concussion) is listed as active for Sunday's game against the Buccaneers.",
-    "story": "Though he practiced fully Thursday and Friday, Herbert was listed as questionable for the contest. However, ESPN's Adam Schefter and NFL Network's Ian Rapoport reported Saturday that the quarterback -- who was inactive for his team's Week 12 loss to the Patriots -- was slated to start Sunday versus Tampa Bay. Through 10 games to date with the 1-10 Chargers, Herbert has completed 62.4 percent of his passes for 1,851 yards, to go along with eight TDs and 11 picks, while adding 49 carries for 273 yards and two rushing scores in that span."
+    "headline": "Herbert completed 17 of 28 passes for 189 yards with two interceptions in Sunday's 20-12 loss to the Buccaneers. He added 14 rushing yards on three carries.",
+    "story": "The Chargers' offense was limited to four Cameron Dicker field goals in another poor overall performance, and in his return from a one-game absence due to a concussion, Herbert had little success throwing to anyone but Ladd McConkey (6-112-0 on nine targets) and, at least in the first half, David Njoku (5-38-0 on five targets). Herbert has a woeful 3:6 TD:INT over his last six games, and this offseason the organization may have to think long and hard about how to salvage its franchise quarterback after a disastrous year under OC Mike McDaniel. Herbert will try to figure things out in Week 14 a"
    }
   },
   "justin-jefferson": {
    "news": [
+    {
+     "date": "2026-12-07",
+     "desc": "Why Michael Irvin is giving Justin Jefferson 'all the credit in the world'",
+     "title": "Why Michael Irvin is giving Justin Jefferson 'all the credit in the world'",
+     "url": "https://www.espn.com/video/clip/_/id/50714648/why-michael-irvin-giving-justin-jefferson-all-credit-world"
+    },
+    {
+     "date": "2026-12-07",
+     "desc": "Minnesota receiver Justin Jefferson was relieved after producing his best game in years in the Vikings' victory over the Panthers on Sunday.",
+     "title": "Vikings WR Justin Jefferson delivers vintage performance vs. Panthers",
+     "url": "https://www.espn.com/nfl/story/_/id/50710839/vikings-justin-jefferson-vintage-performance-panthers"
+    },
+    {
+     "date": "2026-12-07",
+     "desc": "Justin Jefferson gets free for a 64-yard Vikings TD",
+     "title": "Justin Jefferson gets free for a 64-yard Vikings TD",
+     "url": "https://www.espn.com/video/clip/_/id/50707304/justin-jefferson-gets-free-64-yard-vikings-td"
+    },
+    {
+     "date": "2026-12-07",
+     "desc": "Justin Jefferson, Carnell Tate and Rome Odunze propelled fantasy teams in Week 13, and Joe Burrow led the biggest disappointments.",
+     "title": "Fantasy winners and losers: Jefferson, Tate, Odunze shine; Gibbs injury scare",
+     "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50707586/nfl-week-13-fantasy-football-winners-losers-injuries-rankings-more"
+    },
     {
      "date": "2026-11-13",
      "desc": "Adam Rank catches you up on the vital information and insight before you make your toughest lineup decisions.",
@@ -1845,30 +1893,6 @@
      "desc": "Stephen A. holds Kevin O'Connell responsible for Justin Jefferson's frustrations",
      "title": "Stephen A. holds Kevin O'Connell responsible for Justin Jefferson's frustrations",
      "url": "https://www.espn.com/video/clip/_/id/50442817/stephen-holds-kevin-oconnell-responsible-justin-jefferson-frustrations"
-    },
-    {
-     "date": "2026-11-09",
-     "desc": "In 2022 against the Bills, Jefferson leaped up and came down with one of \"the greatest catches of all time.\"",
-     "title": "Inside Justin Jefferson's miraculous catch for Vikings versus Bills in 2022",
-     "url": "https://www.espn.com/nfl/story/_/id/50408415/vikings-justin-jefferson-miraculous-catch-bills-2022"
-    },
-    {
-     "date": "2026-11-05",
-     "desc": "Speaking for the first time since his frustrations overflowed in Detroit, Justin Jefferson said of the Vikings' offense: \"We've got to figure out that answer and figure it out fast.\"",
-     "title": "Justin Jefferson high on Vikings' offensive potential, doesn't want to waste it",
-     "url": "https://www.espn.com/nfl/story/_/id/50393433/justin-jefferson-says-vikings-need-figure-offense"
-    },
-    {
-     "date": "2026-11-02",
-     "desc": "Justin Jefferson declined to speak with reporters after Sunday's loss, and coach Kevin O'Connell and QB Kyler Murray acknowledged the receiver's disposition.",
-     "title": "Vikings acknowledge Justin Jefferson's frustration: Must get him the ball",
-     "url": "https://www.espn.com/nfl/story/_/id/50353208/vikings-acknowledge-justin-jefferson-frustration-loss"
-    },
-    {
-     "date": "2026-10-29",
-     "desc": "Justin Jefferson, whose 23 catches are a career low through the first seven weeks of a season, said ultimately what the 6-0 Vikings are doing now \"is working.\"",
-     "title": "Justin Jefferson on down year amid Vikes' 6-0 start: 'What we're doing is working'",
-     "url": "https://www.espn.com/nfl/story/_/id/50311965/justin-jefferson-addresses-year-amid-vikings-6-0-start"
     }
    ],
    "nextGame": {
@@ -1876,9 +1900,9 @@
     "name": "CAR @ MIN"
    },
    "note": {
-    "date": "Sun Nov 29",
-    "headline": "Jefferson brought in eight of 10 targets for 74 yards in the Vikings' 28-14 win over the Falcons on Sunday.",
-    "story": "Jefferson was in the familiar position of leading the Vikings across the board in receptions, receiving yards and targets, as Kirk Cousins peppered one of his all-time favorite receivers with plenty of passes. Jefferson's production has unsurprisingly steadied with his long-time signal-caller throwing him the ball again, as the standout receiver has at least seven catches and 74 receiving yards in three straight games. However, he's still searching for his first touchdown connection with Cousins since the latter's recent arrival, a matter the duo will look to rectify in a Week 13 home matchup "
+    "date": "Sun Dec 06",
+    "headline": "Jefferson reeled off 13 receptions for 219 yards and one touchdown on 19 targets during Sunday's 30-17 win against the Panthers.",
+    "story": "Since QB Kirk Cousins returned to Minnesota at the trade deadline, he's been peppering Jefferson with targets over the last four games, but the duo took it to another level in Week 13. On a career-high, single-game target count, Jefferson also set a career best in catches and fell four yards shy of another high-water mark in receiving yards while striking for his fifth TD of the campaign on a 64-yard connection with Cousins in the first quarter. Jefferson and Cousins will look to keep things rolling Thursday at New England."
    }
   },
   "kawhi-leonard": {
@@ -1970,13 +1994,13 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-06T20:30",
-    "name": "PHX @ HOU"
+    "date": "2026-12-11T03:30",
+    "name": "HOU @ LAC"
    },
    "note": {
-    "date": "Tue Dec 01",
-    "headline": "Durant finished Monday's 110-105 victory over the Lakers with 15 points (5-6 FG, 2-2 3Pt, 3-3 FT), four rebounds and two steals across 32 minutes.",
-    "story": "Durant committed a season-high six turnovers despite his efficient shooting performance. The veteran forward has averaged 19.8 points, 5.8 rebounds and 2.8 assists while shooting 58.1 percent from the field over his last five appearances."
+    "date": "Sun Dec 06",
+    "headline": "Durant ended with 15 points (6-11 FG, 0-1 3Pt, 3-3 FT), one rebound and three assists in 30 minutes during Sunday's 121-110 win over the Suns.",
+    "story": "Facing his most recent former team, the 38-year-old forward took a back seat to Alperen Sengun, who erupted for a game-high 35 points. Durant has scored at least 15 points in 15 straight contests, and while floor performances are becoming a little more common, he's still averaging 20.8 points, 5.2 boards, 4.0 assists and 1.8 threes over that stretch."
    }
   },
   "lamar-jackson": {
@@ -2068,8 +2092,8 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-07T00:00",
-    "name": "LAC @ MIN"
+    "date": "2026-12-11T03:00",
+    "name": "MIN @ SAC"
    },
    "note": {
     "date": "Sat Dec 05",
@@ -2129,6 +2153,24 @@
   "luka-doncic": {
    "news": [
     {
+     "date": "2026-12-07",
+     "desc": "With Luka Doncic on a historic pace and LeBron James gone, the Lakers and Reaves both know Reaves' role must expand for the team to have a chance to contend.",
+     "title": "What the Lakers need from their now-unquestioned No. 2: Austin Reaves",
+     "url": "https://www.espn.com/nba/story/_/id/50453060/los-angeles-lakers-austin-reaves-luka-doncic-nba"
+    },
+    {
+     "date": "2026-12-07",
+     "desc": "Playing through a right calf contusion, Los Angeles Lakers star Luka Doncic had 27 points and made a key defensive stop in Sunday's 117-113 road victory over the Oklahoma City Thunder, all while finishing the game with a heavy wrap on his right calf.",
+     "title": "Luka Doncic battles through calf contusion, steers Lakers' win over Thunder",
+     "url": "https://www.espn.com/nba/story/_/id/50711577/hobbled-calf-contusion-doncic-keys-lakers-win-thunder"
+    },
+    {
+     "date": "2026-12-07",
+     "desc": "Luka Doncic shows off the range on 3",
+     "title": "Luka Doncic shows off the range on 3",
+     "url": "https://www.espn.com/video/clip/_/id/50710297/luka-doncic-shows-range-3"
+    },
+    {
      "date": "2026-12-03",
      "desc": "Lakers star Luka Doncic became the first player in NBA history to have more than one career game in which he had at least 45 points, 10 rebounds, 10 assists and five steals.",
      "title": "Luka Doncic makes NBA history with 45-point triple-double as Lakers rally to win",
@@ -2145,38 +2187,32 @@
      "desc": "Luka Doncic with the and-1 bucket",
      "title": "Luka Doncic with the and-1 bucket",
      "url": "https://www.espn.com/video/clip/_/id/50670332/luka-doncic-1-bucket"
-    },
-    {
-     "date": "2026-12-03",
-     "desc": "Luka Doncic is automatic from 3-point land",
-     "title": "Luka Doncic is automatic from 3-point land",
-     "url": "https://www.espn.com/video/clip/_/id/50669760/luka-doncic-automatic-3-point-land"
-    },
-    {
-     "date": "2026-12-01",
-     "desc": "Luka Doncic, who is averaging 35.8 points per game this season for the Lakers, believes his production and usage rate are \"very sustainable.\"",
-     "title": "Lakers' Luka Doncic believes his red-hot start to season is 'very sustainable'",
-     "url": "https://www.espn.com/nba/story/_/id/50655112/lakers-doncic-believes-torrid-start-very-sustainable"
-    },
-    {
-     "date": "2026-12-01",
-     "desc": "Stephen A. applauds Luka Doncic for coming to fan's defense after altercation",
-     "title": "Stephen A. applauds Luka Doncic for coming to fan's defense after altercation",
-     "url": "https://www.espn.com/video/clip/_/id/50654660/stephen-applauds-luka-doncic-coming-fan-defense-altercation"
     }
    ],
    "nextGame": {
-    "date": "2026-12-07T00:00",
-    "name": "LAL @ OKC"
+    "date": "2026-12-11T03:00",
+    "name": "UTAH @ LAL"
    },
    "note": {
-    "date": "Wed Dec 02",
-    "headline": "Doncic finished with 45 points (13-25 FG, 7-16 3Pt, 12-15 FT), 12 rebounds, 11 assists, five steals and one block across 38 minutes in Wednesday's 129-123 win over the Pelicans.",
-    "story": "Doncic had seven turnovers Wednesday. However, the 28-year-old made up for it by tying his season high in steals while picking up his first triple-double of the 2026-27 campaign. Doncic continues to have an MVP-caliber season, averaging a career-best 36.3 points along with 6.6 rebounds, 7.9 assists and 2.0 steals over 36.5 minutes in 20 regular-season appearances."
+    "date": "Sun Dec 06",
+    "headline": "Doncic finished with 27 points (8-22 FG, 3-10 3Pt, 8-10 FT), 10 rebounds, eight assists and one steal across 37 minutes in Sunday's 117-113 win over the Thunder.",
+    "story": "Doncic took a knee to the back of his right leg and was forced to exit the contest late in the third quarter. However, he managed to return in the fourth quarter to finish the night two assists short of a triple-double. The Lakers will presumably be overly cautious regarding Doncic's leg moving ahead, so it wouldn't be surprising to see him pop up on the injury report for Thursday's meeting with Utah."
    }
   },
   "malik-nabers": {
    "news": [
+    {
+     "date": "2026-12-07",
+     "desc": "Stephen A. goes at Michael Irvin over his Malik Nabers take",
+     "title": "Stephen A. goes at Michael Irvin over his Malik Nabers take",
+     "url": "https://www.espn.com/video/clip/_/id/50714888/stephen-goes-michael-irvin-malik-nabers-take"
+    },
+    {
+     "date": "2026-12-07",
+     "desc": "Giants receiver Malik Nabers was seen yelling in the direction of quarterback J.J. McCarthy and quarterbacks coach Brian Callahan during Sunday's loss to the 49ers. Those involved downplayed the situation after the game.",
+     "title": "Giants downplay Malik Nabers' sideline outburst in loss to 49ers",
+     "url": "https://www.espn.com/nfl/story/_/id/50708668/giants-downplay-malik-nabers-sideline-outburst-loss-49ers"
+    },
     {
      "date": "2026-12-04",
      "desc": "The Giants have some real injury concerns entering Sunday's game against the 49ers, including running back Cam Skattebo being declared out and wide receiver Malik Nabers and outside linebacker Abdul Carter listed as questionable.",
@@ -2200,18 +2236,6 @@
      "desc": "Giants wide receiver Malik Nabers said Tuesday he posted on social media after the game because he thought the critique from Fox play-by-play announcer Joe Davis and analyst Greg Olsen about his body language and being a bad teammate was a \"lie.\"",
      "title": "Giants' Nabers calls Fox analyst Olsen's body language critique a 'lie'",
      "url": "https://www.espn.com/nfl/story/_/id/50446573/giants-nabers-calls-fox-analyst-olsen-body-language-criticism-lie"
-    },
-    {
-     "date": "2026-11-09",
-     "desc": "Malik Nabers took issue with Fox play-by-play man Joe Davis and analyst Greg Olsen for criticizing his body language during the Giants' win Sunday.",
-     "title": "Giants' Malik Nabers takes issue with Greg Olsen, Fox for comments during game",
-     "url": "https://www.espn.com/nfl/story/_/id/50429684/giants-malik-nabers-takes-issue-fox-telecast"
-    },
-    {
-     "date": "2026-11-07",
-     "desc": "Giants running back Cam Skattebo is unlikely to play against the Eagles on Sunday, but receiver Malik Nabers is expected to be a \"full go\" without limitations.",
-     "title": "Giants' Cam Skattebo doubtful vs. Eagles; Malik Nabers 'full go'",
-     "url": "https://www.espn.com/nfl/story/_/id/50402162/giants-cam-skattebo-doubtful-vs-eagles-nabers-full-go"
     }
    ],
    "nextGame": {
@@ -2219,9 +2243,9 @@
     "name": "SF @ NYG"
    },
    "note": {
-    "date": "Sun Dec 06",
-    "headline": "Nabers (heel) is listed as active Sunday against the 49ers, Mike Garafolo of NFL Network reports.",
-    "story": "The Giants held Nabers out of practice Wednesday through Friday due to a heel injury, but he carried a questionable designation into the weekend, giving him a chance to play in Week 13. On Sunday morning, Ian Rapoport of NFL Network reported that Nabers is \"likely\" to suit up, which now has been confirmed. Since J.J. McCarthy took over as New York's starting quarterback in Week 7, Nabers has accrued a 28-330-1 line on 42 targets over the last five games."
+    "date": "Mon Dec 07",
+    "headline": "In the wake of Sunday's 33-23 loss to the 49ers, a game in which the wide receiver caught just two of his six targets for 27 yards, head coach John Harbaugh acknowledged Monday that the Giants have \"to get Nabers targeted more and just get the ball to him\" in the coming weeks, Dan Duggan of The Athletic reports.",
+    "story": "Nabers, who logged 12 targets in Week 11, has now been targeted six times in each of his last two outings. After recording at least 111 receiving yards in Weeks 4 through 7, a span during which the he topped out at 20 targets in Week 5, he hasn't exceeded 77 receiving yards since the Giants returned to action following their Week 8 bye. Chances are, he's remained a lineup fixture in fantasy managers' lineups, in any case, but if Harbaugh's desire to get the ball in Nabers' hands more down the stretch is more than just coach-speak, then the team's WR1 could return to his pre-bye level of volume"
    }
   },
   "marvin-harrison-jr": {
@@ -2269,8 +2293,8 @@
    },
    "note": {
     "date": "Sun Dec 06",
-    "headline": "Harrison (hamstring) remains questionable for Sunday's game against the Steelers but is expected to play, Ian Rapoport of NFL Network reports.",
-    "story": "Harrison upgraded to full practice participation in practice Friday, after sitting out Thursday's session. Assuming he's cleared to play ahead of Sunday's 8:20 p.m. ET kickoff, Harrison profiles as a hit-or-miss fantasy option, though he's coming off his most productive effort with the Texans since arriving in a trade with the Cardinals in October. During the Texans' Week 12 overtime win over the Ravens, Harrison recorded four catches for 63 yards and a touchdown on four targets while playing 68 percent of the offensive snaps."
+    "headline": "Harrison caught four of six targets for 48 yards during Sunday night's 13-10 loss to the Steelers.",
+    "story": "Harrison was able to reel in four passes for the second straight week after missing two contests with a hamstring injury. The wide receiver's six targets ranked third on the team behind Xavier Hutchinson (seven) and Nico Collins (seven). Harrison has now caught 14 of 21 targets for 171 yards and two touchdowns over five contests with Houston, and he'll have a chance at increased production in a favorable matchup against Washington in Week 14."
    }
   },
   "mike-trout": {
@@ -2319,6 +2343,18 @@
   "nikola-jokic": {
    "news": [
     {
+     "date": "2026-12-07",
+     "desc": "Nikola Jokic notches 204th triple-double, five behind all-time record",
+     "title": "Nikola Jokic notches 204th triple-double, five behind all-time record",
+     "url": "https://www.espn.com/video/clip/_/id/50711239/nikola-jokic-notches-204th-triple-double-five-all-record"
+    },
+    {
+     "date": "2026-12-07",
+     "desc": "Nikola Jokic with the massive swat at the rim",
+     "title": "Nikola Jokic denies Sacramento Kings with block",
+     "url": "https://www.espn.com/video/clip/_/id/50710347/nikola-jokic-denies-sacramento-kings-block"
+    },
+    {
      "date": "2026-12-03",
      "desc": "Stephen A.: The Nuggets have to trade Nikola Jokic",
      "title": "Stephen A.: The Nuggets have to trade Nikola Jokic",
@@ -2341,28 +2377,16 @@
      "desc": "Eric Karabell empties out the notebook with all that he's noticing around the NBA and what it means for fantasy.",
      "title": "Fantasy hoops notebook: Karabell on Nikola Jokic, Kel'el Ware, Ja Morant, more",
      "url": "https://www.espn.com/fantasy/basketball/story/_/id/50655489/fantasy-basketball-trends-nba-2026-2027"
-    },
-    {
-     "date": "2026-12-01",
-     "desc": "76ers coach Nick Nurse dismissed the narrative that center Joel Embiid has been avoiding matchups against Nuggets center Nikola Jokic ahead of Wednesday night's game versus Denver.",
-     "title": "Nurse defends Embiid, rejects narrative that Sixers star is ducking Jokic",
-     "url": "https://www.espn.com/nba/story/_/id/50655202/nurse-rejects-narrative-embiid-avoids-matchups-vs-jokic"
-    },
-    {
-     "date": "2026-12-01",
-     "desc": "Nikola Jokic gets the hoop and the harm",
-     "title": "Nikola Jokic gets the hoop and the harm",
-     "url": "https://www.espn.com/video/clip/_/id/50649597/nikola-jokic-gets-hoop-harm"
     }
    ],
    "nextGame": {
-    "date": "2026-12-07T02:00",
-    "name": "SAC @ DEN"
+    "date": "2026-12-11T03:00",
+    "name": "DEN @ GS"
    },
    "note": {
-    "date": "Thu Dec 03",
-    "headline": "Jokic had 18 points (6-11 FG, 1-1 3Pt, 5-6 FT), 13 rebounds, 11 assists, two blocks and one steal across 39 minutes during Wednesday's 119-103 loss to the 76ers.",
-    "story": "Jokic took a back seat to Jamal Murray in the scoring department but still managed to record a triple-double while accounting for 13 of Denver's 38 rebounds and 11 of its 26 assists. The Serbian superstar's six turnovers were the only significant blemish on an otherwise excellent fantasy performance. His ability to deliver elite production across multiple categories even when attempting relatively few shots is what separates him from most first-round fantasy assets."
+    "date": "Sun Dec 06",
+    "headline": "Jokic dropped 30 points (12-23 FG, 2-7 3Pt, 4-4 FT), 13 rebounds, 10 assists, one steal and one block across 35 minutes during Sunday's 115-102 win over Sacramento.",
+    "story": "Jokic recorded consecutive triple-doubles for the first time this season, giving him six total across 21 outings. He led all players in scoring and dimes while matching Domantas Sabonis for the lead in boards. Jokic has now surpassed the 30-point mark four times in 2026-27, as he was aggressive in hunting his own shot, with the 23 field-goal attempts equaling his season high from Oct. 24. Jokic's scoring, rebounding and assists are down from his 2025-26 numbers, but he's playing a career-high 37.0 minutes a night, and the Nuggets will continue relying on the three-time MVP's all-around brillia"
    }
   },
   "paolo-banchero": {
@@ -2405,8 +2429,8 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-06T23:00",
-    "name": "ORL @ CLE"
+    "date": "2026-12-11T00:00",
+    "name": "CHI @ ORL"
    },
    "note": {
     "date": "Fri Dec 04",
@@ -2659,6 +2683,12 @@
   "saquon-barkley": {
    "news": [
     {
+     "date": "2026-12-07",
+     "desc": "Saquon Barkley rumbles in for his 2nd TD",
+     "title": "Saquon Barkley rumbles in for his 2nd TD",
+     "url": "https://www.espn.com/video/clip/_/id/50707486/saquon-barkley-rumbles-2nd-td"
+    },
+    {
      "date": "2026-11-02",
      "desc": "Speaking after Sunday night's 27-10 loss to the Washington Commanders, Philadelphia Eagles running back Saquon Barkley told reporters he has received assurances from the front office that he will remain with the club beyond the Nov. 10 trade deadline.",
      "title": "Saquon Barkley has assurances he won't be traded, wants to help Eagles 'fix it'",
@@ -2687,12 +2717,6 @@
      "desc": "Eagles running back Saquon Barkley said his \"hamstring came out great\" and doesn't believe his back issue will keep him out after a gutsy and highly efficient performance in a loss to the Cowboys on Monday night.",
      "title": "Eagles' Saquon Barkley says hamstring 'great' in return, not sweating back issue",
      "url": "https://www.espn.com/nfl/story/_/id/50294604/eagles-saquon-barkley-hobbled-highly-efficient-gutsy-losing-effort-vs-cowboys"
-    },
-    {
-     "date": "2026-10-22",
-     "desc": "Eagles running back Saquon Barkley is expected to return to practice Thursday and is in line to play Monday against the Cowboys, sources told NFL Network's Mike Garafolo.",
-     "title": "Sources: Eagles RB Barkley (hamstring) expected to practice, play vs. Cowboys",
-     "url": "https://www.espn.com/nfl/story/_/id/50248869/sources-eagles-barkley-expected-practice-play-vs-cowboys"
     }
    ],
    "nextGame": {
@@ -2700,13 +2724,25 @@
     "name": "PHI @ ARI"
    },
    "note": {
-    "date": "Fri Dec 04",
-    "headline": "Barkley (neck) doesn't have a designation for Sunday's game in Arizona.",
-    "story": "Barkley suffered his second stinger of the season during a win at Dallas on Thanksgiving, but after logging back-to-back limited sessions to begin this week, he capped it with a full practice and thus is good to go for Sunday. Having said that, he relayed to Brooks Kubena of The Athletic on Friday that he's \"continuing to play through injury\" and won't be \"100 percent\" the rest of 2026, which could mean he yields more work to backup Will Shipley moving forward."
+    "date": "Sun Dec 06",
+    "headline": "Barkley rushed 13 times for 100 yards and two touchdowns and brought in his only target for eight yards in the Eagles' 39-38 loss to the Cardinals on Sunday.",
+    "story": "Barkley just managed to record his first 100-yard effort of the season while also delivering his first multi-rush-TD tally of the campaign. Barkley's pair of scores came on one- and 40-yard rushes, the latter serving as his game-long run. Barkley was once again playing through a stinger, his second of the season, but he looked explosive and decisive Sunday. Assuming no setbacks in the upcoming practice week, Barkley will have a bright outlook for a favorable Week 14 home matchup against the Colts next Sunday."
    }
   },
   "shai-gilgeous-alexander": {
    "news": [
+    {
+     "date": "2026-12-07",
+     "desc": "Shai Gilgeous-Alexander fights off defender for and-1",
+     "title": "Shai Gilgeous-Alexander fights off defender for and-1",
+     "url": "https://www.espn.com/video/clip/_/id/50710002/shai-gilgeous-alexander-fights-defender-1"
+    },
+    {
+     "date": "2026-12-07",
+     "desc": "Shai Gilgeous-Alexander buries 3-pointer against Los Angeles Lakers",
+     "title": "Shai Gilgeous-Alexander buries 3-pointer against Los Angeles Lakers",
+     "url": "https://www.espn.com/video/clip/_/id/50709337/shai-gilgeous-alexander-buries-3-pointer-los-angeles-lakers"
+    },
     {
      "date": "2026-12-03",
      "desc": "Shai Gilgeous-Alexander gets the and-1 to fall",
@@ -2733,52 +2769,52 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-07T00:00",
-    "name": "LAL @ OKC"
+    "date": "2026-12-11T02:00",
+    "name": "OKC @ PHX"
    },
    "note": {
-    "date": "Wed Dec 02",
-    "headline": "Gilgeous-Alexander registered 33 points (9-25 FG, 2-6 3Pt, 13-13 FT), seven rebounds, eight assists and three steals in 36 minutes during Wednesday's 119-111 loss to Brooklyn.",
-    "story": "Gilgeous-Alexander was spectacular again for the short-handed Thunder, as he poured in 30-plus points for the 10th consecutive game. He wasn't his usual efficient self from the floor, but the perfect tally at the charity stripe helped make up for that, with Gilgeous-Alexander making and attempting more free throws Wednesday than he had over his previous three outings combined (9-12 FT). The back-to-back NBA MVP also led his team in dimes and steals without committing a single turnover."
+    "date": "Sun Dec 06",
+    "headline": "Gilgeous-Alexander finished Sunday's 117-113 loss to the Lakers with 23 points (9-21 FG, 1-4 3Pt, 4-5 FT), five rebounds, 13 assists and one block across 38 minutes.",
+    "story": "Gilgeous-Alexander had his streak of consecutive games with 30-plus points snapped at 10, but he was able to deliver his first double-double of the season in the loss. He struggled somewhat with his shot for the second straight outing, as Gilgeous-Alexander is now 18-for-46 (39.1 percent) over the last two contests. The 13 dimes were easily a season high, and he'll continue to provide excellent fantasy contributions in nearly every statistical category for the short-handed Thunder."
    }
   },
   "shedeur-sanders": {
    "news": [
     {
-     "date": "2026-12-02",
-     "desc": "Shedeur Sanders said Wednesday that it is \"important for me to be myself\" as he steps in as the Browns' starting quarterback.",
-     "title": "Sanders: 'Important for me to be myself' as Browns' QB1 with Watson out",
-     "url": "https://www.espn.com/nfl/story/_/id/50665450/shedeur-sanders-important-browns-qb1"
+     "date": "2026-12-07",
+     "desc": "Is Shedeur Sanders a viable fantasy option in the coming weeks?",
+     "title": "Is Shedeur Sanders a viable fantasy option in the coming weeks?",
+     "url": "https://www.espn.com/video/clip/_/id/50715747/is-shedeur-sanders-viable-fantasy-option-coming-weeks"
     },
     {
-     "date": "2026-11-30",
-     "desc": "With Deshaun Watson out for the year, the second-year QB will have a six-game runway to present a convincing body of work to Cleveland's brass.",
-     "title": "Can Shedeur Sanders dissuade Browns from adding another QB this offseason?",
-     "url": "https://www.espn.com/nfl/story/_/id/50646225/cleveland-browns-shedeur-sanders-deshaun-watson-draft"
+     "date": "2026-12-07",
+     "desc": "Eric Karabell lists the top available players worth adding for the week ahead.",
+     "title": "Fantasy football pickups: Get some RB insurance? Can you trust Sanders, Bryant?",
+     "url": "https://www.espn.com/fantasy/football/story/_/page/FFWaiverWirePickUp-50713346/fantasy-football-waivers-free-agent-pickups-nfl-week-14"
     },
     {
-     "date": "2026-11-11",
-     "desc": "Browns coach Todd Monken said Wednesday his intention all along was to stick with Deshaun Watson as QB1 based on his \"full body of work\" this season.",
-     "title": "Browns' Monken: Watson over Sanders QB decision based on 'full body of work'",
-     "url": "https://www.espn.com/nfl/story/_/id/50453932/browns-todd-monken-explains-call-start-deshaun-watson"
+     "date": "2026-12-07",
+     "desc": "Stephen A. full of praise for Shedeur Sanders, Todd Monken",
+     "title": "Stephen A. full of praise for Shedeur Sanders, Todd Monken",
+     "url": "https://www.espn.com/video/clip/_/id/50714410/stephen-full-praise-shedeur-sanders-todd-monken"
     },
     {
-     "date": "2026-11-10",
-     "desc": "Get ready for Week 10 with takes on the Jaguars winning the AFC, Shedeur Sanders not earning a starting role, Fred Warner being the best player in football and more.",
-     "title": "Seven things Solak thinks for NFL Week 10: Jaguars trades, All-Pro picks, more",
-     "url": "https://www.espn.com/nfl/story/_/id/50434129/week-10-seven-things-solak-thinks-trade-deadline-all-pro"
+     "date": "2026-12-07",
+     "desc": "Shedeur Sanders paid homage to his father, Deion Sanders, with an impromptu high step as part of his 75-yard rushing effort in the Browns' victory.",
+     "title": "Shedeur Sanders pays homage to dad, Deion, with high step in Browns' win",
+     "url": "https://www.espn.com/nfl/story/_/id/50708715/shedeur-sanders-pays-homage-dad-deion-high-step-win"
     },
     {
-     "date": "2026-11-09",
-     "desc": "The Browns plan to start Deshaun Watson in Week 10 against the Texans, a source told ESPN's Jeremy Fowler on Monday.",
-     "title": "Source: Browns returning to Watson as QB1 despite Sanders' strong fill-in start",
-     "url": "https://www.espn.com/nfl/story/_/id/50433760/source-browns-returning-deshaun-watson-qb1-week-10"
+     "date": "2026-12-06",
+     "desc": "Shedeur Sanders finds KC Concepcion for a 66-yard Browns TD",
+     "title": "Shedeur Sanders finds KC Concepcion for a 66-yard Browns TD",
+     "url": "https://www.espn.com/video/clip/_/id/50704505/shedeur-sanders-finds-kc-concepcion-66-yard-browns-td"
     },
     {
-     "date": "2026-11-09",
-     "desc": "Browns coach Todd Monken said he was \"proud\" of Shedeur Sanders' performance in Cleveland's 23-22 overtime loss to the Saints but refused to answer whether Sanders made a case to start going forward.",
-     "title": "Browns coach 'proud' of Shedeur Sanders but sidesteps questions on QB position",
-     "url": "https://www.espn.com/nfl/story/_/id/50427181/browns-todd-monken-proud-shedeur-sanders-ot-loss"
+     "date": "2026-12-06",
+     "desc": "Shedeur Sanders flings his 2nd TD pass of game to Jerry Jeudy",
+     "title": "Shedeur Sanders flings his 2nd TD pass of game to Jerry Jeudy",
+     "url": "https://www.espn.com/video/clip/_/id/50705549/shedeur-sanders-flings-2nd-td-pass-game-jerry-jeudy"
     }
    ],
    "nextGame": {
@@ -2786,9 +2822,9 @@
     "name": "CIN @ CLE"
    },
    "note": {
-    "date": "Mon Nov 30",
-    "headline": "Head coach Todd Monken confirmed Monday that Sanders will take over as the Browns' starting quarterback after Deshaun Watson sustained a season-ending left knee injury in Sunday's 16-13 loss to the Raiders, Scott Petrak of the Elyria Chronicle-Telegram reports.",
-    "story": "After Watson went down with the injury with just over a minute remaining in Sunday's game, Sanders was summoned from the bench and threw an incompletion on his lone snap as the Browns turned the ball over on downs. At least for the time being, the 6-5 Browns appear content moving forward with the 24-year-old Sanders to direct the offense, rather than bringing aboard a more experienced veteran free agent to start while the team pushes for a playoff spot. Since being selected in the fifth round of the 2025 NFL Draft, Sanders has made 12 appearances (eight starts) for the Browns and owns a 57.5 p"
+    "date": "Sun Dec 06",
+    "headline": "Sanders completed 14 of 21 passes for 209 yards with two touchdowns and no interceptions and rushed 11 times for 75 yards in the Browns' 27-10 win over the Bengals on Sunday. He also lost a fumble.",
+    "story": "Sanders opened his rest-of-season starting stint successfully, steering clear of interceptions and serving as the Browns' leading rusher in the gritty divisional win. Sanders did have Denzel Boston at his disposal after a one-game absence because of a quadriceps injury, and the second-year signal-caller spread the ball around to six different targets overall. His second-quarter lost fumble turned out to be relatively innocuous -- it cost the Browns a seemingly surefire scoring opportunity since it came in the red zone, but it didn't lead to any Bengals points. Sanders hit KC Concepcion for a 6"
    }
   },
   "shohei-ohtani": {
@@ -2884,15 +2920,15 @@
     "name": "GS @ NO"
    },
    "note": {
-    "date": "Sat Dec 05",
-    "headline": "Head coach Steve Kerr said Saturday that Curry (abdomen) will be listed as questionable for Monday's game against the Pelicans, Luca Evans of the San Francisco Chronicle reports.",
-    "story": "Curry has missed the last nine games with an oblique abdominal tear but is nearing a return to action. If he's cleared to play Monday, the superstar point guard's presence would leave fewer minutes available for guys like Brandon Williams, Gary Payton and Will Richard. According to Evans, Curry will be limited to around 30 minutes upon his return."
+    "date": "Mon Dec 07",
+    "headline": "Curry (abdomen) will play Monday against New Orleans, Luca Evans of the San Francisco Chronicle reports.",
+    "story": "After missing the Warriors' last nine games with an oblique abdominal tear, Curry is set to make his much-awaited return to Golden State's backcourt Monday. The superstar point guard could have a minutes restriction, while Will Richard and Brandon Williams should have their roles scaled back."
    }
   },
   "travis-hunter": {
    "news": [
     {
-     "date": "2026-11-30",
+     "date": "2026-12-07",
      "desc": "Every week, we will look at how many snaps the two-way corner/receiver plays on offense and defense. Is there a trend in his usage?",
      "title": "Tracking Jaguars CB/WR Travis Hunter's 2026 season: Snaps on offense, defense",
      "url": "https://www.espn.com/nfl/story/_/id/50043976/jacksonville-jaguars-travis-hunter-stats-snaps-tracker"
@@ -2933,9 +2969,9 @@
     "name": "JAX @ CHI"
    },
    "note": {
-    "date": "Sun Nov 29",
-    "headline": "Hunter caught two passes for 29 yards on two targets in Sunday's 37-20 win over the Titans.",
-    "story": "Hunter's 11 offensive snaps were a season high, but his offensive role remained largely unchanged with Parker Washington (shoulder) inactive. Jakobi Meyers, Brian Thomas and Josh Cameron all played well ahead of Hunter on offense. He has 12 catches for 123 yards and a touchdown on 13 targets and limited offensive snaps this season."
+    "date": "Mon Dec 07",
+    "headline": "Hunter failed to catch any of his three targets in Sunday's 27-9 loss to the Bears.",
+    "story": "With Parker Washington (shoulder) missing another game, Hunter played 19 of 66 offensive snaps and ran 12 routes on Trevor Lawrence's 42 dropbacks. His average depth of target of 21.3 yards was the highest on the team but isn't conducive to efficiency. On the season, Hunter has turned 16 targets into 12 catches for 123 yards and a touchdown on offense."
    }
   },
   "travis-kelce": {
@@ -3074,9 +3110,9 @@
     "name": "MIA @ IND"
    },
    "note": {
-    "date": "Wed Dec 02",
-    "headline": "Haliburton (hamstring injury management) has been ruled out for Wednesday's game against the Hawks.",
-    "story": "As expected, Haliburton will sit out the second leg of this back-to-back set after posting 12 points, six assists and two rebounds across 16 minutes in his return from a 16-game absence due to a left hamstring injury Tuesday. With T.J. McConnell (hamstring injury management) also sidelined, Quenton Jackson and Braden Smith are candidates for increased burn, while Andrew Nembhard could take on increased playmaking duties."
+    "date": "Sun Dec 06",
+    "headline": "Haliburton (hamstring injury management) is not listed on the injury report ahead of Monday's game versus Miami.",
+    "story": "Haliburton was sidelined for over a month but was finally cleared to get back on the court for the 124-107 loss to Cleveland on Dec. 1. He didn't play in the 127-119 win over Atlanta the following night, but he is available to suit up Monday against the Heat. The 26-year-old logged 16 minutes in his first game back from the layoff, so it's reasonable to assume he will continue to see a limited workload. With Haliburton in the lineup, Braden Smith is expected to revert to a reserve role."
    }
   },
   "victor-wembanyama": {
@@ -3265,5 +3301,5 @@
   }
  },
  "source": "ESPN public feeds (unofficial)",
- "updated": "2026-12-06T18:45Z"
+ "updated": "2026-12-07T23:51Z"
 }
