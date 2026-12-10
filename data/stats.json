@@ -370,12 +370,12 @@
      [
       "AST",
       "2.5",
-      "117th"
+      "118th"
      ],
      [
       "FG%",
       "53.1",
-      "20th"
+      "21st"
      ]
     ]
    },
@@ -989,8 +989,8 @@
    "espnId": "4432665",
    "experience": "3rd Season",
    "injury": {
-    "comment": "questionable",
-    "date": "2026-12-08",
+    "comment": "Raiders coach Klint Kubiak said that Bowers (ankle) was limited at practice Wednesday, but added that he \"expects (the TE) to go\" Sunday against the Chargers, Levi Edwards of the Raiders' official site reports.",
+    "date": "2026-12-09",
     "returnDate": "2026-12-13",
     "status": "Questionable",
     "type": "Ankle"
@@ -1387,9 +1387,9 @@
    "espnId": "4432166",
    "experience": "6th Season",
    "injury": {
-    "comment": "Cunningham (knee) won't play Saturday against the Celtics.",
-    "date": "2026-12-04",
-    "returnDate": "2026-12-10",
+    "comment": "Cunningham (knee) is out for Thursday's matchup against the 76ers, Hunter Patterson of The Athletic reports.",
+    "date": "2026-12-09",
+    "returnDate": "2026-12-13",
     "status": "Out",
     "type": "Knee"
    },
@@ -1443,7 +1443,7 @@
      [
       "FG%",
       "46.7",
-      "68th"
+      "69th"
      ]
     ]
    },
@@ -1484,13 +1484,6 @@
    "draft": "2024: Rd 1, Pk 1 (CHI)",
    "espnId": "4431611",
    "experience": "3rd Season",
-   "injury": {
-    "comment": "Williams said after Sunday's 27-9 win against the Jaguars that he's dealing with a mallet sprain of his right middle finger, but he noted that it hasn't been bothersome and added that he'll continue to wear a splint or tape job for stability while he waits for the injury to subside over the next 4-to-6 weeks, Chris Emma of 104.3 The Score Chicago reports.",
-    "date": "2026-12-06",
-    "returnDate": "2026-12-13",
-    "status": "Questionable",
-    "type": "Finger"
-   },
    "jersey": "18",
    "last5": [
     [
@@ -1769,6 +1762,13 @@
    "draft": "2020: Rd 1, Pk 17 (DAL)",
    "espnId": "4241389",
    "experience": "7th Season",
+   "injury": {
+    "comment": "Head coach Brian Schottenheimer told reporters Tuesday that Lamb is working through an ankle injury but should be available following the Cowboys' Week 14 bye, Todd Archer of ESPN.com reports.",
+    "date": "2026-12-09",
+    "returnDate": "2026-12-20",
+    "status": "Questionable",
+    "type": "Ankle"
+   },
    "jersey": "88",
    "last5": [
     [
@@ -2598,9 +2598,9 @@
    "espnId": "6606",
    "experience": "15th Season",
    "injury": {
-    "comment": "Lillard (calf) has been ruled out for Saturday's game against Memphis.",
-    "date": "2026-12-05",
-    "returnDate": "2026-12-10",
+    "comment": "Lillard (calf) is out for Thursday's game against Dallas.",
+    "date": "2026-12-09",
+    "returnDate": "2026-12-12",
     "status": "Out",
     "type": "Calf"
    },
@@ -2644,7 +2644,7 @@
      [
       "REB",
       "3.2",
-      "Tied-184th"
+      "184th"
      ],
      [
       "AST",
@@ -2654,7 +2654,7 @@
      [
       "FG%",
       "39.1",
-      "130th"
+      "128th"
      ]
     ]
    },
@@ -2748,7 +2748,7 @@
      [
       "REB",
       "2.8",
-      "206th"
+      "205th"
      ],
      [
       "AST",
@@ -2758,7 +2758,7 @@
      [
       "FG%",
       "46.2",
-      "74th"
+      "73rd"
      ]
     ]
    },
@@ -2904,9 +2904,9 @@
    "espnId": "4431452",
    "experience": "3rd Season",
    "injury": {
-    "comment": "out",
-    "date": "2026-12-07",
-    "returnDate": "2026-12-27",
+    "comment": "Patriots head coach Mike Vrabel said Wednesday that Maye (fibula) remains \"quite a ways away\" from playing in games, Chad Graff of The Athletic reports.",
+    "date": "2026-12-09",
+    "returnDate": "2027-01-03",
     "status": "Out",
     "type": "Lower Leg"
    },
@@ -3032,23 +3032,23 @@
    "career": [
     [
      "PTS",
-     "13.5"
+     "13.4"
     ],
     [
      "REB",
-     "3.8"
+     "3.7"
     ],
     [
      "AST",
-     "4.0"
+     "3.9"
     ],
     [
      "FG%",
-     "51.2"
+     "51.3"
     ],
     [
      "3P%",
-     "33.6"
+     "33.5"
     ],
     [
      "STL",
@@ -3058,28 +3058,35 @@
    "draft": "2025: Rd 1, Pk 2 (SA)",
    "espnId": "5037871",
    "experience": "2nd Season",
+   "injury": {
+    "comment": "Harper (ankle) will not return to Tuesday's game against the Grizzlies, Vanessa Richardson of ESPN reports. He'll finish with five points (2-3 FG, 0-1 3Pt, 1-1 FT), one rebound and one steal in eight minutes.",
+    "date": "2026-12-09",
+    "returnDate": "2026-12-11",
+    "status": "Day-To-Day",
+    "type": "Ankle"
+   },
    "jersey": "2",
    "position": "G",
    "season": [
     [
      "PTS",
-     "19.6"
+     "18.9"
     ],
     [
      "REB",
-     "5.1"
+     "4.9"
     ],
     [
      "AST",
-     "4.5"
+     "4.3"
     ],
     [
      "FG%",
-     "53.0"
+     "53.2"
     ],
     [
      "3P%",
-     "31.9"
+     "31.4"
     ],
     [
      "STL",
@@ -3092,23 +3099,23 @@
     "stats": [
      [
       "PTS",
-      "19.6",
-      "36th"
+      "18.9",
+      "39th"
      ],
      [
       "REB",
-      "5.1",
-      "83rd"
+      "4.9",
+      "Tied-86th"
      ],
      [
       "AST",
-      "4.5",
-      "50th"
+      "4.3",
+      "54th"
      ],
      [
       "FG%",
-      "53.0",
-      "21st"
+      "53.2",
+      "20th"
      ]
     ]
    },
@@ -3487,8 +3494,8 @@
    "espnId": "3032977",
    "experience": "14th Season",
    "injury": {
-    "comment": "Antetokounmpo (toe) has been ruled out for Monday's game against the Pacers.",
-    "date": "2026-12-08",
+    "comment": "Antetokounmpo (toe) is questionable for Thursday's game against Cleveland, Anthony Chiang of the Miami Herald reports.",
+    "date": "2026-12-09",
     "returnDate": "2026-12-10",
     "status": "Day-To-Day",
     "type": "Toe"
@@ -4059,7 +4066,7 @@
      [
       "REB",
       "3.1",
-      "191st"
+      "190th"
      ],
      [
       "AST",
@@ -4069,7 +4076,7 @@
      [
       "FG%",
       "43.3",
-      "99th"
+      "97th"
      ]
     ]
    },
@@ -4387,8 +4394,8 @@
    "espnId": "4426348",
    "experience": "3rd Season",
    "injury": {
-    "comment": "Commanders head coach Dan Quinn said that Daniels will practice this week an MRI on his left ankle came back clean Monday, Nicki Jhabvala of The Athletic reports.",
-    "date": "2026-12-07",
+    "comment": "Commanders head coach Dan Quinn said that Daniels (ankle) will be a limited participant in Wednesday's practice but is expected to practice fully Thursday and Friday, Tashan Reed of The Washington Post reports.",
+    "date": "2026-12-09",
     "returnDate": "2026-12-13",
     "status": "Questionable",
     "type": "Ankle"
@@ -4562,27 +4569,27 @@
    "season": [
     [
      "PTS",
-     "26.0"
+     "26.3"
     ],
     [
      "REB",
-     "7.1"
+     "7.2"
     ],
     [
      "AST",
-     "6.9"
+     "6.7"
     ],
     [
      "FG%",
-     "42.3"
+     "43.0"
     ],
     [
      "3P%",
-     "32.4"
+     "34.3"
     ],
     [
      "STL",
-     "0.9"
+     "1.0"
     ]
    ],
    "statsLabel": "Stats",
@@ -4591,23 +4598,23 @@
     "stats": [
      [
       "PTS",
-      "26.0",
-      "7th"
+      "26.3",
+      "6th"
      ],
      [
       "REB",
-      "7.1",
-      "35th"
+      "7.2",
+      "33rd"
      ],
      [
       "AST",
-      "6.9",
-      "12th"
+      "6.7",
+      "13th"
      ],
      [
       "FG%",
-      "42.3",
-      "107th"
+      "43.0",
+      "102nd"
      ]
     ]
    },
@@ -4653,6 +4660,13 @@
    "draft": "2020: Rd 1, Pk 1 (CIN)",
    "espnId": "3915511",
    "experience": "7th Season",
+   "injury": {
+    "comment": "Burrow (ankle/ribs) was a limited participant in Wednesday's practice, Charlie Goldsmith of FOX19 reports.",
+    "date": "2026-12-09",
+    "returnDate": "2026-12-13",
+    "status": "Questionable",
+    "type": "Ankle"
+   },
    "jersey": "9",
    "last5": [
     [
@@ -4867,7 +4881,7 @@
      [
       "FG%",
       "39.8",
-      "127th"
+      "125th"
      ]
     ]
    },
@@ -5558,9 +5572,9 @@
    "espnId": "6450",
    "experience": "16th Season",
    "injury": {
-    "comment": "Leonard (knee) is expected to return in the coming weeks, per Shams Charania of ESPN.",
-    "date": "2026-12-04",
-    "returnDate": "2026-12-13",
+    "comment": "Leonard (knee) was assigned to G League's Raptors 905 on Wednesday, Josh Lewenberg of TSN.ca reports.",
+    "date": "2026-12-09",
+    "returnDate": "2026-12-22",
     "status": "Out",
     "type": "Knee"
    },
@@ -5715,12 +5729,12 @@
      [
       "PTS",
       "20.8",
-      "29th"
+      "28th"
      ],
      [
       "REB",
       "5.2",
-      "79th"
+      "78th"
      ],
      [
       "AST",
@@ -5730,7 +5744,7 @@
      [
       "FG%",
       "52.4",
-      "25th"
+      "24th"
      ]
     ]
    },
@@ -5987,12 +6001,12 @@
      [
       "AST",
       "5.7",
-      "24th"
+      "25th"
      ],
      [
       "FG%",
       "40.7",
-      "122nd"
+      "121st"
      ]
     ]
    },
@@ -6227,7 +6241,7 @@
      [
       "FG%",
       "45.4",
-      "82nd"
+      "81st"
      ]
     ]
    },
@@ -6260,6 +6274,13 @@
    "draft": "2024: Rd 1, Pk 6 (NYG)",
    "espnId": "4595348",
    "experience": "3rd Season",
+   "injury": {
+    "comment": "Nabers (heel) was listed as a limited participant on Wednesday's injury report.",
+    "date": "2026-12-09",
+    "returnDate": "2026-12-13",
+    "status": "Questionable",
+    "type": "Heel"
+   },
    "jersey": "1",
    "last5": [
     [
@@ -6797,7 +6818,7 @@
      [
       "FG%",
       "53.0",
-      "23rd"
+      "22nd"
      ]
     ]
    },
@@ -8467,11 +8488,11 @@
    "espnId": "3116406",
    "experience": "10th Season",
    "injury": {
-    "comment": "Hill's (knee) agent, Drew Rosenhaus, said Tuesday that the receiver hasn't yet been medically cleared but is expected to be \"in a few weeks,\" James Palmer of Bleacher Report reports.",
-    "date": "2026-11-10",
-    "returnDate": "2026-12-13",
-    "status": "Questionable",
-    "type": "Knee - ACL"
+    "comment": "The NFL announced Wednesday that Hill (knee) has been suspended for the remainder of the 2026 season, including the playoffs, for violating the league's personal conduct policy, Adam Schefter of ESPN reports.",
+    "date": "2026-12-09",
+    "returnDate": "2027-02-15",
+    "status": "Suspension",
+    "type": "Suspension"
    },
    "jersey": "10",
    "position": "WR",
@@ -8689,7 +8710,7 @@
     ],
     [
      "FG%",
-     "49.2"
+     "49.1"
     ],
     [
      "3P%",
@@ -8708,27 +8729,27 @@
    "season": [
     [
      "PTS",
-     "31.4"
+     "31.6"
     ],
     [
      "REB",
-     "12.2"
+     "12.3"
     ],
     [
      "AST",
-     "3.1"
+     "3.0"
     ],
     [
      "FG%",
-     "54.1"
+     "53.7"
     ],
     [
      "3P%",
-     "33.1"
+     "33.8"
     ],
     [
      "STL",
-     "1.5"
+     "1.4"
     ]
    ],
    "statsLabel": "Stats",
@@ -8737,22 +8758,22 @@
     "stats": [
      [
       "PTS",
-      "31.4",
+      "31.6",
       "3rd"
      ],
      [
       "REB",
-      "12.2",
+      "12.3",
       "4th"
      ],
      [
       "AST",
-      "3.1",
-      "85th"
+      "3.0",
+      "91st"
      ],
      [
       "FG%",
-      "54.1",
+      "53.7",
       "17th"
      ]
     ]
@@ -9150,7 +9171,7 @@
      [
       "REB",
       "5.9",
-      "63rd"
+      "64th"
      ],
      [
       "AST",
@@ -9171,5 +9192,5 @@
   }
  },
  "source": "ESPN public data feeds (unofficial; replace with a licensed provider before launch)",
- "updated": "2026-12-08T21:57Z"
+ "updated": "2026-12-10T00:56Z"
 }
