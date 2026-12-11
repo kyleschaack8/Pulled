@@ -989,8 +989,8 @@
    "espnId": "4432665",
    "experience": "3rd Season",
    "injury": {
-    "comment": "Raiders coach Klint Kubiak said that Bowers (ankle) was limited at practice Wednesday, but added that he \"expects (the TE) to go\" Sunday against the Chargers, Levi Edwards of the Raiders' official site reports.",
-    "date": "2026-12-09",
+    "comment": "Bowers (ankle) remained a limited participant in Thursday's practice, Anthony Galaviz of The Fresno Bee reports.",
+    "date": "2026-12-10",
     "returnDate": "2026-12-13",
     "status": "Questionable",
     "type": "Ankle"
@@ -1387,9 +1387,9 @@
    "espnId": "4432166",
    "experience": "6th Season",
    "injury": {
-    "comment": "Cunningham (knee) is out for Thursday's matchup against the 76ers, Hunter Patterson of The Athletic reports.",
-    "date": "2026-12-09",
-    "returnDate": "2026-12-13",
+    "comment": "Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN.",
+    "date": "2026-12-10",
+    "returnDate": "2026-12-27",
     "status": "Out",
     "type": "Knee"
    },
@@ -2904,8 +2904,8 @@
    "espnId": "4431452",
    "experience": "3rd Season",
    "injury": {
-    "comment": "Patriots head coach Mike Vrabel said Wednesday that Maye (fibula) remains \"quite a ways away\" from playing in games, Chad Graff of The Athletic reports.",
-    "date": "2026-12-09",
+    "comment": "inactive",
+    "date": "2026-12-10",
     "returnDate": "2027-01-03",
     "status": "Out",
     "type": "Lower Leg"
@@ -3059,8 +3059,8 @@
    "espnId": "5037871",
    "experience": "2nd Season",
    "injury": {
-    "comment": "Harper (ankle) will not return to Tuesday's game against the Grizzlies, Vanessa Richardson of ESPN reports. He'll finish with five points (2-3 FG, 0-1 3Pt, 1-1 FT), one rebound and one steal in eight minutes.",
-    "date": "2026-12-09",
+    "comment": "Harper (ankle) is listed as questionable for Friday's game against Boston.",
+    "date": "2026-12-10",
     "returnDate": "2026-12-11",
     "status": "Day-To-Day",
     "type": "Ankle"
@@ -3493,13 +3493,6 @@
    "draft": "2013: Rd 1, Pk 15 (MIL)",
    "espnId": "3032977",
    "experience": "14th Season",
-   "injury": {
-    "comment": "Antetokounmpo (toe) is questionable for Thursday's game against Cleveland, Anthony Chiang of the Miami Herald reports.",
-    "date": "2026-12-09",
-    "returnDate": "2026-12-10",
-    "status": "Day-To-Day",
-    "type": "Toe"
-   },
    "jersey": "7",
    "position": "F",
    "season": [
@@ -4393,13 +4386,6 @@
    "draft": "2024: Rd 1, Pk 2 (WSH)",
    "espnId": "4426348",
    "experience": "3rd Season",
-   "injury": {
-    "comment": "Commanders head coach Dan Quinn said that Daniels (ankle) will be a limited participant in Wednesday's practice but is expected to practice fully Thursday and Friday, Tashan Reed of The Washington Post reports.",
-    "date": "2026-12-09",
-    "returnDate": "2026-12-13",
-    "status": "Questionable",
-    "type": "Ankle"
-   },
    "jersey": "5",
    "last5": [
     [
@@ -4660,13 +4646,6 @@
    "draft": "2020: Rd 1, Pk 1 (CIN)",
    "espnId": "3915511",
    "experience": "7th Season",
-   "injury": {
-    "comment": "Burrow (ankle/ribs) was a limited participant in Wednesday's practice, Charlie Goldsmith of FOX19 reports.",
-    "date": "2026-12-09",
-    "returnDate": "2026-12-13",
-    "status": "Questionable",
-    "type": "Ankle"
-   },
    "jersey": "9",
    "last5": [
     [
@@ -5950,9 +5929,9 @@
    "espnId": "4432816",
    "experience": "7th Season",
    "injury": {
-    "comment": "Ball (ankle) has been ruled out for Sunday's game against the Clippers.",
-    "date": "2026-12-05",
-    "returnDate": "2026-12-10",
+    "comment": "Ball (ankle) will remain on the inactive list for Thursday's game in Sacramento.",
+    "date": "2026-12-10",
+    "returnDate": "2026-12-12",
     "status": "Out",
     "type": "Ankle"
    },
@@ -6185,10 +6164,10 @@
    "espnId": "3945274",
    "experience": "9th Season",
    "injury": {
-    "comment": "Doncic (calf) did not practice Tuesday, Dan Woike of The Athletic reports.",
-    "date": "2026-12-08",
-    "returnDate": "2026-12-10",
-    "status": "Day-To-Day",
+    "comment": "Doncic (calf) has been ruled out for Thursday's game against the Jazz.",
+    "date": "2026-12-10",
+    "returnDate": "2026-12-14",
+    "status": "Out",
     "type": "Calf"
    },
    "jersey": "77",
@@ -6275,8 +6254,8 @@
    "espnId": "4595348",
    "experience": "3rd Season",
    "injury": {
-    "comment": "Nabers (heel) was listed as a limited participant on Wednesday's injury report.",
-    "date": "2026-12-09",
+    "comment": "Nabers (heel) remained a limited participant in Thursday's practice, Matt Citak of the Giants' official site reports.",
+    "date": "2026-12-10",
     "returnDate": "2026-12-13",
     "status": "Questionable",
     "type": "Heel"
@@ -8724,6 +8703,13 @@
    "draft": "2023: Rd 1, Pk 1 (SA)",
    "espnId": "5104157",
    "experience": "4th Season",
+   "injury": {
+    "comment": "Wembanyama is questionable for Friday's NBA Cup championship game against Boston due to a left knee contusion.",
+    "date": "2026-12-10",
+    "returnDate": "2026-12-11",
+    "status": "Day-To-Day",
+    "type": "Knee"
+   },
    "jersey": "1",
    "position": "F",
    "season": [
@@ -9192,5 +9178,5 @@
   }
  },
  "source": "ESPN public data feeds (unofficial; replace with a licensed provider before launch)",
- "updated": "2026-12-10T00:56Z"
+ "updated": "2026-12-11T03:34Z"
 }
