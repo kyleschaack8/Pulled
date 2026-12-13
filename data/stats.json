@@ -338,7 +338,7 @@
     ],
     [
      "AST",
-     "2.7"
+     "2.6"
     ],
     [
      "FG%",
@@ -369,8 +369,8 @@
      ],
      [
       "AST",
-      "2.7",
-      "Tied-105th"
+      "2.6",
+      "Tied-108th"
      ],
      [
       "FG%",
@@ -2325,6 +2325,10 @@
    "active": true,
    "awards": [
     [
+     "NBA Cup All-Tournament Team",
+     "1x"
+    ],
+    [
      "Rookie of the Year",
      "1x"
     ],
@@ -2600,7 +2604,7 @@
    "injury": {
     "comment": "Lillard (calf) is doubtful for Saturday's game against the Hawks.",
     "date": "2026-12-12",
-    "returnDate": "2026-12-12",
+    "returnDate": "2026-12-15",
     "status": "Out",
     "type": "Calf"
    },
@@ -3058,6 +3062,13 @@
    "draft": "2025: Rd 1, Pk 2 (SA)",
    "espnId": "5037871",
    "experience": "2nd Season",
+   "injury": {
+    "comment": "Harper (ankle) is listed as questionable for Sunday's game against the Clippers, Paul Garcia of ProjectSpurs.com reports.",
+    "date": "2026-12-12",
+    "returnDate": "2026-12-13",
+    "status": "Day-To-Day",
+    "type": "Ankle"
+   },
    "jersey": "2",
    "position": "G",
    "season": [
@@ -3433,16 +3444,16 @@
    "active": true,
    "awards": [
     [
+     "NBA Cup All-Tournament Team",
+     "3x"
+    ],
+    [
      "All-NBA 1st Team",
      "7x"
     ],
     [
      "NBA Cup MVP",
      "1x"
-    ],
-    [
-     "NBA Cup All-Tournament Team",
-     "2x"
     ],
     [
      "All-Defensive 1st Team",
@@ -4494,6 +4505,14 @@
    "active": true,
    "awards": [
     [
+     "NBA Cup MVP",
+     "1x"
+    ],
+    [
+     "NBA Cup All-Tournament Team",
+     "1x"
+    ],
+    [
      "All-NBA 1st Team",
      "4x"
     ],
@@ -4507,10 +4526,6 @@
     ],
     [
      "All-NBA 3rd Team",
-     "1x"
-    ],
-    [
-     "All-Rookie 1st Team",
      "1x"
     ]
    ],
@@ -5544,8 +5559,8 @@
    "espnId": "6450",
    "experience": "16th Season",
    "injury": {
-    "comment": "Leonard (knee) was recalled from the G League's Raptors 905 on Thursday, Vivek Jacob of the Raptors' official site reports.",
-    "date": "2026-12-11",
+    "comment": "Leonard (knee) did not practice Saturday, though he participated in individual workouts, Josh Lewenberg of TSN.ca reports.",
+    "date": "2026-12-12",
     "returnDate": "2026-12-22",
     "status": "Out",
     "type": "Knee"
@@ -5763,8 +5778,8 @@
    "espnId": "3916387",
    "experience": "9th Season",
    "injury": {
-    "comment": "GM Eric DeCosta said Monday that Jackson is in the \"early stages\" of his rehab process following right thumb surgery, and that the Ravens will evaluate the QB's chances of returning this season over the next three weeks, Ryan Mink of the team's official site reports.",
-    "date": "2026-11-30",
+    "comment": "The Ravens haven't yet fully closed the door on the possibility of Jackson returning from thumb surgery later this season, Tom Pelissero of Netflix reports.",
+    "date": "2026-12-12",
     "returnDate": "2026-12-27",
     "status": "Injured Reserve",
     "type": "Thumb"
@@ -8573,6 +8588,13 @@
    "draft": "2020: Rd 1, Pk 12 (SAC)",
    "espnId": "4396993",
    "experience": "7th Season",
+   "injury": {
+    "comment": "Haliburton is questionable for Sunday's meeting with the Pistons due to tightness in his right calf.",
+    "date": "2026-12-12",
+    "returnDate": "2026-12-13",
+    "status": "Day-To-Day",
+    "type": "Calf"
+   },
    "jersey": "0",
    "position": "G",
    "season": [
@@ -8636,6 +8658,10 @@
    "active": true,
    "awards": [
     [
+     "NBA Cup All-Tournament Team",
+     "1x"
+    ],
+    [
      "Defensive Player of the Year",
      "1x"
     ],
@@ -8653,10 +8679,6 @@
     ],
     [
      "Rookie of the Year",
-     "1x"
-    ],
-    [
-     "All-Rookie 1st Team",
      "1x"
     ]
    ],
@@ -8689,6 +8711,13 @@
    "draft": "2023: Rd 1, Pk 1 (SA)",
    "espnId": "5104157",
    "experience": "4th Season",
+   "injury": {
+    "comment": "Wembanyama is questionable to play Sunday against the Clippers due to a left hip contusion, Paul Garcia of ProjectSpurs.com reports.",
+    "date": "2026-12-12",
+    "returnDate": "2026-12-13",
+    "status": "Day-To-Day",
+    "type": "Hip"
+   },
    "jersey": "1",
    "position": "F",
    "season": [
@@ -9157,5 +9186,5 @@
   }
  },
  "source": "ESPN public data feeds (unofficial; replace with a licensed provider before launch)",
- "updated": "2026-12-12T03:26Z"
+ "updated": "2026-12-13T02:02Z"
 }
