@@ -259,7 +259,7 @@
      [
       "QBR",
       "45.3",
-      "25th"
+      "26th"
      ]
     ]
    },
@@ -330,7 +330,7 @@
    "season": [
     [
      "PTS",
-     "25.0"
+     "24.5"
     ],
     [
      "REB",
@@ -342,7 +342,7 @@
     ],
     [
      "FG%",
-     "53.0"
+     "52.7"
     ],
     [
      "3P%",
@@ -350,7 +350,7 @@
     ],
     [
      "STL",
-     "1.1"
+     "1.2"
     ]
    ],
    "statsLabel": "Stats",
@@ -359,23 +359,23 @@
     "stats": [
      [
       "PTS",
-      "25.0",
-      "12th"
+      "24.5",
+      "16th"
      ],
      [
       "REB",
       "10.8",
-      "9th"
+      "8th"
      ],
      [
       "AST",
       "2.6",
-      "Tied-108th"
+      "111th"
      ],
      [
       "FG%",
-      "53.0",
-      "19th"
+      "52.7",
+      "22nd"
      ]
     ]
    },
@@ -850,8 +850,8 @@
      ],
      [
       "QBR",
-      "50.7",
-      "21st"
+      "49.2",
+      "24th"
      ]
     ]
    },
@@ -988,13 +988,6 @@
    "draft": "2024: Rd 1, Pk 13 (LV)",
    "espnId": "4432665",
    "experience": "3rd Season",
-   "injury": {
-    "comment": "Bowers (ankle) will be listed as questionable for Sunday's game against the Chargers, but Raiders coach Klint Kubiak expects the tight end to play, Sam Warren of The Athletic reports.",
-    "date": "2026-12-11",
-    "returnDate": "2026-12-13",
-    "status": "Questionable",
-    "type": "Ankle"
-   },
    "jersey": "89",
    "last5": [
     [
@@ -1215,7 +1208,7 @@
      ],
      [
       "QBR",
-      "84.9",
+      "84.7",
       "1st"
      ]
     ]
@@ -1443,7 +1436,7 @@
      [
       "FG%",
       "46.7",
-      "71st"
+      "73rd"
      ]
     ]
    },
@@ -1585,7 +1578,7 @@
      ],
      [
       "QBR",
-      "70.6",
+      "70.7",
       "5th"
      ]
     ]
@@ -1728,8 +1721,8 @@
      ],
      [
       "QBR",
-      "59.5",
-      "16th"
+      "61.7",
+      "13th"
      ]
     ]
    },
@@ -2225,7 +2218,7 @@
      ],
      [
       "QBR",
-      "67.9",
+      "68.1",
       "8th"
      ]
     ]
@@ -2401,12 +2394,12 @@
      [
       "PTS",
       "25.2",
-      "9th"
+      "10th"
      ],
      [
       "REB",
       "6.5",
-      "50th"
+      "48th"
      ],
      [
       "AST",
@@ -2416,7 +2409,7 @@
      [
       "FG%",
       "47.6",
-      "60th"
+      "61st"
      ]
     ]
    },
@@ -2602,8 +2595,8 @@
    "espnId": "6606",
    "experience": "15th Season",
    "injury": {
-    "comment": "Lillard (calf) is doubtful for Saturday's game against the Hawks.",
-    "date": "2026-12-12",
+    "comment": "Lillard (calf) has been ruled out for Saturday's game against the Hawks.",
+    "date": "2026-12-13",
     "returnDate": "2026-12-15",
     "status": "Out",
     "type": "Calf"
@@ -2643,22 +2636,22 @@
      [
       "PTS",
       "20.9",
-      "28th"
+      "27th"
      ],
      [
       "REB",
       "3.2",
-      "183rd"
+      "181st"
      ],
      [
       "AST",
       "4.2",
-      "55th"
+      "54th"
      ],
      [
       "FG%",
       "39.1",
-      "127th"
+      "128th"
      ]
     ]
    },
@@ -2717,23 +2710,23 @@
    "season": [
     [
      "PTS",
-     "24.6"
+     "24.5"
     ],
     [
      "REB",
-     "2.8"
+     "2.7"
     ],
     [
      "AST",
-     "5.3"
+     "5.2"
     ],
     [
      "FG%",
-     "45.9"
+     "45.7"
     ],
     [
      "3P%",
-     "33.3"
+     "32.9"
     ],
     [
      "STL",
@@ -2746,22 +2739,22 @@
     "stats": [
      [
       "PTS",
-      "24.6",
-      "14th"
+      "24.5",
+      "15th"
      ],
      [
       "REB",
-      "2.8",
-      "Tied-204th"
+      "2.7",
+      "Tied-209th"
      ],
      [
       "AST",
-      "5.3",
-      "Tied-33rd"
+      "5.2",
+      "36th"
      ],
      [
       "FG%",
-      "45.9",
+      "45.7",
       "79th"
      ]
     ]
@@ -2802,11 +2795,11 @@
     ],
     [
      "FG%",
-     "45.4"
+     "45.5"
     ],
     [
      "3P%",
-     "36.5"
+     "36.6"
     ],
     [
      "STL",
@@ -2821,7 +2814,7 @@
    "season": [
     [
      "PTS",
-     "25.1"
+     "25.6"
     ],
     [
      "REB",
@@ -2829,15 +2822,15 @@
     ],
     [
      "AST",
-     "5.2"
+     "5.1"
     ],
     [
      "FG%",
-     "48.8"
+     "49.4"
     ],
     [
      "3P%",
-     "34.1"
+     "35.6"
     ],
     [
      "STL",
@@ -2850,23 +2843,23 @@
     "stats": [
      [
       "PTS",
-      "25.1",
-      "Tied-10th"
+      "25.6",
+      "8th"
      ],
      [
       "REB",
       "4.5",
-      "105th"
+      "104th"
      ],
      [
       "AST",
-      "5.2",
-      "36th"
+      "5.1",
+      "37th"
      ],
      [
       "FG%",
-      "48.8",
-      "47th"
+      "49.4",
+      "43rd"
      ]
     ]
    },
@@ -3063,10 +3056,10 @@
    "espnId": "5037871",
    "experience": "2nd Season",
    "injury": {
-    "comment": "Harper (ankle) is listed as questionable for Sunday's game against the Clippers, Paul Garcia of ProjectSpurs.com reports.",
-    "date": "2026-12-12",
-    "returnDate": "2026-12-13",
-    "status": "Day-To-Day",
+    "comment": "Harper (ankle) has been ruled out for Sunday's game against the Clippers, Ohm Youngmisuk of ESPN.com reports.",
+    "date": "2026-12-13",
+    "returnDate": "2026-12-15",
+    "status": "Out",
     "type": "Ankle"
    },
    "jersey": "2",
@@ -3104,17 +3097,17 @@
      [
       "PTS",
       "18.9",
-      "38th"
+      "37th"
      ],
      [
       "REB",
       "4.9",
-      "87th"
+      "85th"
      ],
      [
       "AST",
       "4.3",
-      "54th"
+      "53rd"
      ],
      [
       "FG%",
@@ -3502,23 +3495,23 @@
    "season": [
     [
      "PTS",
-     "28.1"
+     "27.9"
     ],
     [
      "REB",
-     "12.4"
+     "12.6"
     ],
     [
      "AST",
-     "5.1"
+     "5.2"
     ],
     [
      "FG%",
-     "60.5"
+     "60.1"
     ],
     [
      "3P%",
-     "25.6"
+     "26.7"
     ],
     [
      "STL",
@@ -3531,23 +3524,23 @@
     "stats": [
      [
       "PTS",
-      "28.1",
+      "27.9",
       "5th"
      ],
      [
       "REB",
-      "12.4",
+      "12.6",
       "3rd"
      ],
      [
       "AST",
-      "5.1",
-      "37th"
+      "5.2",
+      "35th"
      ],
      [
       "FG%",
-      "60.5",
-      "6th"
+      "60.1",
+      "8th"
      ]
     ]
    },
@@ -3695,7 +3688,7 @@
     ],
     [
      "3P%",
-     "31.2"
+     "31.3"
     ],
     [
      "STL",
@@ -3710,23 +3703,23 @@
    "season": [
     [
      "PTS",
-     "16.8"
+     "17.1"
     ],
     [
      "REB",
-     "2.7"
+     "2.5"
     ],
     [
      "AST",
-     "4.4"
+     "4.7"
     ],
     [
      "FG%",
-     "44.7"
+     "45.5"
     ],
     [
      "3P%",
-     "34.1"
+     "35.4"
     ],
     [
      "STL",
@@ -3739,22 +3732,22 @@
     "stats": [
      [
       "PTS",
-      "16.8",
+      "17.1",
       ""
      ],
      [
       "REB",
-      "2.7",
+      "2.5",
       ""
      ],
      [
       "AST",
-      "4.4",
+      "4.7",
       ""
      ],
      [
       "FG%",
-      "44.7",
+      "45.5",
       ""
      ]
     ]
@@ -4009,7 +4002,7 @@
     ],
     [
      "FG%",
-     "48.2"
+     "48.1"
     ],
     [
      "3P%",
@@ -4028,7 +4021,7 @@
    "season": [
     [
      "PTS",
-     "25.7"
+     "25.6"
     ],
     [
      "REB",
@@ -4040,15 +4033,15 @@
     ],
     [
      "FG%",
-     "43.1"
+     "42.7"
     ],
     [
      "3P%",
-     "36.9"
+     "36.2"
     ],
     [
      "STL",
-     "0.8"
+     "0.9"
     ]
    ],
    "statsLabel": "Stats",
@@ -4057,23 +4050,23 @@
     "stats": [
      [
       "PTS",
-      "25.7",
-      "7th"
+      "25.6",
+      "9th"
      ],
      [
       "REB",
       "3.0",
-      "Tied-192nd"
+      "Tied-190th"
      ],
      [
       "AST",
       "6.0",
-      "20th"
+      "21st"
      ],
      [
       "FG%",
-      "43.1",
-      "100th"
+      "42.7",
+      "102nd"
      ]
     ]
    },
@@ -4491,8 +4484,8 @@
      ],
      [
       "QBR",
-      "57.9",
-      "18th"
+      "59.3",
+      "16th"
      ]
     ]
    },
@@ -4608,7 +4601,7 @@
      [
       "FG%",
       "43.0",
-      "102nd"
+      "101st"
      ]
     ]
    },
@@ -4755,7 +4748,7 @@
      ],
      [
       "QBR",
-      "75.9",
+      "74.7",
       "3rd"
      ]
     ]
@@ -4792,7 +4785,7 @@
    "career": [
     [
      "PTS",
-     "27.4"
+     "27.3"
     ],
     [
      "REB",
@@ -4823,11 +4816,11 @@
    "season": [
     [
      "PTS",
-     "19.6"
+     "19.3"
     ],
     [
      "REB",
-     "9.0"
+     "9.1"
     ],
     [
      "AST",
@@ -4835,7 +4828,7 @@
     ],
     [
      "FG%",
-     "39.6"
+     "39.2"
     ],
     [
      "3P%",
@@ -4852,13 +4845,13 @@
     "stats": [
      [
       "PTS",
-      "19.6",
-      "34th"
+      "19.3",
+      "36th"
      ],
      [
       "REB",
-      "9.0",
-      "15th"
+      "9.1",
+      "13th"
      ],
      [
       "AST",
@@ -4867,8 +4860,8 @@
      ],
      [
       "FG%",
-      "39.6",
-      "126th"
+      "39.2",
+      "127th"
      ]
     ]
    },
@@ -5375,8 +5368,8 @@
      ],
      [
       "QBR",
-      "36.6",
-      "28th"
+      "42.9",
+      "27th"
      ]
     ]
    },
@@ -5558,13 +5551,6 @@
    "draft": "2011: Rd 1, Pk 15 (IND)",
    "espnId": "6450",
    "experience": "16th Season",
-   "injury": {
-    "comment": "Leonard (knee) did not practice Saturday, though he participated in individual workouts, Josh Lewenberg of TSN.ca reports.",
-    "date": "2026-12-12",
-    "returnDate": "2026-12-22",
-    "status": "Out",
-    "type": "Knee"
-   },
    "jersey": "2",
    "position": "F",
    "season": [
@@ -5721,17 +5707,17 @@
      [
       "REB",
       "5.1",
-      "80th"
+      "81st"
      ],
      [
       "AST",
       "3.9",
-      "61st"
+      "Tied-62nd"
      ],
      [
       "FG%",
       "52.5",
-      "22nd"
+      "23rd"
      ]
     ]
    },
@@ -5937,8 +5923,8 @@
    "espnId": "4432816",
    "experience": "7th Season",
    "injury": {
-    "comment": "Ball (ankle) has been cleared for full-contact, 5-on-5 work, but he will remain sidelined for Saturday's game in Phoenix, Dane Moore of 'The Dane Moore NBA Podcast' reports.",
-    "date": "2026-12-11",
+    "comment": "Ball (ankle) is questionable for Monday's game against the Jazz.",
+    "date": "2026-12-13",
     "returnDate": "2026-12-14",
     "status": "Out",
     "type": "Ankle"
@@ -5978,22 +5964,22 @@
      [
       "PTS",
       "17.3",
-      "51st"
+      "50th"
      ],
      [
       "REB",
       "4.4",
-      "111th"
+      "112th"
      ],
      [
       "AST",
       "5.7",
-      "26th"
+      "27th"
      ],
      [
       "FG%",
       "40.7",
-      "118th"
+      "117th"
      ]
     ]
    },
@@ -6064,11 +6050,11 @@
    "season": [
     [
      "PTS",
-     "17.8"
+     "17.7"
     ],
     [
      "REB",
-     "6.8"
+     "6.7"
     ],
     [
      "AST",
@@ -6076,11 +6062,11 @@
     ],
     [
      "FG%",
-     "51.2"
+     "51.1"
     ],
     [
      "3P%",
-     "38.7"
+     "39.5"
     ],
     [
      "STL",
@@ -6093,13 +6079,13 @@
     "stats": [
      [
       "PTS",
-      "17.8",
-      "45th"
+      "17.7",
+      "44th"
      ],
      [
       "REB",
-      "6.8",
-      "41st"
+      "6.7",
+      "44th"
      ],
      [
       "AST",
@@ -6108,7 +6094,7 @@
      ],
      [
       "FG%",
-      "51.2",
+      "51.1",
       "30th"
      ]
     ]
@@ -6172,10 +6158,10 @@
    "espnId": "3945274",
    "experience": "9th Season",
    "injury": {
-    "comment": "Doncic (calf) has been ruled out for Thursday's game against the Jazz.",
-    "date": "2026-12-11",
-    "returnDate": "2026-12-14",
-    "status": "Day-To-Day",
+    "comment": "Doncic (calf) is out for Monday's game against the Pelicans.",
+    "date": "2026-12-14",
+    "returnDate": "2026-12-16",
+    "status": "Out",
     "type": "Calf"
    },
    "jersey": "77",
@@ -6218,7 +6204,7 @@
      [
       "REB",
       "6.8",
-      "Tied-42nd"
+      "41st"
      ],
      [
       "AST",
@@ -6228,7 +6214,7 @@
      [
       "FG%",
       "45.4",
-      "83rd"
+      "81st"
      ]
     ]
    },
@@ -6753,11 +6739,11 @@
    "season": [
     [
      "PTS",
-     "24.0"
+     "23.8"
     ],
     [
      "REB",
-     "10.9"
+     "10.7"
     ],
     [
      "AST",
@@ -6765,11 +6751,11 @@
     ],
     [
      "FG%",
-     "52.7"
+     "53.1"
     ],
     [
      "3P%",
-     "32.3"
+     "31.9"
     ],
     [
      "STL",
@@ -6782,23 +6768,23 @@
     "stats": [
      [
       "PTS",
-      "24.0",
-      "17th"
+      "23.8",
+      "18th"
      ],
      [
       "REB",
-      "10.9",
-      "8th"
+      "10.7",
+      "9th"
      ],
      [
       "AST",
       "8.9",
-      "3rd"
+      "1st"
      ],
      [
       "FG%",
-      "52.7",
-      "20th"
+      "53.1",
+      "19th"
      ]
     ]
    },
@@ -6959,6 +6945,13 @@
    "draft": "2017: Rd 1, Pk 10 (KC)",
    "espnId": "3139477",
    "experience": "10th Season",
+   "injury": {
+    "comment": "Mahomes doesn't expect the hamstring injury that flared up in the fourth quarter of Sunday's 30-20 loss at Cincinnati to be a problem moving forward, Matt Derrick of ChiefsDigest.com reports.",
+    "date": "2026-12-13",
+    "returnDate": "2026-12-21",
+    "status": "Questionable",
+    "type": "Hamstring"
+   },
    "jersey": "15",
    "last5": [
     [
@@ -7060,7 +7053,7 @@
      ],
      [
       "QBR",
-      "64.1",
+      "63.9",
       "10th"
      ]
     ]
@@ -7832,12 +7825,12 @@
      [
       "AST",
       "5.3",
-      "Tied-33rd"
+      "34th"
      ],
      [
       "FG%",
       "46.7",
-      "72nd"
+      "74th"
      ]
     ]
    },
@@ -7979,7 +7972,7 @@
      ],
      [
       "QBR",
-      "44.6",
+      "65.4",
       ""
      ]
     ]
@@ -8148,11 +8141,11 @@
     ],
     [
      "FG%",
-     "47.1"
+     "47.2"
     ],
     [
      "3P%",
-     "42.3"
+     "42.2"
     ],
     [
      "STL",
@@ -8167,27 +8160,27 @@
    "season": [
     [
      "PTS",
-     "29.0"
+     "28.6"
     ],
     [
      "REB",
-     "3.3"
+     "3.4"
     ],
     [
      "AST",
-     "4.0"
+     "3.8"
     ],
     [
      "FG%",
-     "51.5"
+     "51.9"
     ],
     [
      "3P%",
-     "49.2"
+     "48.0"
     ],
     [
      "STL",
-     "0.9"
+     "0.8"
     ]
    ],
    "statsLabel": "Stats",
@@ -8196,23 +8189,23 @@
     "stats": [
      [
       "PTS",
-      "29.0",
+      "28.6",
       ""
      ],
      [
       "REB",
-      "3.3",
+      "3.4",
       ""
      ],
      [
       "AST",
-      "4.0",
+      "3.8",
       ""
      ],
      [
       "FG%",
-      "51.5",
-      "27th"
+      "51.9",
+      "26th"
      ]
     ]
    },
@@ -8589,10 +8582,10 @@
    "espnId": "4396993",
    "experience": "7th Season",
    "injury": {
-    "comment": "Haliburton is questionable for Sunday's meeting with the Pistons due to tightness in his right calf.",
-    "date": "2026-12-12",
-    "returnDate": "2026-12-13",
-    "status": "Day-To-Day",
+    "comment": "Haliburton (calf) has been ruled out for Sunday's game against the Pistons, Tony East of Forbes.com reports.",
+    "date": "2026-12-13",
+    "returnDate": "2026-12-16",
+    "status": "Out",
     "type": "Calf"
    },
    "jersey": "0",
@@ -8711,13 +8704,6 @@
    "draft": "2023: Rd 1, Pk 1 (SA)",
    "espnId": "5104157",
    "experience": "4th Season",
-   "injury": {
-    "comment": "Wembanyama is questionable to play Sunday against the Clippers due to a left hip contusion, Paul Garcia of ProjectSpurs.com reports.",
-    "date": "2026-12-12",
-    "returnDate": "2026-12-13",
-    "status": "Day-To-Day",
-    "type": "Hip"
-   },
    "jersey": "1",
    "position": "F",
    "season": [
@@ -8763,7 +8749,7 @@
      [
       "AST",
       "3.0",
-      "Tied-87th"
+      "87th"
      ],
      [
       "FG%",
@@ -9165,17 +9151,17 @@
      [
       "REB",
       "5.9",
-      "64th"
+      "62nd"
      ],
      [
       "AST",
       "3.1",
-      "82nd"
+      "80th"
      ],
      [
       "FG%",
       "60.1",
-      "8th"
+      "7th"
      ]
     ]
    },
@@ -9186,5 +9172,5 @@
   }
  },
  "source": "ESPN public data feeds (unofficial; replace with a licensed provider before launch)",
- "updated": "2026-12-13T02:02Z"
+ "updated": "2026-12-14T01:57Z"
 }
