@@ -98,8 +98,8 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-15T01:15",
-    "name": "PIT @ JAX"
+    "date": "2026-12-20T18:00",
+    "name": "BAL @ PIT"
    },
    "note": {
     "date": "Sun Nov 29",
@@ -109,6 +109,12 @@
   },
   "anthony-davis": {
    "news": [
+    {
+     "date": "2026-12-16",
+     "desc": "Nick Nurse dismissed the idea that the 76ers are looking to trade Joel Embiid, adding that \"all kinds of stars\" are included in trade rumors every season.",
+     "title": "Nick Nurse says 76ers aren't looking to trade Joel Embiid amid Anthony Davis rumor",
+     "url": "https://www.espn.com/nba/story/_/id/50801114/nick-nurse-says-76ers-looking-trade-joel-embiid"
+    },
     {
      "date": "2026-12-13",
      "desc": "Anthony Davis connects on alley-oop",
@@ -138,12 +144,6 @@
      "desc": "Anthony Davis throws down powerful dunk vs. New York Knicks",
      "title": "Anthony Davis gets up for the beautiful flush",
      "url": "https://www.espn.com/video/clip/_/id/50709712/anthony-davis-gets-beautiful-flush"
-    },
-    {
-     "date": "2026-12-04",
-     "desc": "Anthony Davis takes flight for alley-oop jam",
-     "title": "Anthony Davis takes flight for alley-oop jam",
-     "url": "https://www.espn.com/video/clip/_/id/50679634/anthony-davis-takes-flight-alley-oop-jam"
     }
    ],
    "nextGame": {
@@ -239,8 +239,8 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-13T21:05",
-    "name": "LAC @ LV"
+    "date": "2026-12-20T21:25",
+    "name": "DEN @ LV"
    },
    "note": {
     "date": "Sun Dec 13",
@@ -288,8 +288,8 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-13T18:00",
-    "name": "ATL @ CLE"
+    "date": "2026-12-20T18:00",
+    "name": "ATL @ WSH"
    },
    "note": {
     "date": "Sun Dec 13",
@@ -337,8 +337,8 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-13T18:00",
-    "name": "DEN @ NYJ"
+    "date": "2026-12-20T21:25",
+    "name": "DEN @ LV"
    },
    "note": {
     "date": "Sun Dec 13",
@@ -398,8 +398,8 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-13T21:05",
-    "name": "LAC @ LV"
+    "date": "2026-12-20T21:25",
+    "name": "DEN @ LV"
    },
    "note": {
     "date": "Sun Dec 13",
@@ -447,8 +447,8 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-13T21:25",
-    "name": "LAR @ SF"
+    "date": "2026-12-18T01:15",
+    "name": "SF @ LAC"
    },
    "note": {
     "date": "Sun Dec 13",
@@ -570,8 +570,8 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-13T18:00",
-    "name": "CHI @ MIA"
+    "date": "2026-12-20T01:20",
+    "name": "CHI @ BUF"
    },
    "note": {
     "date": "Sun Dec 13",
@@ -581,6 +581,12 @@
   },
   "cam-ward": {
    "news": [
+    {
+     "date": "2026-12-16",
+     "desc": "Cam Ward vs. Jayden Daniels: Who’s the better Week 15 QB option?",
+     "title": "Cam Ward vs. Jayden Daniels: Who’s the better Week 15 QB option?",
+     "url": "https://www.espn.com/video/clip/_/id/50799712/whos-better-week-15-qb-option"
+    },
     {
      "date": "2026-12-13",
      "desc": "Why Cam Ward is blossoming into must-start fantasy QB",
@@ -613,8 +619,8 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-13T18:00",
-    "name": "TEN @ DET"
+    "date": "2026-12-20T18:00",
+    "name": "IND @ TEN"
    },
    "note": {
     "date": "Sun Dec 13",
@@ -736,8 +742,8 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-13T21:25",
-    "name": "LAR @ SF"
+    "date": "2026-12-18T01:15",
+    "name": "SF @ LAC"
    },
    "note": {
     "date": "Sun Dec 13",
@@ -785,8 +791,8 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-13T18:00",
-    "name": "HOU @ WSH"
+    "date": "2026-12-20T18:00",
+    "name": "JAX @ HOU"
    },
    "note": {
     "date": "Sun Dec 13",
@@ -916,7 +922,7 @@
     {
      "date": "2026-12-16",
      "desc": "Following a report that Damian Lillard was being evaluated by the NBA for another potential blood clot, the Blazers guard said he does not have a clot and is ready to play.",
-     "title": "Blazers' Damian Lillard says he doesn't have blood clot",
+     "title": "Trail Blazers' Damian Lillard says he doesn't have blood clot",
      "url": "https://www.espn.com/nba/story/_/id/50795368/blazers-damian-lillard-says-blood-clot"
     },
     {
@@ -951,8 +957,8 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-16T04:00",
-    "name": "DEN @ POR"
+    "date": "2026-12-18T00:00",
+    "name": "POR @ IND"
    },
    "note": {
     "date": "Tue Dec 15",
@@ -1025,13 +1031,13 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-16T01:00",
-    "name": "SA @ CLE"
+    "date": "2026-12-17T00:00",
+    "name": "CLE @ ORL"
    },
    "note": {
-    "date": "Sat Dec 12",
-    "headline": "Mitchell tallied 38 points (15-25 FG, 6-10 3Pt, 2-3 FT), four rebounds, four assists and one steal over 37 minutes in Saturday's 116-106 loss to the Warriors.",
-    "story": "As good as Mitchell was offensively, he finished with a minus-four differential and had as many turnovers (four) as assists. The Cavs took a 10-point lead into halftime, but a 17-point swing in the second half resulted in Cleveland suffering its third straight loss. It could be tough for them to turn things around Tuesday with a matchup against the 20-5 Spurs."
+    "date": "Wed Dec 16",
+    "headline": "Mitchell chipped in 23 points (8-20 FG, 2-7 3Pt, 5-6 FT), six rebounds, seven assists and four steals across 36 minutes during Tuesday's 117-113 loss to San Antonio.",
+    "story": "Mitchell's defensive production was a welcome addition to his usual scoring contributions, as he accounted for all four of Cleveland's steals Tuesday. Sharing playmaking duties with James Harden hasn't kept Mitchell from commanding a significant share of the Cavaliers' usage rate, and another established facilitator gives him the flexibility to operate off the ball at times as well. His combination of scoring, perimeter production and secondary playmaking remains the foundation of his fantasy appeal."
    }
   },
   "drake-maye": {
@@ -1074,8 +1080,8 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-11T01:15",
-    "name": "MIN @ NE"
+    "date": "2026-12-22T01:15",
+    "name": "NE @ KC"
    },
    "note": {
     "date": "Mon Dec 14",
@@ -1117,13 +1123,13 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-16T01:00",
-    "name": "SA @ CLE"
+    "date": "2026-12-17T00:30",
+    "name": "SA @ TOR"
    },
    "note": {
-    "date": "Tue Dec 15",
-    "headline": "Harper (ankle) won't play in Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
-    "story": "Harper will miss his second consecutive game due to right ankle soreness. De'Aaron Fox remains sidelined due to a hamstring injury, so Stephon Castle and Jordan McLaughlin should continue working as the lead ballhandlers versus Cleveland. Ja'Kobi Gillespie, a second-round pick in the 2026 Draft, played 24 minutes off the bench during Sunday's overtime win, and he could see more opportunities Tuesday as a result."
+    "date": "Wed Dec 16",
+    "headline": "Harper (right ankle sprain) is questionable for Wednesday's game against Toronto, per Jared Weiss of The Athletic.",
+    "story": "Harper is carrying another questionable tag after sitting out Tuesday, so San Antonio could again be without one of its primary backcourt options. His availability is especially relevant for the shorthanded Spurs during the second half of a back-to-back, and Carter Bryant could be a viable streaming option on Wednesday's slate."
    }
   },
   "elly-de-la-cruz": {
@@ -1238,6 +1244,18 @@
   "ja-morant": {
    "news": [
     {
+     "date": "2026-12-16",
+     "desc": "Nuggets center Nikola Jokic and Trail Blazers guard Ja Morant were both ejected following a late-game scuffle that spilled over into the Portland bench Tuesday night.",
+     "title": "Nuggets' Nikola Jokic, Trail Blazers' Ja Morant ejected after late-game scuffle",
+     "url": "https://www.espn.com/nba/story/_/id/50796402/nuggets-nikola-jokic-trail-blazers-ja-morant-ejected-late-game-scuffle"
+    },
+    {
+     "date": "2026-12-16",
+     "desc": "Jokic, Morant ejected after scuffle late in game",
+     "title": "Jokic, Morant ejected after scuffle late in game",
+     "url": "https://www.espn.com/video/clip/_/id/50796250/jokic-morant-ejected-scuffle-late-game"
+    },
+    {
      "date": "2026-12-15",
      "desc": "Two Chilean men have pleaded guilty to the 2024 home burglaries of Bengals QB Joe Burrow and ex-Grizzlies guard Ja Morant.",
      "title": "Two Chilean men plead guilty to burglary of Burrow, Morant homes",
@@ -1260,28 +1278,16 @@
      "desc": "Ja Morant finishes through contact for an and-1 bucket",
      "title": "Ja Morant finishes through contact for an and-1 bucket",
      "url": "https://www.espn.com/video/clip/_/id/50699355/ja-morant-finishes-contact-1-bucket"
-    },
-    {
-     "date": "2026-12-06",
-     "desc": "Ja Morant drills a 3 for the Trail Blazers",
-     "title": "Ja Morant drills a 3 for the Trail Blazers",
-     "url": "https://www.espn.com/video/clip/_/id/50699328/ja-morant-drills-3-trail-blazers"
-    },
-    {
-     "date": "2026-12-04",
-     "desc": "Ja Morant rocks the rim with powerful jam",
-     "title": "Ja Morant rocks the rim with powerful jam",
-     "url": "https://www.espn.com/video/clip/_/id/50681523/ja-morant-rocks-rim-powerful-jam"
     }
    ],
    "nextGame": {
-    "date": "2026-12-16T04:00",
-    "name": "DEN @ POR"
+    "date": "2026-12-18T00:00",
+    "name": "POR @ IND"
    },
    "note": {
-    "date": "Sun Dec 13",
-    "headline": "Morant contributed 20 points (7-13 FG, 2-4 3Pt, 4-4 FT), one rebound, seven assists and one steal in 39 minutes during Saturday's 121-114 loss to the Hawks.",
-    "story": "Morant saw his playing time increase considerably after logging 32 minutes against the Mavericks on Thursday, and this was his third game with 30-plus minutes in the Trail Blazers' backcourt. Sharing playmaking responsibilities with Deni Avdija could limit Morant's assist ceiling somewhat, but his team-high 39 minutes Saturday were encouraging, particularly with Portland's crowded backcourt rotation. Since returning from a hamstring injury six games ago, Morant is averaging 18.0 points, 2.5 rebounds, 4.2 assists, 0.8 steals and 1.8 three-pointers made across 31.2 minutes per game."
+    "date": "Tue Dec 15",
+    "headline": "Morant was ejected from Tuesday's game against Denver after getting tangled up with Nikola Jokic.",
+    "story": "Morant and Jokic went back and forth all night, and the frustration finally boiled over with 2:45 remaining in the fourth quarter. Both players were ejected after receiving double technicals from the scuffle. Morant had 21 points (9-18 FG, 1-5 3Pt, 2-2 FT), seven rebounds, five assists and two steals in 34 minutes prior to getting tossed."
    }
   },
   "jackson-chourio": {
@@ -1431,8 +1437,8 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-13T18:00",
-    "name": "IND @ PHI"
+    "date": "2026-12-19T22:00",
+    "name": "SEA @ PHI"
    },
    "note": {
     "date": "Mon Dec 07",
@@ -1480,8 +1486,8 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-13T18:00",
-    "name": "KC @ CIN"
+    "date": "2026-12-20T18:00",
+    "name": "CIN @ CAR"
    },
    "note": {
     "date": "Sun Dec 13",
@@ -1491,6 +1497,12 @@
   },
   "jayden-daniels": {
    "news": [
+    {
+     "date": "2026-12-16",
+     "desc": "Cam Ward vs. Jayden Daniels: Who’s the better Week 15 QB option?",
+     "title": "Cam Ward vs. Jayden Daniels: Who’s the better Week 15 QB option?",
+     "url": "https://www.espn.com/video/clip/_/id/50799712/whos-better-week-15-qb-option"
+    },
     {
      "date": "2026-12-14",
      "desc": "Commanders quarterback Jayden Daniels threw for only 79 yards Sunday against the Texans but rushed for 75, including a 29-yard run in overtime to set up Drew Stevens' game-winning 35-yard field goal.",
@@ -1523,8 +1535,8 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-13T18:00",
-    "name": "HOU @ WSH"
+    "date": "2026-12-20T18:00",
+    "name": "ATL @ WSH"
    },
    "note": {
     "date": "Sun Dec 13",
@@ -1534,6 +1546,12 @@
   },
   "jayson-tatum": {
    "news": [
+    {
+     "date": "2026-12-16",
+     "desc": "After knocking off the Spurs in the NBA Cup Finals, the Celtics' NBA championship odds are shortening.",
+     "title": "Updated NBA championship, MVP odds: Celtics gaining ground; Tatum fourth for MVP",
+     "url": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds"
+    },
     {
      "date": "2026-12-13",
      "desc": "Jayson Tatum knocks down the 3-pointer",
@@ -1563,12 +1581,6 @@
      "desc": "Jayson Tatum powers in for the and-1 bucket",
      "title": "Jayson Tatum powers in for the and-1 bucket",
      "url": "https://www.espn.com/video/clip/_/id/50756439/jayson-tatum-powers-and-1-bucket"
-    },
-    {
-     "date": "2026-12-12",
-     "desc": "With the 2026 NBA Cup in the books, Ben Golliver breaks down the best and worst from Year 4.",
-     "title": "NBA Cup winners, losers, all-tourney team: Tatum, Wemby lead standouts",
-     "url": "https://www.espn.com/nba/story/_/id/50755606/cup-final-wembanyama-tatum-winners-losers"
     }
    ],
    "nextGame": {
@@ -1621,8 +1633,8 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-13T18:00",
-    "name": "KC @ CIN"
+    "date": "2026-12-20T18:00",
+    "name": "CIN @ CAR"
    },
    "note": {
     "date": "Sun Dec 13",
@@ -1632,6 +1644,12 @@
   },
   "joel-embiid": {
    "news": [
+    {
+     "date": "2026-12-16",
+     "desc": "Nick Nurse dismissed the idea that the 76ers are looking to trade Joel Embiid, adding that \"all kinds of stars\" are included in trade rumors every season.",
+     "title": "Nick Nurse says 76ers aren't looking to trade Joel Embiid amid Anthony Davis rumor",
+     "url": "https://www.espn.com/nba/story/_/id/50801114/nick-nurse-says-76ers-looking-trade-joel-embiid"
+    },
     {
      "date": "2026-12-15",
      "desc": "Joel Embiid fights off defender for and-1",
@@ -1661,12 +1679,6 @@
      "desc": "The Sixers were without Joel Embiid, Jaylen Brown and LeBron James for Wednesday's win over the Nuggets.",
      "title": "Sixers' Joel Embiid, Jaylen Brown, LeBron James miss win over Nuggets",
      "url": "https://www.espn.com/nba/story/_/id/50666420/sixers-joel-embiid-jaylen-brown-lebron-james-doubtful-nuggets"
-    },
-    {
-     "date": "2026-12-02",
-     "desc": "Joel Embiid elevates for the big-time block",
-     "title": "Joel Embiid elevates for the big-time block",
-     "url": "https://www.espn.com/video/clip/_/id/50658147/joel-embiid-elevates-big-block"
     }
    ],
    "nextGame": {
@@ -1683,12 +1695,6 @@
    "news": [
     {
      "date": "2026-12-14",
-     "desc": "Bill OT Dion Dawkins: The world needs to understand that Josh Allen never left",
-     "title": "Bill OT Dion Dawkins: The world needs to understand that Josh Allen never left",
-     "url": "https://www.espn.com/video/clip/_/id/50782000/world-needs-understand-josh-allen-never-left"
-    },
-    {
-     "date": "2026-12-14",
      "desc": "What did Josh Allen, Bills prove in win over Packers?",
      "title": "What did Josh Allen, Bills prove in win over Packers?",
      "url": "https://www.espn.com/video/clip/_/id/50779481/what-did-josh-allen-bills-prove-win-packers"
@@ -1701,26 +1707,32 @@
     },
     {
      "date": "2026-12-14",
-     "desc": "Josh Allen pushes into end zone to give Bills late lead",
-     "title": "Josh Allen pushes into end zone to give Bills late lead",
-     "url": "https://www.espn.com/video/clip/_/id/50777506/josh-allen-pushes-end-zone-give-bills-late-lead"
-    },
-    {
-     "date": "2026-12-14",
      "desc": "Jaxon Smith-Njigba, Chuba Hubbard and Josh Allen propelled fantasy teams in Week 14, while Kenneth Walker III and DeVonta Smith were among the biggest disappointments.",
      "title": "Fantasy winners and losers: JSN, Hubbard come up big; Walker III, Smith flop",
      "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50774344/nfl-week-14-fantasy-football-winners-losers-injuries-rankings-more"
     },
     {
-     "date": "2026-12-14",
-     "desc": "Josh Allen, Bills erase 17-point deficit to stun Packers",
-     "title": "Josh Allen, Bills erase 17-point deficit to stun Packers",
-     "url": "https://www.espn.com/video/clip/_/id/50777511/josh-allen-bills-erase-17-point-deficit-stun-packers"
+     "date": "2026-12-08",
+     "desc": "The production of Buffalo's quarterback is down after a hot start to the season.",
+     "title": "What's going on with Josh Allen? And can the Bills' QB return to MVP form?",
+     "url": "https://www.espn.com/nfl/story/_/id/50716418/bills-josh-allen-struggles-december-production"
+    },
+    {
+     "date": "2026-12-07",
+     "desc": "Joe Brady stood by his decision to try a fourth-and-goal sneak with Josh Allen rather than a field goal in the closing minutes Sunday with Buffalo down by just two points.",
+     "title": "Bills' Joe Brady: No regrets not trying go-ahead field goal against Patriots",
+     "url": "https://www.espn.com/nfl/story/_/id/50710552/bills-joe-brady-stands-late-decisions-patriots"
+    },
+    {
+     "date": "2026-12-01",
+     "desc": "As the number of teams shrink, the number of stars available in Knockout leagues grows. Here are the ones to get.",
+     "title": "Allen, Chase, Likely and more Knockout league pickups for Week 13",
+     "url": "https://www.espn.com/fantasy/football/story/_/id/50654856/2026-fantasy-football-knockout-leagues-pickups-week-13"
     }
    ],
    "nextGame": {
-    "date": "2026-12-14T01:20",
-    "name": "BUF @ GB"
+    "date": "2026-12-20T01:20",
+    "name": "CHI @ BUF"
    },
    "note": {
     "date": "Sun Dec 13",
@@ -1805,8 +1817,8 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-13T21:05",
-    "name": "LAC @ LV"
+    "date": "2026-12-18T01:15",
+    "name": "SF @ LAC"
    },
    "note": {
     "date": "Sun Dec 13",
@@ -1817,9 +1829,9 @@
   "justin-jefferson": {
    "news": [
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "desc": "Breaking down the most common players on eliminated teams and advising on which free agents to pursue.",
-     "title": "Knockout league pickups: Go all-in on Jefferson, Irving, caution with Gibbs",
+     "title": "Knockout league pickups: Go all-in on Jefferson, Walker, caution with Gibbs",
      "url": "https://www.espn.com/fantasy/football/story/_/id/50790731/fantasy-football-knockout-league-pickups-week-15-nfl"
     },
     {
@@ -1854,8 +1866,8 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-11T01:15",
-    "name": "MIN @ NE"
+    "date": "2026-12-21T01:20",
+    "name": "DET @ MIN"
    },
    "note": {
     "date": "Thu Dec 10",
@@ -2001,8 +2013,8 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-13T18:00",
-    "name": "TB @ BAL"
+    "date": "2026-12-20T18:00",
+    "name": "BAL @ PIT"
    },
    "note": {
     "date": "Tue Dec 15",
@@ -2012,6 +2024,12 @@
   },
   "lamelo-ball": {
    "news": [
+    {
+     "date": "2026-12-16",
+     "desc": "Kendrick Perkins' one-on-one with LaMelo Ball",
+     "title": "Kendrick Perkins' one-on-one with LaMelo Ball",
+     "url": "https://www.espn.com/video/clip/_/id/50795790/kendrick-perkins-one-one-lamelo-ball"
+    },
     {
      "date": "2026-12-16",
      "desc": "LaMelo Ball called his transition to Minnesota \"very easy,\" in large part due to his relationship with \"long lost brother\" Anthony Edwards.",
@@ -2041,12 +2059,6 @@
      "desc": "LaMelo Ball knocks down the 3-pointer",
      "title": "LaMelo Ball knocks down the 3-pointer",
      "url": "https://www.espn.com/video/clip/_/id/50785656/lamelo-ball-knocks-3-pointer"
-    },
-    {
-     "date": "2026-11-30",
-     "desc": "The Timberwolves ruled out LaMelo Ball for his third consecutive game due to a left ankle sprain ahead of Tuesday's matchup against the Trail Blazers.",
-     "title": "Timberwolves rule LaMelo Ball (ankle) out for third straight game",
-     "url": "https://www.espn.com/nba/story/_/id/50648379/timberwolves-rule-ball-ankle-3rd-straight-game"
     }
    ],
    "nextGame": {
@@ -2154,7 +2166,7 @@
    "note": {
     "date": "Tue Dec 15",
     "headline": "Doncic (calf) is questionable for Wednesday's game in Minnesota.",
-    "story": "Doncic has missed the past two games due to a bruised right calf, but it looks like there's a chance he'll be able to get back out there for Wednesday's match. If Doncic is cleared to return, Quentin Grimes would likely head back to the second unit and there would be fewer minutes available for Collin Sexton."
+    "story": "Doncic has missed the past two games due to a bruised right calf, but it looks like there's a chance he'll be able to get back out there for Wednesday's match. If Doncic is cleared to return, Quentin Grimes would likely head back to the second unit, and there would be fewer minutes available for Collin Sexton."
    }
   },
   "malik-nabers": {
@@ -2197,8 +2209,8 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-13T21:25",
-    "name": "NYG @ SEA"
+    "date": "2026-12-20T18:00",
+    "name": "CLE @ NYG"
    },
    "note": {
     "date": "Sun Dec 13",
@@ -2246,8 +2258,8 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-13T18:00",
-    "name": "HOU @ WSH"
+    "date": "2026-12-20T18:00",
+    "name": "JAX @ HOU"
    },
    "note": {
     "date": "Sun Dec 13",
@@ -2301,6 +2313,24 @@
   "nikola-jokic": {
    "news": [
     {
+     "date": "2026-12-16",
+     "desc": "Nuggets center Nikola Jokic and Trail Blazers guard Ja Morant were both ejected following a late-game scuffle that spilled over into the Portland bench Tuesday night.",
+     "title": "Nuggets' Nikola Jokic, Trail Blazers' Ja Morant ejected after late-game scuffle",
+     "url": "https://www.espn.com/nba/story/_/id/50796402/nuggets-nikola-jokic-trail-blazers-ja-morant-ejected-late-game-scuffle"
+    },
+    {
+     "date": "2026-12-16",
+     "desc": "Jokic, Morant ejected after scuffle late in game",
+     "title": "Jokic, Morant ejected after scuffle late in game",
+     "url": "https://www.espn.com/video/clip/_/id/50796250/jokic-morant-ejected-scuffle-late-game"
+    },
+    {
+     "date": "2026-12-16",
+     "desc": "Nikola Jokic knocks down the 3",
+     "title": "Nikola Jokic knocks down the 3-pointer",
+     "url": "https://www.espn.com/video/clip/_/id/50796129/nikola-jokic-knocks-3-pointer"
+    },
+    {
      "date": "2026-12-15",
      "desc": "Nikola Jokic is the Nuggets' only untouchable player in trade talks ahead of the Feb. 11 trade deadline as Denver searches for ways to improve its roster.",
      "title": "Sources: Nikola Jokic is Nuggets' only untouchable in trade talks",
@@ -2317,34 +2347,16 @@
      "desc": "Nikola Jokic fights off defender for and-1",
      "title": "Nikola Jokic fights off defender for and-1",
      "url": "https://www.espn.com/video/clip/_/id/50748932/nikola-jokic-fights-defender-1"
-    },
-    {
-     "date": "2026-12-08",
-     "desc": "Updated fantasy basketball rankings for H2H category and roto leagues, with Victor Wembanyama edging out Nikola Jokic for the top spot.",
-     "title": "Fantasy basketball Category and Roto rankings: Wemby is now on top",
-     "url": "https://www.espn.com/fantasy/basketball/story/_/id/49959975/fantasy-basketball-roto-category-league-rankings-2026-27-nba-season"
-    },
-    {
-     "date": "2026-12-07",
-     "desc": "Nikola Jokic notches 204th triple-double, five behind all-time record",
-     "title": "Nikola Jokic notches 204th triple-double, five behind all-time record",
-     "url": "https://www.espn.com/video/clip/_/id/50711239/nikola-jokic-notches-204th-triple-double-five-all-record"
-    },
-    {
-     "date": "2026-12-07",
-     "desc": "Nikola Jokic with the massive swat at the rim",
-     "title": "Nikola Jokic denies Sacramento Kings with block",
-     "url": "https://www.espn.com/video/clip/_/id/50710347/nikola-jokic-denies-sacramento-kings-block"
     }
    ],
    "nextGame": {
-    "date": "2026-12-16T04:00",
-    "name": "DEN @ POR"
+    "date": "2026-12-18T02:00",
+    "name": "ATL @ DEN"
    },
    "note": {
-    "date": "Mon Dec 14",
-    "headline": "Jokic amassed 19 points (9-14 FG, 0-1 3Pt, 1-1 FT), five rebounds, 10 assists and three steals in 30 minutes during Saturday's 137-123 victory over the Jazz.",
-    "story": "Jokic has been held below 20 points in three of his last four appearances but has recorded four double-doubles over his last five games. His reduced scoring volume has been offset by his continued elite playmaking and rebounding production."
+    "date": "Tue Dec 15",
+    "headline": "Jokic was ejected from Tuesday's 120-111 win over Portland after an altercation with Ja Morant.",
+    "story": "Jokic and Morant were going at it for most of the game, but the frustration finally boiled over with 2:45 remaining in the fourth quarter. Both players were ejected after receiving double technicals from the scuffle. Jokic finished the victory with a game-high 30 points (9-20 FG, 1-3 3Pt, 11-16 FT), five rebounds, six assists and one steal in 34 minutes prior to his exit. The three-time NBA MVP has scored 30 in two of his last four games, potentially a sign of things to come."
    }
   },
   "paolo-banchero": {
@@ -2424,8 +2436,8 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-13T18:00",
-    "name": "KC @ CIN"
+    "date": "2026-12-22T01:15",
+    "name": "NE @ KC"
    },
    "note": {
     "date": "Mon Dec 14",
@@ -2435,6 +2447,12 @@
   },
   "paul-skenes": {
    "news": [
+    {
+     "date": "2026-12-16",
+     "desc": "Skenes to McAfee: An MLB salary cap would decimate free agency",
+     "title": "Skenes to McAfee: An MLB salary cap would decimate free agency",
+     "url": "https://www.espn.com/video/clip/_/id/50800639/mlb-salary-cap-decimate-free-agency"
+    },
     {
      "date": "2026-09-24",
      "desc": "Paul Skenes said Thursday, after his final start of the regular season, that he doesn't view 2026 as a failure. He finished 10-11 with a 3.82 ERA.",
@@ -2464,12 +2482,6 @@
      "desc": "The Pirates will move Paul Skenes' next scheduled start back three days, giving the struggling ace extra rest amid the worst stretch of his major league career.",
      "title": "Paul Skenes' start moved back as Pirates rest struggling ace",
      "url": "https://www.espn.com/mlb/story/_/id/49627411/paul-skenes-start-moved-back-pirates-rest-struggling-ace"
-    },
-    {
-     "date": "2026-08-13",
-     "desc": "Paul Skenes, battling another dip in his fastball velocity, was lifted after just 65 pitches in Tuesday's loss to the Marlins, leading to further speculation about the health status of the reigning NL Cy Young Award winner.",
-     "title": "Paul Skenes exits after 65 pitches amid latest velocity drop",
-     "url": "https://www.espn.com/mlb/story/_/id/49590096/paul-skenes-exits-65-pitches-amid-latest-velocity-drop"
     }
    ],
    "nextGame": {
@@ -2555,8 +2567,8 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-13T21:25",
-    "name": "LAR @ SF"
+    "date": "2026-12-20T21:25",
+    "name": "DAL @ LAR"
    },
    "note": {
     "date": "Mon Dec 14",
@@ -2672,8 +2684,8 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-13T18:00",
-    "name": "IND @ PHI"
+    "date": "2026-12-19T22:00",
+    "name": "SEA @ PHI"
    },
    "note": {
     "date": "Sun Dec 13",
@@ -2733,6 +2745,12 @@
   "shedeur-sanders": {
    "news": [
     {
+     "date": "2026-12-16",
+     "desc": "Should the Browns look to build around Shedeur Sanders?",
+     "title": "Should the Browns look to build around Shedeur Sanders?",
+     "url": "https://www.espn.com/video/clip/_/id/50798710/should-browns-look-build-shedeur-sanders"
+    },
+    {
      "date": "2026-12-15",
      "desc": "Deion Sanders said on \"The Pivot Podcast\" that he was \"brought to tears\" watching his son Shedeur Sanders' latest winning performance with the Browns.",
      "title": "Deion shreds Shedeur critics' predraft racial stereotypes after seeing son win",
@@ -2761,17 +2779,11 @@
      "desc": "Why Shedeur Sanders is a serviceable QB for the fantasy playoffs",
      "title": "Why Shedeur Sanders is a serviceable QB for the fantasy playoffs",
      "url": "https://www.espn.com/video/clip/_/id/50775006/why-shedeur-sanders-serviceable-qb-fantasy-playoffs"
-    },
-    {
-     "date": "2026-12-11",
-     "desc": "Skip Bayless: Shedeur Sanders is the biggest draft steal since Tom Brady",
-     "title": "Skip Bayless: Shedeur Sanders is the biggest draft steal since Tom Brady",
-     "url": "https://www.espn.com/video/clip/_/id/50752373/shedeur-sanders-biggest-draft-steal-tom-brady"
     }
    ],
    "nextGame": {
-    "date": "2026-12-13T18:00",
-    "name": "ATL @ CLE"
+    "date": "2026-12-20T18:00",
+    "name": "CLE @ NYG"
    },
    "note": {
     "date": "Sun Dec 13",
@@ -2872,9 +2884,9 @@
     "name": "GS @ IND"
    },
    "note": {
-    "date": "Mon Dec 14",
-    "headline": "Curry registered 40 points (13-23 FG, 8-14 3Pt, 6-6 FT), four rebounds, three assists and one block in 32 minutes during Monday's 135-129 loss to Memphis.",
-    "story": "Curry turned in an excellent three-point shooting performance, dropping in 24 of his 40 points from beyond the arc. However, his scoring outburst wasn't enough to propel the Warriors to a fourth consecutive victory. Curry continues to look strong in four games since returning from an oblique abdominal tear, averaging 33.5 points, 2.8 rebounds, 3.5 assists and 6.5 made threes per appearance over this stretch."
+    "date": "Wed Dec 16",
+    "headline": "Curry (elbow) has been downgraded to questionable for Wednesday's game against the Pacers.",
+    "story": "Curry is dealing with soreness and inflammation in his right elbow and was a late addition to the injury report Wednesday morning. If the superstar point guard is unable to give it a go, Brandon Williams and De'Anthony Melton would be candidates for increased playing time, while Will Richard could rejoin the rotation."
    }
   },
   "travis-hunter": {
@@ -2917,8 +2929,8 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-15T01:15",
-    "name": "PIT @ JAX"
+    "date": "2026-12-20T18:00",
+    "name": "JAX @ HOU"
    },
    "note": {
     "date": "Tue Dec 15",
@@ -2966,8 +2978,8 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-13T18:00",
-    "name": "KC @ CIN"
+    "date": "2026-12-22T01:15",
+    "name": "NE @ KC"
    },
    "note": {
     "date": "Sun Dec 13",
@@ -3015,8 +3027,8 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-13T18:00",
-    "name": "CHI @ MIA"
+    "date": "2026-12-20T18:00",
+    "name": "MIA @ GB"
    },
    "note": {
     "date": "Wed Dec 09",
@@ -3031,12 +3043,6 @@
      "desc": "Tyrese Haliburton is automatic from 3-point land",
      "title": "Tyrese Haliburton is automatic from 3-point land",
      "url": "https://www.espn.com/video/clip/_/id/50746790/tyrese-haliburton-automatic-3-point-land"
-    },
-    {
-     "date": "2026-12-08",
-     "desc": "Haliburton to McAfee: Hopefully by end of the month, I can play normal minutes",
-     "title": "Haliburton to McAfee: Hopefully by end of the month, I can play normal minutes",
-     "url": "https://www.espn.com/video/clip/_/id/50723871/hopefully-end-month-play-normal-minutes"
     },
     {
      "date": "2026-12-08",
@@ -3061,6 +3067,12 @@
      "desc": "Tyrese Haliburton's behind-the-back pass sets up a Pascal Siakam slam",
      "title": "Tyrese Haliburton's behind-the-back pass sets up a Pascal Siakam slam",
      "url": "https://www.espn.com/video/clip/_/id/50718685/tyrese-haliburton-back-pass-sets-pascal-siakam-slam"
+    },
+    {
+     "date": "2026-12-08",
+     "desc": "Tyrese Haliburton gets hyped after a tough floater",
+     "title": "Tyrese Haliburton gets hyped after a tough floater",
+     "url": "https://www.espn.com/video/clip/_/id/50718679/tyrese-haliburton-gets-hyped-tough-floater"
     }
    ],
    "nextGame": {
@@ -3077,9 +3089,9 @@
    "news": [
     {
      "date": "2026-12-16",
-     "desc": "Victor Wembanyama scored 29 of his 39 points in the fourth quarter - including nine straight points during a decisive stretch - and the San Antonio Spurs beat the Cleveland Cavaliers 117-113 for their fifth straight win on Tuesday night.",
-     "title": "Victor Wembanyama closes out Cavaliers with 29 in fourth",
-     "url": "https://www.espn.com/nba/story/_/id/50795586/victor-wembanyama-closes-cavaliers-29-fourth"
+     "desc": "Victor Wembanyama scored 19 of his 39 points in the fourth quarter -- including 15 of the Spurs' final 16 -- to cap a 117-113 win over the Cavaliers.",
+     "title": "Victor Wembanyama scores 15 of Spurs' last 16 points to close out Cavs",
+     "url": "https://www.espn.com/nba/story/_/id/50795586/victor-wembanyama-closes-cavaliers-19-fourth"
     },
     {
      "date": "2026-12-14",
@@ -3095,13 +3107,13 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-16T01:00",
-    "name": "SA @ CLE"
+    "date": "2026-12-17T00:30",
+    "name": "SA @ TOR"
    },
    "note": {
-    "date": "Tue Dec 15",
-    "headline": "Wembanyama finished Tuesday's 117-113 win over Cleveland with 39 points (14-27 FG, 2-5 3Pt, 9-10 FT), 12 rebounds, one assist and two steals in 31 minutes.",
-    "story": "Wembanyama delivered his sixth consecutive outing with 30 or more points while racking up his fifth double-double over that span. The superstar big man took over when his team needed it most, as Wembanyama scored 15 straight points in the fourth quarter, with 30 of his 39 coming in the second half. He continues to put up stats that should be nearly impossible and makes it look easy. Over his last six contests, Wembanyama is averaging 39.0 points, 11.3 rebounds, 3.3 assists, 1.7 steals, 2.8 blocks and 2.5 threes on 53.7/40.5/86.8 shooting splits in 34.5 minutes."
+    "date": "Wed Dec 16",
+    "headline": "Wembanyama (right glute contusion) is questionable for Wednesday's game in Toronto, per Jared Weiss of The Athletic.",
+    "story": "With San Antonio on the second leg of a back-to-back, Wembanyama's status will be one to watch. If the MVP candidate is unable to suit up, Tarris Reed would be in line for a larger role in the frontcourt."
    }
   },
   "vladimir-guerrero-jr": {
@@ -3235,5 +3247,5 @@
   }
  },
  "source": "ESPN public feeds (unofficial)",
- "updated": "2026-12-16T04:46Z"
+ "updated": "2026-12-16T19:56Z"
 }

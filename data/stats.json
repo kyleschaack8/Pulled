@@ -370,7 +370,7 @@
      [
       "AST",
       "2.5",
-      "118th"
+      "117th"
      ],
      [
       "FG%",
@@ -2394,7 +2394,7 @@
      [
       "PTS",
       "25.7",
-      "8th"
+      "7th"
      ],
      [
       "REB",
@@ -2636,17 +2636,17 @@
      [
       "PTS",
       "20.9",
-      "28th"
+      ""
      ],
      [
       "REB",
       "3.2",
-      "181st"
+      ""
      ],
      [
       "AST",
       "4.2",
-      "56th"
+      ""
      ],
      [
       "FG%",
@@ -2745,7 +2745,7 @@
      [
       "REB",
       "2.6",
-      "Tied-220th"
+      "Tied-218th"
      ],
      [
       "AST",
@@ -2795,11 +2795,11 @@
     ],
     [
      "FG%",
-     "45.5"
+     "45.4"
     ],
     [
      "3P%",
-     "36.6"
+     "36.5"
     ],
     [
      "STL",
@@ -2814,7 +2814,7 @@
    "season": [
     [
      "PTS",
-     "25.6"
+     "25.5"
     ],
     [
      "REB",
@@ -2822,19 +2822,19 @@
     ],
     [
      "AST",
-     "5.1"
+     "5.2"
     ],
     [
      "FG%",
-     "49.4"
+     "49.0"
     ],
     [
      "3P%",
-     "35.6"
+     "35.4"
     ],
     [
      "STL",
-     "1.5"
+     "1.6"
     ]
    ],
    "statsLabel": "Stats",
@@ -2843,23 +2843,23 @@
     "stats": [
      [
       "PTS",
-      "25.6",
-      "9th"
+      "25.5",
+      "10th"
      ],
      [
       "REB",
       "4.5",
-      "104th"
+      "100th"
      ],
      [
       "AST",
-      "5.1",
-      "36th"
+      "5.2",
+      "35th"
      ],
      [
       "FG%",
-      "49.4",
-      "42nd"
+      "49.0",
+      "44th"
      ]
     ]
    },
@@ -3056,10 +3056,10 @@
    "espnId": "5037871",
    "experience": "2nd Season",
    "injury": {
-    "comment": "Harper (ankle) won't play in Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
-    "date": "2026-12-15",
+    "comment": "Harper (right ankle sprain) is questionable for Wednesday's game against Toronto, per Jared Weiss of The Athletic.",
+    "date": "2026-12-16",
     "returnDate": "2026-12-16",
-    "status": "Out",
+    "status": "Day-To-Day",
     "type": "Ankle"
    },
    "jersey": "2",
@@ -3102,7 +3102,7 @@
      [
       "REB",
       "4.9",
-      "86th"
+      "87th"
      ],
      [
       "AST",
@@ -3684,11 +3684,11 @@
     ],
     [
      "FG%",
-     "46.5"
+     "46.6"
     ],
     [
      "3P%",
-     "31.3"
+     "31.2"
     ],
     [
      "STL",
@@ -3703,27 +3703,27 @@
    "season": [
     [
      "PTS",
-     "17.1"
+     "17.5"
     ],
     [
      "REB",
-     "2.5"
+     "2.9"
     ],
     [
      "AST",
-     "4.7"
+     "4.6"
     ],
     [
      "FG%",
-     "45.5"
+     "46.0"
     ],
     [
      "3P%",
-     "35.4"
+     "34.0"
     ],
     [
      "STL",
-     "0.9"
+     "1.0"
     ]
    ],
    "statsLabel": "Stats",
@@ -3732,22 +3732,22 @@
     "stats": [
      [
       "PTS",
-      "17.1",
+      "17.5",
       ""
      ],
      [
       "REB",
-      "2.5",
+      "2.9",
       ""
      ],
      [
       "AST",
-      "4.7",
+      "4.6",
       ""
      ],
      [
       "FG%",
-      "45.5",
+      "46.0",
       ""
      ]
     ]
@@ -4056,7 +4056,7 @@
      [
       "REB",
       "3.0",
-      "Tied-191st"
+      "Tied-190th"
      ],
      [
       "AST",
@@ -4591,7 +4591,7 @@
      [
       "REB",
       "7.2",
-      "33rd"
+      "32nd"
      ],
      [
       "AST",
@@ -4601,7 +4601,7 @@
      [
       "FG%",
       "42.9",
-      "101st"
+      "100th"
      ]
     ]
    },
@@ -4846,7 +4846,7 @@
      [
       "PTS",
       "19.6",
-      "35th"
+      "34th"
      ],
      [
       "REB",
@@ -5719,7 +5719,7 @@
      [
       "AST",
       "4.0",
-      "Tied-61st"
+      "Tied-60th"
      ],
      [
       "FG%",
@@ -5964,12 +5964,12 @@
      [
       "PTS",
       "17.9",
-      "44th"
+      "43rd"
      ],
      [
       "REB",
       "4.4",
-      "112th"
+      "111th"
      ],
      [
       "AST",
@@ -5979,7 +5979,7 @@
      [
       "FG%",
       "41.6",
-      "Tied-111th"
+      "Tied-112th"
      ]
     ]
    },
@@ -6080,7 +6080,7 @@
      [
       "PTS",
       "17.5",
-      "47th"
+      "46th"
      ],
      [
       "REB",
@@ -6090,7 +6090,7 @@
      [
       "AST",
       "6.4",
-      "15th"
+      "17th"
      ],
      [
       "FG%",
@@ -6720,7 +6720,7 @@
     ],
     [
      "FG%",
-     "56.0"
+     "55.9"
     ],
     [
      "3P%",
@@ -6739,23 +6739,23 @@
    "season": [
     [
      "PTS",
-     "23.8"
+     "24.1"
     ],
     [
      "REB",
-     "10.7"
+     "10.4"
     ],
     [
      "AST",
-     "8.9"
+     "8.8"
     ],
     [
      "FG%",
-     "53.1"
+     "52.7"
     ],
     [
      "3P%",
-     "31.9"
+     "32.0"
     ],
     [
      "STL",
@@ -6768,23 +6768,23 @@
     "stats": [
      [
       "PTS",
-      "23.8",
-      "18th"
+      "24.1",
+      "Tied-17th"
      ],
      [
       "REB",
-      "10.7",
+      "10.4",
       "10th"
      ],
      [
       "AST",
-      "8.9",
-      "Tied-1st"
+      "8.8",
+      "3rd"
      ],
      [
       "FG%",
-      "53.1",
-      "21st"
+      "52.7",
+      "22nd"
      ]
     ]
    },
@@ -7825,12 +7825,12 @@
      [
       "AST",
       "5.2",
-      "35th"
+      "34th"
      ],
      [
       "FG%",
       "47.4",
-      "64th"
+      "65th"
      ]
     ]
    },
@@ -8155,6 +8155,13 @@
    "draft": "2009: Rd 1, Pk 7 (GS)",
    "espnId": "3975",
    "experience": "18th Season",
+   "injury": {
+    "comment": "Curry (elbow) has been downgraded to questionable for Wednesday's game against the Pacers.",
+    "date": "2026-12-16",
+    "returnDate": "2026-12-16",
+    "status": "Day-To-Day",
+    "type": "Elbow"
+   },
    "jersey": "30",
    "position": "G",
    "season": [
@@ -8678,7 +8685,7 @@
    "career": [
     [
      "PTS",
-     "24.4"
+     "24.5"
     ],
     [
      "REB",
@@ -8704,12 +8711,19 @@
    "draft": "2023: Rd 1, Pk 1 (SA)",
    "espnId": "5104157",
    "experience": "4th Season",
+   "injury": {
+    "comment": "Wembanyama (right glute contusion) is questionable for Wednesday's game in Toronto, per Jared Weiss of The Athletic.",
+    "date": "2026-12-16",
+    "returnDate": "2026-12-16",
+    "status": "Day-To-Day",
+    "type": "Lower Body"
+   },
    "jersey": "1",
    "position": "F",
    "season": [
     [
      "PTS",
-     "32.2"
+     "32.4"
     ],
     [
      "REB",
@@ -8717,15 +8731,15 @@
     ],
     [
      "AST",
-     "3.3"
+     "3.2"
     ],
     [
      "FG%",
-     "53.6"
+     "53.5"
     ],
     [
      "3P%",
-     "33.8"
+     "34.0"
     ],
     [
      "STL",
@@ -8738,7 +8752,7 @@
     "stats": [
      [
       "PTS",
-      "32.2",
+      "32.4",
       "2nd"
      ],
      [
@@ -8748,12 +8762,12 @@
      ],
      [
       "AST",
-      "3.3",
-      "78th"
+      "3.2",
+      "Tied-78th"
      ],
      [
       "FG%",
-      "53.6",
+      "53.5",
       "18th"
      ]
     ]
@@ -9156,7 +9170,7 @@
      [
       "AST",
       "3.1",
-      "84th"
+      "83rd"
      ],
      [
       "FG%",
@@ -9172,5 +9186,5 @@
   }
  },
  "source": "ESPN public data feeds (unofficial; replace with a licensed provider before launch)",
- "updated": "2026-12-16T04:46Z"
+ "updated": "2026-12-16T19:56Z"
 }
