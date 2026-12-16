@@ -315,7 +315,7 @@
     ],
     [
      "3P%",
-     "29.6"
+     "29.5"
     ],
     [
      "STL",
@@ -334,19 +334,19 @@
     ],
     [
      "REB",
-     "10.8"
+     "10.9"
     ],
     [
      "AST",
-     "2.6"
+     "2.5"
     ],
     [
      "FG%",
-     "52.7"
+     "52.5"
     ],
     [
      "3P%",
-     "31.8"
+     "31.1"
     ],
     [
      "STL",
@@ -360,22 +360,22 @@
      [
       "PTS",
       "24.5",
-      "16th"
+      "15th"
      ],
      [
       "REB",
-      "10.8",
+      "10.9",
       "8th"
      ],
      [
       "AST",
-      "2.6",
-      "112th"
+      "2.5",
+      "118th"
      ],
      [
       "FG%",
-      "52.7",
-      "25th"
+      "52.5",
+      "24th"
      ]
     ]
    },
@@ -1436,7 +1436,7 @@
      [
       "FG%",
       "46.7",
-      "75th"
+      "74th"
      ]
     ]
    },
@@ -2333,7 +2333,7 @@
    "career": [
     [
      "PTS",
-     "22.0"
+     "22.2"
     ],
     [
      "REB",
@@ -2341,15 +2341,15 @@
     ],
     [
      "AST",
-     "5.1"
+     "5.2"
     ],
     [
      "FG%",
-     "47.0"
+     "47.1"
     ],
     [
      "3P%",
-     "29.8"
+     "29.6"
     ],
     [
      "STL",
@@ -2364,23 +2364,23 @@
    "season": [
     [
      "PTS",
-     "25.2"
+     "25.7"
     ],
     [
      "REB",
-     "6.5"
+     "6.6"
     ],
     [
      "AST",
-     "7.0"
+     "7.2"
     ],
     [
      "FG%",
-     "47.6"
+     "47.8"
     ],
     [
      "3P%",
-     "30.6"
+     "29.9"
     ],
     [
      "STL",
@@ -2393,23 +2393,23 @@
     "stats": [
      [
       "PTS",
-      "25.2",
-      "11th"
+      "25.7",
+      "8th"
      ],
      [
       "REB",
-      "6.5",
-      "48th"
+      "6.6",
+      "47th"
      ],
      [
       "AST",
-      "7.0",
+      "7.2",
       "10th"
      ],
      [
       "FG%",
-      "47.6",
-      "63rd"
+      "47.8",
+      "56th"
      ]
     ]
    },
@@ -2595,9 +2595,9 @@
    "espnId": "6606",
    "experience": "15th Season",
    "injury": {
-    "comment": "Lillard (calf) is listed as doubtful for Tuesday's game versus Denver.",
+    "comment": "Lillard (calf) is under review by the NBA's fitness-to-play panel over the possibility of a new blood clot in the same calf he dealt with in 2025 and is awaiting clearance, per Shams Charania of ESPN.",
     "date": "2026-12-15",
-    "returnDate": "2026-12-15",
+    "returnDate": "2027-01-02",
     "status": "Out",
     "type": "Calf"
    },
@@ -2636,7 +2636,7 @@
      [
       "PTS",
       "20.9",
-      "27th"
+      "28th"
      ],
      [
       "REB",
@@ -2646,7 +2646,7 @@
      [
       "AST",
       "4.2",
-      "54th"
+      "56th"
      ],
      [
       "FG%",
@@ -2710,23 +2710,23 @@
    "season": [
     [
      "PTS",
-     "24.5"
+     "24.8"
     ],
     [
      "REB",
-     "2.7"
+     "2.6"
     ],
     [
      "AST",
-     "5.2"
+     "5.0"
     ],
     [
      "FG%",
-     "45.7"
+     "46.2"
     ],
     [
      "3P%",
-     "32.9"
+     "33.3"
     ],
     [
      "STL",
@@ -2739,23 +2739,23 @@
     "stats": [
      [
       "PTS",
-      "24.5",
-      "15th"
+      "24.8",
+      "13th"
      ],
      [
       "REB",
-      "2.7",
-      "Tied-210th"
+      "2.6",
+      "Tied-220th"
      ],
      [
       "AST",
-      "5.2",
-      "36th"
+      "5.0",
+      "39th"
      ],
      [
       "FG%",
-      "45.7",
-      "80th"
+      "46.2",
+      "78th"
      ]
     ]
    },
@@ -2844,7 +2844,7 @@
      [
       "PTS",
       "25.6",
-      "8th"
+      "9th"
      ],
      [
       "REB",
@@ -2854,12 +2854,12 @@
      [
       "AST",
       "5.1",
-      "37th"
+      "36th"
      ],
      [
       "FG%",
       "49.4",
-      "44th"
+      "42nd"
      ]
     ]
    },
@@ -3056,10 +3056,10 @@
    "espnId": "5037871",
    "experience": "2nd Season",
    "injury": {
-    "comment": "Harper (ankle) is questionable for Tuesday's game versus Cleveland, Jared Weiss of The Athletic reports.",
-    "date": "2026-12-14",
-    "returnDate": "2026-12-15",
-    "status": "Day-To-Day",
+    "comment": "Harper (ankle) won't play in Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
+    "date": "2026-12-15",
+    "returnDate": "2026-12-16",
+    "status": "Out",
     "type": "Ankle"
    },
    "jersey": "2",
@@ -3097,22 +3097,22 @@
      [
       "PTS",
       "18.9",
-      "38th"
+      "39th"
      ],
      [
       "REB",
       "4.9",
-      "85th"
+      "86th"
      ],
      [
       "AST",
       "4.3",
-      "53rd"
+      "55th"
      ],
      [
       "FG%",
       "53.2",
-      "21st"
+      "20th"
      ]
     ]
    },
@@ -3464,7 +3464,7 @@
    "career": [
     [
      "PTS",
-     "24.1"
+     "24.2"
     ],
     [
      "REB",
@@ -3499,19 +3499,19 @@
     ],
     [
      "REB",
-     "12.6"
+     "12.7"
     ],
     [
      "AST",
-     "5.2"
+     "5.4"
     ],
     [
      "FG%",
-     "60.1"
+     "60.4"
     ],
     [
      "3P%",
-     "26.7"
+     "25.5"
     ],
     [
      "STL",
@@ -3529,17 +3529,17 @@
      ],
      [
       "REB",
-      "12.6",
+      "12.7",
       "3rd"
      ],
      [
       "AST",
-      "5.2",
-      "34th"
+      "5.4",
+      "30th"
      ],
      [
       "FG%",
-      "60.1",
+      "60.4",
       "6th"
      ]
     ]
@@ -4006,7 +4006,7 @@
     ],
     [
      "3P%",
-     "38.4"
+     "38.3"
     ],
     [
      "STL",
@@ -4021,7 +4021,7 @@
    "season": [
     [
      "PTS",
-     "25.6"
+     "25.3"
     ],
     [
      "REB",
@@ -4029,19 +4029,19 @@
     ],
     [
      "AST",
-     "6.0"
+     "5.9"
     ],
     [
      "FG%",
-     "42.7"
+     "42.5"
     ],
     [
      "3P%",
-     "36.2"
+     "35.9"
     ],
     [
      "STL",
-     "0.9"
+     "0.8"
     ]
    ],
    "statsLabel": "Stats",
@@ -4050,8 +4050,8 @@
     "stats": [
      [
       "PTS",
-      "25.6",
-      "9th"
+      "25.3",
+      "11th"
      ],
      [
       "REB",
@@ -4060,13 +4060,13 @@
      ],
      [
       "AST",
-      "6.0",
-      "21st"
+      "5.9",
+      "22nd"
      ],
      [
       "FG%",
-      "42.7",
-      "103rd"
+      "42.5",
+      "106th"
      ]
     ]
    },
@@ -4551,13 +4551,6 @@
    "draft": "2017: Rd 1, Pk 3 (BOS)",
    "espnId": "4065648",
    "experience": "10th Season",
-   "injury": {
-    "comment": "Tatum (rest) has been ruled out for Monday's game against the Wizards, Jack Simone of BostonSportsJournal.com reports.",
-    "date": "2026-12-15",
-    "returnDate": "2026-12-16",
-    "status": "Day-To-Day",
-    "type": "Rest"
-   },
    "jersey": "0",
    "position": "F",
    "season": [
@@ -4608,7 +4601,7 @@
      [
       "FG%",
       "42.9",
-      "102nd"
+      "101st"
      ]
     ]
    },
@@ -4808,7 +4801,7 @@
     ],
     [
      "3P%",
-     "33.4"
+     "33.3"
     ],
     [
      "STL",
@@ -4823,7 +4816,7 @@
    "season": [
     [
      "PTS",
-     "19.3"
+     "19.6"
     ],
     [
      "REB",
@@ -4835,11 +4828,11 @@
     ],
     [
      "FG%",
-     "39.2"
+     "40.1"
     ],
     [
      "3P%",
-     "16.7"
+     "16.4"
     ],
     [
      "STL",
@@ -4852,8 +4845,8 @@
     "stats": [
      [
       "PTS",
-      "19.3",
-      "37th"
+      "19.6",
+      "35th"
      ],
      [
       "REB",
@@ -4867,8 +4860,8 @@
      ],
      [
       "FG%",
-      "39.2",
-      "128th"
+      "40.1",
+      "126th"
      ]
     ]
    },
@@ -5558,6 +5551,13 @@
    "draft": "2011: Rd 1, Pk 15 (IND)",
    "espnId": "6450",
    "experience": "16th Season",
+   "injury": {
+    "comment": "Leonard (knee) was recalled from the G League's Raptors 905 on Monday.",
+    "date": "2026-12-15",
+    "returnDate": "2026-12-22",
+    "status": "Out",
+    "type": "Knee"
+   },
    "jersey": "2",
    "position": "F",
    "season": [
@@ -5679,11 +5679,11 @@
    "season": [
     [
      "PTS",
-     "21.5"
+     "21.7"
     ],
     [
      "REB",
-     "5.0"
+     "5.2"
     ],
     [
      "AST",
@@ -5691,11 +5691,11 @@
     ],
     [
      "FG%",
-     "52.5"
+     "50.8"
     ],
     [
      "3P%",
-     "41.0"
+     "40.5"
     ],
     [
      "STL",
@@ -5708,23 +5708,23 @@
     "stats": [
      [
       "PTS",
-      "21.5",
-      "26th"
+      "21.7",
+      "24th"
      ],
      [
       "REB",
-      "5.0",
-      "82nd"
+      "5.2",
+      "76th"
      ],
      [
       "AST",
       "4.0",
-      "Tied-58th"
+      "Tied-61st"
      ],
      [
       "FG%",
-      "52.5",
-      "26th"
+      "50.8",
+      "29th"
      ]
     ]
    },
@@ -5771,8 +5771,8 @@
    "espnId": "3916387",
    "experience": "9th Season",
    "injury": {
-    "comment": "The Ravens haven't yet fully closed the door on the possibility of Jackson returning from thumb surgery later this season, Tom Pelissero of Netflix reports.",
-    "date": "2026-12-12",
+    "comment": "Jackson (thumb) hasn't been ruled out from playing again this season despite the fact that Baltimore is essentially eliminated from playoff contention, Jamison Hensley of ESPN reports.",
+    "date": "2026-12-16",
     "returnDate": "2026-12-27",
     "status": "Injured Reserve",
     "type": "Thumb"
@@ -5915,11 +5915,11 @@
     ],
     [
      "FG%",
-     "41.7"
+     "41.8"
     ],
     [
      "3P%",
-     "36.5"
+     "36.6"
     ],
     [
      "STL",
@@ -5934,7 +5934,7 @@
    "season": [
     [
      "PTS",
-     "17.3"
+     "17.9"
     ],
     [
      "REB",
@@ -5942,15 +5942,15 @@
     ],
     [
      "AST",
-     "5.7"
+     "5.8"
     ],
     [
      "FG%",
-     "40.7"
+     "41.6"
     ],
     [
      "3P%",
-     "36.0"
+     "37.4"
     ],
     [
      "STL",
@@ -5963,8 +5963,8 @@
     "stats": [
      [
       "PTS",
-      "17.3",
-      "51st"
+      "17.9",
+      "44th"
      ],
      [
       "REB",
@@ -5973,13 +5973,13 @@
      ],
      [
       "AST",
-      "5.7",
-      "26th"
+      "5.8",
+      "24th"
      ],
      [
       "FG%",
-      "40.7",
-      "117th"
+      "41.6",
+      "Tied-111th"
      ]
     ]
    },
@@ -6050,23 +6050,23 @@
    "season": [
     [
      "PTS",
-     "17.7"
+     "17.5"
     ],
     [
      "REB",
-     "6.7"
+     "6.4"
     ],
     [
      "AST",
-     "6.5"
+     "6.4"
     ],
     [
      "FG%",
-     "51.1"
+     "50.7"
     ],
     [
      "3P%",
-     "39.5"
+     "38.6"
     ],
     [
      "STL",
@@ -6079,23 +6079,23 @@
     "stats": [
      [
       "PTS",
-      "17.7",
-      "45th"
+      "17.5",
+      "47th"
      ],
      [
       "REB",
-      "6.7",
-      "45th"
+      "6.4",
+      "50th"
      ],
      [
       "AST",
-      "6.5",
+      "6.4",
       "15th"
      ],
      [
       "FG%",
-      "51.1",
-      "30th"
+      "50.7",
+      "31st"
      ]
     ]
    },
@@ -6158,7 +6158,7 @@
    "espnId": "3945274",
    "experience": "9th Season",
    "injury": {
-    "comment": "Doncic (calf) is expected to practice Tuesday, and the team is hopeful he'll be cleared to return at some point during the upcoming three-game road trip, Broderick Turner of the Los Angeles Times reports.",
+    "comment": "Doncic (calf) is questionable for Wednesday's game in Minnesota.",
     "date": "2026-12-15",
     "returnDate": "2026-12-16",
     "status": "Day-To-Day",
@@ -6774,17 +6774,17 @@
      [
       "REB",
       "10.7",
-      "9th"
+      "10th"
      ],
      [
       "AST",
       "8.9",
-      "2nd"
+      "Tied-1st"
      ],
      [
       "FG%",
       "53.1",
-      "22nd"
+      "21st"
      ]
     ]
    },
@@ -6835,9 +6835,9 @@
    "espnId": "4432573",
    "experience": "5th Season",
    "injury": {
-    "comment": "Banchero (ankle) is \"progressing well\" in his recovery and has done some on-court work, though head coach Sean Sweeney said Friday that he's still without a timetable to return, Jason Beede of the Orlando Sentinel reports.",
-    "date": "2026-12-04",
-    "returnDate": "2026-12-16",
+    "comment": "Banchero (right high ankle sprain) is out for Wednesday's game against the Cavaliers.",
+    "date": "2026-12-15",
+    "returnDate": "2026-12-23",
     "status": "Out",
     "type": "Ankle"
    },
@@ -7296,7 +7296,7 @@
    "espnId": "4426515",
    "experience": "4th Season",
    "injury": {
-    "comment": "The NFL has lifted the suspension of Nacua, who remains on IR due to knee and toe injuries, Aaron Wilson of KPRC 2 Houston r reports.",
+    "comment": "Nacua (knee/toe) had his three-game suspension lifted Monday and remains on injured reserve, Aaron Wilson of KPRC 2 Houston reports.",
     "date": "2026-12-14",
     "returnDate": "2027-02-15",
     "status": "Injured Reserve",
@@ -7820,7 +7820,7 @@
      [
       "REB",
       "4.2",
-      "Tied-116th"
+      "118th"
      ],
      [
       "AST",
@@ -7830,7 +7830,7 @@
      [
       "FG%",
       "47.4",
-      "67th"
+      "64th"
      ]
     ]
    },
@@ -8145,7 +8145,7 @@
     ],
     [
      "3P%",
-     "42.2"
+     "42.3"
     ],
     [
      "STL",
@@ -8160,7 +8160,7 @@
    "season": [
     [
      "PTS",
-     "28.6"
+     "29.4"
     ],
     [
      "REB",
@@ -8172,11 +8172,11 @@
     ],
     [
      "FG%",
-     "51.9"
+     "52.3"
     ],
     [
      "3P%",
-     "48.0"
+     "48.9"
     ],
     [
      "STL",
@@ -8189,7 +8189,7 @@
     "stats": [
      [
       "PTS",
-      "28.6",
+      "29.4",
       ""
      ],
      [
@@ -8204,8 +8204,8 @@
      ],
      [
       "FG%",
-      "51.9",
-      "27th"
+      "52.3",
+      "25th"
      ]
     ]
    },
@@ -8582,8 +8582,8 @@
    "espnId": "4396993",
    "experience": "7th Season",
    "injury": {
-    "comment": "Haliburton (calf) has been ruled out for Sunday's game against the Pistons, Tony East of Forbes.com reports.",
-    "date": "2026-12-14",
+    "comment": "Haliburton (calf) is questionable for Wednesday's game against the Warriors.",
+    "date": "2026-12-15",
     "returnDate": "2026-12-16",
     "status": "Day-To-Day",
     "type": "Calf"
@@ -8749,12 +8749,12 @@
      [
       "AST",
       "3.3",
-      "76th"
+      "78th"
      ],
      [
       "FG%",
       "53.6",
-      "19th"
+      "18th"
      ]
     ]
    },
@@ -9101,7 +9101,7 @@
     ],
     [
      "3P%",
-     "34.6"
+     "35.4"
     ],
     [
      "STL",
@@ -9116,7 +9116,7 @@
    "season": [
     [
      "PTS",
-     "23.1"
+     "23.2"
     ],
     [
      "REB",
@@ -9128,15 +9128,15 @@
     ],
     [
      "FG%",
-     "60.0"
+     "59.9"
     ],
     [
      "3P%",
-     "44.0"
+     "46.4"
     ],
     [
      "STL",
-     "1.7"
+     "1.6"
     ]
    ],
    "statsLabel": "Stats",
@@ -9145,22 +9145,22 @@
     "stats": [
      [
       "PTS",
-      "23.1",
+      "23.2",
       "19th"
      ],
      [
       "REB",
       "5.7",
-      "66th"
+      "64th"
      ],
      [
       "AST",
       "3.1",
-      "81st"
+      "84th"
      ],
      [
       "FG%",
-      "60.0",
+      "59.9",
       "7th"
      ]
     ]
@@ -9172,5 +9172,5 @@
   }
  },
  "source": "ESPN public data feeds (unofficial; replace with a licensed provider before launch)",
- "updated": "2026-12-15T07:42Z"
+ "updated": "2026-12-16T04:46Z"
 }
