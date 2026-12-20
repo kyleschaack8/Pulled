@@ -141,13 +141,13 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-19T00:00",
-    "name": "NY @ WSH"
+    "date": "2026-12-20T20:00",
+    "name": "WSH @ BKN"
    },
    "note": {
-    "date": "Fri Dec 18",
-    "headline": "Davis (back) has been ruled out for Friday's game against the Knicks.",
-    "story": "Davis was a late addition to the injury report due to back spasms and will miss his first game since Nov. 28. With the veteran big man sidelined, Alex Sarr, Deandre Ayton and Will Riley are all candidates for increased burn. Davis' next chance to play will come Sunday at Brooklyn."
+    "date": "Sat Dec 19",
+    "headline": "Davis (back) is questionable for Sunday's game in Brooklyn.",
+    "story": "Davis missed Friday's 108-105 win over the Knicks due to a back issue, which led to Will Riley drawing the start and AJ Dybantsa seeing an uptick in usage. It'll be more of the same if Davis needs to miss Sunday's game."
    }
   },
   "anthony-edwards": {
@@ -190,8 +190,8 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-19T01:00",
-    "name": "LAL @ MIN"
+    "date": "2026-12-22T01:00",
+    "name": "PHX @ MIN"
    },
    "note": {
     "date": "Thu Oct 29",
@@ -410,18 +410,6 @@
      "url": "https://www.espn.com/nfl/story/_/id/50814226/49ers-chargers-brock-purdy-justin-herbert-tnf"
     },
     {
-     "date": "2026-12-18",
-     "desc": "Purdy finds Juszczyk for his third passing TD",
-     "title": "Purdy finds Juszczyk for his third passing TD",
-     "url": "https://www.espn.com/video/clip/_/id/50814931/purdy-finds-juszczyk-third-passing-td"
-    },
-    {
-     "date": "2026-12-18",
-     "desc": "Purdy throws dart to Kittle to extend 49ers' lead",
-     "title": "Purdy throws dart to Kittle to extend 49ers' lead",
-     "url": "https://www.espn.com/video/clip/_/id/50814480/purdy-throws-dart-kittle-extend-49ers-lead"
-    },
-    {
      "date": "2026-12-13",
      "desc": "Brock Purdy opens up about being present for birth of 2nd child",
      "title": "Brock Purdy opens up about being present for birth of 2nd child",
@@ -438,6 +426,18 @@
      "desc": "What separates Brock Purdy from the other NFL MVP candidates?",
      "title": "What separates Brock Purdy from the other NFL MVP candidates?",
      "url": "https://www.espn.com/video/clip/_/id/50713982/what-separates-brock-purdy-other-nfl-mvp-candidates"
+    },
+    {
+     "date": "2026-12-07",
+     "desc": "Brock Purdy made it from the Bay Area to the East Coast after the birth of his daughter Friday night to lead the Niners to a win over the Giants.",
+     "title": "Brock Purdy caps whirlwind weekend by leading 49ers to win",
+     "url": "https://www.espn.com/nfl/story/_/id/50708996/brock-purdy-whirlwind-weekend-49ers-win-giants"
+    },
+    {
+     "date": "2026-12-06",
+     "desc": "Brock Purdy, listed as questionable for Sunday's game against the Giants as he awaited the birth of his second child, has arrived in N.J. and is set to play.",
+     "title": "49ers' Brock Purdy arrives in New Jersey, to play Sunday vs. Giants",
+     "url": "https://www.espn.com/nfl/story/_/id/50697464/49ers-purdy-arrives-new-jersey-play-sun-vs-giants"
     }
    ],
    "nextGame": {
@@ -515,8 +515,8 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-19T00:30",
-    "name": "CLE @ DET"
+    "date": "2026-12-21T01:00",
+    "name": "DET @ BOS"
    },
    "note": {
     "date": "Thu Dec 10",
@@ -526,6 +526,12 @@
   },
   "caleb-williams": {
    "news": [
+    {
+     "date": "2026-12-20",
+     "desc": "Caleb Williams takes off for a 24-yard Bears rushing TD",
+     "title": "Caleb Williams takes off for a 24-yard Bears rushing TD",
+     "url": "https://www.espn.com/video/clip/_/id/50833313/caleb-williams-takes-24-yard-bears-rushing-td"
+    },
     {
      "date": "2026-12-14",
      "desc": "Bears QB Caleb Williams and Luther Burden may have produced the top TD of 2027. Here's how.",
@@ -555,12 +561,6 @@
      "desc": "QB Caleb Williams and WR Rome Odunze leaned on their chemistry and trust to secure Chicago's ninth win of the season.",
      "title": "QB Caleb Williams, WR Rome Odunze's chemistry helps Bears stun Lions",
      "url": "https://www.espn.com/nfl/story/_/id/50608495/qb-caleb-williams-wr-rome-odunze-chemistry-helps-bears-stun-lions"
-    },
-    {
-     "date": "2026-11-27",
-     "desc": "Caleb Williams turned into the 'Iceman' once again to give the Bears a dramatic late win over the Lions.",
-     "title": "Caleb Williams' late TD to Rome Odunze gives Bears dramatic win over Lions",
-     "url": "https://www.espn.com/nfl/story/_/id/50605750/jahmyr-gibbs-lions-caleb-williams-bears-thanksgiving-game"
     }
    ],
    "nextGame": {
@@ -568,9 +568,9 @@
     "name": "CHI @ BUF"
    },
    "note": {
-    "date": "Sun Dec 13",
-    "headline": "Williams completed 13 of 25 passes for 222 yards with two touchdowns and one interception and rushed five times for 20 yards in the Bears' 29-23 win over the Dolphins on Sunday.",
-    "story": "Williams had plenty of trouble with his efficiency for the second straight week, and he's now completed just 50.8 percent of his passes in the last pair of contests. However, Williams continued to do enough to lead the Bears to victory Sunday, and he extended his streak of games with multiple touchdown passes to five thanks in part to a wild 58-yard scoring heave that caromed off the hands of both Bears and Dolphins players before landing in the hands of Luther Burden, who raced down the left sideline into the end zone early in the third quarter. Williams may need to be appreciably sharper in "
+    "date": "Sat Dec 19",
+    "headline": "Williams completed 26 of 36 passes for 391 yards with one touchdown and no interceptions and added five rushes for 48 yards and another score in the Bears' 34-28 loss to the Bills on Saturday.",
+    "story": "Williams staked the Bears to an early 14-0 lead by leading a pair of 70-plus-yard drives, the second of which he capped off with a 24-yard touchdown scramble. After the Bills scored 24 unanswered points, Williams would helm another 74-yard scoring march that culminated in a D'Andre Swift two-yard touchdown run before the third-year signal-caller threw a seven-yard TD pass to Luther Burden to bring Chicago within three. While the Bears ultimately fell short, Williams finished with a new single-game career high in passing yards and his fourth 300-yard effort of the campaign overall. Williams now"
    }
   },
   "cam-ward": {
@@ -705,8 +705,8 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-19T00:00",
-    "name": "OKC @ CHA"
+    "date": "2026-12-21T00:00",
+    "name": "OKC @ ATL"
    },
    "note": {
     "date": "Fri Oct 30",
@@ -716,12 +716,6 @@
   },
   "christian-mccaffrey": {
    "news": [
-    {
-     "date": "2026-12-18",
-     "desc": "Christian McCaffrey races up sideline for 50-yard TD",
-     "title": "Christian McCaffrey races up sideline for 50-yard TD",
-     "url": "https://www.espn.com/video/clip/_/id/50814195/christian-mccaffrey-races-sideline-50-yard-td"
-    },
     {
      "date": "2026-11-16",
      "desc": "Christian McCafffrey, Jahmyr Gibbs and Patrick Mahomes put fantasy teams on their back in Week 10, while Jonathan Taylor and the Packers and Panthers' passing games had quiet days.",
@@ -846,40 +840,40 @@
   "cooper-flagg": {
    "news": [
     {
-     "date": "2026-12-18",
-     "desc": "Cooper Flagg gets up for alley-oop jam, LeBron responds immediately with and-1",
-     "title": "Cooper Flagg gets up for alley-oop jam, LeBron responds immediately with and-1",
-     "url": "https://www.espn.com/video/clip/_/id/50813975/cooper-flagg-gets-alley-oop-jam-lebron-responds-immediately-1"
+     "date": "2026-12-20",
+     "desc": "Dallas star Cooper Flagg, 19, who checked out with 5:05 remaining, had 48 points, seven rebounds, eight assists, three steals and two blocks Saturday night, helping the Mavericks to a 128-107 victory over the Chicago Bulls at American Airlines Center.",
+     "title": "In final outing as teenager, Cooper Flagg pours in 48 points in Mavericks win",
+     "url": "https://www.espn.com/nba/story/_/id/50835272/cooper-flagg-authors-48-point-night-mavericks-victory"
     },
     {
-     "date": "2026-12-17",
-     "desc": "Cooper Flagg fights off defender for and-1",
-     "title": "Cooper Flagg gets the hoop and the harm",
-     "url": "https://www.espn.com/video/clip/_/id/50805113/cooper-flagg-gets-hoop-harm"
+     "date": "2026-12-20",
+     "desc": "Cooper Flagg puts up 48 points to power Mavs past Bulls",
+     "title": "Cooper Flagg puts up 48 points to power Mavs past Bulls",
+     "url": "https://www.espn.com/video/clip/_/id/50834210/cooper-flagg-puts-48-points-power-mavs-bulls"
     },
     {
-     "date": "2026-12-17",
-     "desc": "Cooper Flagg skies for big jam",
-     "title": "Cooper Flagg rocks the rim with powerful slam dunk",
-     "url": "https://www.espn.com/video/clip/_/id/50804180/cooper-flagg-rocks-rim-powerful-slam-dunk"
+     "date": "2026-12-20",
+     "desc": "Cooper Flagg slams it home with authority",
+     "title": "Cooper Flagg rocks the rim with jam",
+     "url": "https://www.espn.com/video/clip/_/id/50834136/cooper-flagg-rocks-rim-jam"
     },
     {
-     "date": "2026-12-17",
-     "desc": "Cooper Flagg throws down alley-oop dunk on the fast break for the Mavs",
-     "title": "Cooper Flagg throws down alley-oop dunk on the fast break for the Mavs",
-     "url": "https://www.espn.com/video/clip/_/id/50804083/cooper-flagg-throws-alley-oop-dunk-fast-break-mavs"
+     "date": "2026-12-20",
+     "desc": "Cooper Flagg elevates for flush",
+     "title": "Cooper Flagg elevates for flush",
+     "url": "https://www.espn.com/video/clip/_/id/50834116/cooper-flagg-elevates-flush"
     },
     {
-     "date": "2026-12-11",
-     "desc": "Cooper Flagg rocks the rim with flush",
-     "title": "Cooper Flagg rocks the rim with flush",
-     "url": "https://www.espn.com/video/clip/_/id/50747930/cooper-flagg-rocks-rim-flush"
+     "date": "2026-12-20",
+     "desc": "Cooper Flagg skies for big dunk",
+     "title": "Cooper Flagg skies for big dunk",
+     "url": "https://www.espn.com/video/clip/_/id/50834106/cooper-flagg-skies-big-dunk"
     },
     {
-     "date": "2026-12-11",
-     "desc": "Cooper Flagg goes through two Blazers defenders for big jam",
-     "title": "Cooper Flagg goes through two Blazers defenders for big jam",
-     "url": "https://www.espn.com/video/clip/_/id/50747334/cooper-flagg-goes-two-blazers-defenders-big-jam"
+     "date": "2026-12-20",
+     "desc": "Cooper Flagg elevates for jam",
+     "title": "Cooper Flagg elevates for jam",
+     "url": "https://www.espn.com/video/clip/_/id/50834065/cooper-flagg-elevates-jam"
     }
    ],
    "nextGame": {
@@ -887,9 +881,9 @@
     "name": "CHI @ DAL"
    },
    "note": {
-    "date": "Thu Dec 17",
-    "headline": "Flagg finished with 19 points (7-20 FG, 1-4 3Pt, 4-4 FT), 13 rebounds, 13 assists, one steal and two blocks over 39 minutes in Thursday's 111-108 loss to Philadelphia.",
-    "story": "Flagg recorded his first career triple-double, becoming the sixth player in NBA history to accomplish that feat before the age of 20. The 19-year-old has played well overall during the 2026-27 campaign and is now averaging 25.8 points, 6.8 rebounds, 7.7 assists, 2.2 steals and 1.0 blocks across 35.0 minutes per outing in 25 regular-season appearances. Turnovers have been an issue, as evidenced by the 10 he had Thursday night. Flagg has also struggled from deep, shooting just 29.6 percent."
+    "date": "Sat Dec 19",
+    "headline": "Flagg erupted for 48 points (18-24 FG, 2-5 3Pt, 10-12 FT), seven rebounds, eight assists, three steals and two blocks over 33 minutes in Saturday's 128-107 win over the Bulls.",
+    "story": "In Flagg's final game as a teenager, he passed LeBron James for the most 40/5/5 games by a teenager in NBA history, and he notched his fourth 45-point performance. He ranks No. 3 overall on the season with averages of 26.6 points, 6.8 rebounds, 7.7 assists, 1.5 triples, 2.2 steals and 1.0 blocks per game on 48.7 percent shooting from the field and 87.8 percent at the line."
    }
   },
   "corbin-carroll": {
@@ -994,8 +988,8 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-19T01:00",
-    "name": "PHX @ MIL"
+    "date": "2026-12-20T21:00",
+    "name": "PHX @ MEM"
    },
    "note": {
     "date": "Fri Dec 18",
@@ -1013,9 +1007,9 @@
     },
     {
      "date": "2026-12-19",
-     "desc": "Already thin entering Friday's game against the Hornets, the Thunder lost guard Ajay Mitchell to an apparent left leg injury late in the second quarter.",
-     "title": "Injury-ravaged Thunder's Ajay Mitchell carried off with apparent leg injury",
-     "url": "https://www.espn.com/nba/story/_/id/50822800/thunder-ajay-mitchell-carried-court-apparent-leg-injury"
+     "desc": "Thunder guard Ajay Mitchell is out for the rest of the season after tearing the ACL and MCL in his left knee.",
+     "title": "Thunder lose Ajay Mitchell for season with torn ACL, MCL",
+     "url": "https://www.espn.com/nba/story/_/id/50829048/thunder-lose-ajay-mitchell-season-torn-acl-mcl"
     },
     {
      "date": "2026-12-19",
@@ -1043,8 +1037,8 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-19T00:30",
-    "name": "CLE @ DET"
+    "date": "2026-12-20T23:00",
+    "name": "UTAH @ CLE"
    },
    "note": {
     "date": "Fri Dec 18",
@@ -1129,8 +1123,8 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-19T01:00",
-    "name": "CHI @ SA"
+    "date": "2026-12-21T00:00",
+    "name": "SA @ NO"
    },
    "note": {
     "date": "Sat Dec 19",
@@ -1223,8 +1217,8 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-19T01:00",
-    "name": "LAC @ MIA"
+    "date": "2026-12-20T23:00",
+    "name": "SAC @ MIA"
    },
    "note": {
     "date": "Fri Dec 18",
@@ -1249,6 +1243,12 @@
   },
   "ja-morant": {
    "news": [
+    {
+     "date": "2026-12-20",
+     "desc": "Ja Morant gets the basket plus the foul",
+     "title": "Ja Morant fights off defender for and-1",
+     "url": "https://www.espn.com/video/clip/_/id/50832827/ja-morant-fights-defender-1"
+    },
     {
      "date": "2026-12-18",
      "desc": "Ja Morant throws down big slam vs. Indiana Pacers",
@@ -1278,12 +1278,6 @@
      "desc": "Nuggets center Nikola Jokic and Trail Blazers guard Ja Morant were both ejected following a late-game scuffle that spilled over into the Portland bench Tuesday night.",
      "title": "Nuggets' Nikola Jokic, Trail Blazers' Ja Morant ejected after late-game scuffle",
      "url": "https://www.espn.com/nba/story/_/id/50796402/nuggets-nikola-jokic-trail-blazers-ja-morant-ejected-late-game-scuffle"
-    },
-    {
-     "date": "2026-12-15",
-     "desc": "Two Chilean men have pleaded guilty to the 2024 home burglaries of Bengals QB Joe Burrow and ex-Grizzlies guard Ja Morant.",
-     "title": "Two Chilean men plead guilty to burglary of Burrow, Morant homes",
-     "url": "https://www.espn.com/nfl/story/_/id/50791619/two-chilean-men-plead-guilty-burglary-burrow-morant-homes"
     }
    ],
    "nextGame": {
@@ -1291,9 +1285,9 @@
     "name": "POR @ CHA"
    },
    "note": {
-    "date": "Fri Dec 18",
-    "headline": "Morant contributed 21 points (10-17 FG, 1-4 3Pt), five rebounds, 13 assists and two steals in 36 minutes during Thursday's 108-100 win over Indiana.",
-    "story": "Morant has scored at least 20 points in three consecutive contests, averaging 20.7 points, 8.0 assists, 4.3 rebounds and 1.7 steals in 36.3 minutes over that stretch as he continues to regain his form following a hamstring injury."
+    "date": "Sat Dec 19",
+    "headline": "Morant tallied 31 points (11-19 FG, 4-7 3Pt, 5-5 FT), three rebounds, seven assists and one steal in 39 minutes during Saturday's 119-108 overtime win over the Hornets.",
+    "story": "Morant scored a season- and game-high 31 points on an efficient night from all over the court. It's his first 30-point outing as a Blazer, topping his previous season high of 26 points he notched against his former team, Memphis, on Dec. 5. Morant is rounding into form over his last four outings, posting averages of 23.3 points, 4.0 rebounds, 7.8 assists, 1.5 steals and 2.0 threes on 55.2/40.0/100.0 shooting splits across 37.1 minutes."
    }
   },
   "jackson-chourio": {
@@ -1394,8 +1388,8 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-19T00:00",
-    "name": "NY @ WSH"
+    "date": "2026-12-22T00:00",
+    "name": "NY @ CLE"
    },
    "note": {
     "date": "Fri Dec 18",
@@ -1590,8 +1584,8 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-19T00:30",
-    "name": "UTAH @ BOS"
+    "date": "2026-12-21T01:00",
+    "name": "DET @ BOS"
    },
    "note": {
     "date": "Fri Dec 18",
@@ -1700,40 +1694,40 @@
   "josh-allen": {
    "news": [
     {
-     "date": "2026-12-14",
-     "desc": "What did Josh Allen, Bills prove in win over Packers?",
-     "title": "What did Josh Allen, Bills prove in win over Packers?",
-     "url": "https://www.espn.com/video/clip/_/id/50779481/what-did-josh-allen-bills-prove-win-packers"
+     "date": "2026-12-20",
+     "desc": "Ex-Bears WR DJ Moore had two TD catches for the Bills, who scored 24 unanswered after a slow start.",
+     "title": "Josh Allen fires 4 TD passes as Bills edge Bears, win AFC East",
+     "url": "https://www.espn.com/nfl/story/_/id/50832416/bears-bills-josh-allen-caleb-williams"
+    },
+    {
+     "date": "2026-12-20",
+     "desc": "Josh Allen pads the Bills' lead with a fourth TD pass to Keon Coleman",
+     "title": "Josh Allen pads the Bills' lead with a fourth TD pass to Keon Coleman",
+     "url": "https://www.espn.com/video/clip/_/id/50834682/josh-allen-pads-bills-lead-fourth-td-pass-keon-coleman"
+    },
+    {
+     "date": "2026-12-20",
+     "desc": "Josh Allen and DJ Moore connect again to put Bills ahead",
+     "title": "Josh Allen and DJ Moore connect again to put Bills ahead",
+     "url": "https://www.espn.com/video/clip/_/id/50834341/josh-allen-dj-moore-connect-again-put-bills-ahead"
+    },
+    {
+     "date": "2026-12-20",
+     "desc": "Josh Allen slings it to DJ Moore for a Bills touchdown",
+     "title": "Josh Allen slings it to DJ Moore for a Bills touchdown",
+     "url": "https://www.espn.com/video/clip/_/id/50833464/josh-allen-slings-dj-moore-bills-touchdown"
+    },
+    {
+     "date": "2026-12-19",
+     "desc": "Many NFL players hoisted a state championship trophy, but these stars surprisingly never achieved the feat.",
+     "title": "Patrick Mahomes, Josh Allen among NFL stars to never win a high school state title",
+     "url": "https://www.espn.com/nfl/story/_/id/50821092/nfl-stars-high-school-state-title"
     },
     {
      "date": "2026-12-14",
      "desc": "Josh Allen threw for 256 yards and four touchdowns, adding a game-winning 1-yard rushing score with 21 seconds left to bring the Bills all the way back from a 17-point second-half deficit against the Packers and rectify last week's loss to the Patriots.",
      "title": "'Nothing wrong with Josh Allen': Bills QB leads comeback win over Packers",
      "url": "https://www.espn.com/nfl/story/_/id/50777875/bills-qb-josh-allen-leads-comeback-win-packers"
-    },
-    {
-     "date": "2026-12-14",
-     "desc": "Jaxon Smith-Njigba, Chuba Hubbard and Josh Allen propelled fantasy teams in Week 14, while Kenneth Walker III and DeVonta Smith were among the biggest disappointments.",
-     "title": "Fantasy winners and losers: JSN, Hubbard come up big; Walker III, Smith flop",
-     "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50774344/nfl-week-14-fantasy-football-winners-losers-injuries-rankings-more"
-    },
-    {
-     "date": "2026-12-08",
-     "desc": "The production of Buffalo's quarterback is down after a hot start to the season.",
-     "title": "What's going on with Josh Allen? And can the Bills' QB return to MVP form?",
-     "url": "https://www.espn.com/nfl/story/_/id/50716418/bills-josh-allen-struggles-december-production"
-    },
-    {
-     "date": "2026-12-07",
-     "desc": "Joe Brady stood by his decision to try a fourth-and-goal sneak with Josh Allen rather than a field goal in the closing minutes Sunday with Buffalo down by just two points.",
-     "title": "Bills' Joe Brady: No regrets not trying go-ahead field goal against Patriots",
-     "url": "https://www.espn.com/nfl/story/_/id/50710552/bills-joe-brady-stands-late-decisions-patriots"
-    },
-    {
-     "date": "2026-12-01",
-     "desc": "As the number of teams shrink, the number of stars available in Knockout leagues grows. Here are the ones to get.",
-     "title": "Allen, Chase, Likely and more Knockout league pickups for Week 13",
-     "url": "https://www.espn.com/fantasy/football/story/_/id/50654856/2026-fantasy-football-knockout-leagues-pickups-week-13"
     }
    ],
    "nextGame": {
@@ -1741,9 +1735,9 @@
     "name": "CHI @ BUF"
    },
    "note": {
-    "date": "Sun Dec 13",
-    "headline": "Allen completed 28 of 34 passes for 256 yards, four touchdowns and one interception in Sunday's 40-37 win over the Packers. He added 10 rushing attempts for 49 yards and a touchdown.",
-    "story": "Allen gave the Bills a 7-3 lead with a 13-yard touchdown pass to James Cook, but the star QB was picked off in the second quarter as the Packers responded with 20 unanswered points. He bounced back with a five-yard touchdown pass to Khalil Shakir in the final seconds of the first half, which was Allen's 238th regular-season touchdown pass, passing Jim Kelly for the most in franchise history. Allen added a nine-yard touchdown pass to DJ Moore in the third quarter and a 10-yard TD to Tyrell Shavers in the fourth quarter, then gave the Bills their first lead since 7-3 with a one-yard rushing touc"
+    "date": "Sat Dec 19",
+    "headline": "Allen completed 17 of 28 passes for 296 yards with four touchdowns and one interception while adding seven rushes for 47 yards in the Bills' 34-28 win over the Bears on Saturday. He added a two-point conversion run.",
+    "story": "Allen began the Bills' comeback from an early 14-0 deficit by capping off a late first-quarter drive with a 22-yard touchdown pass to DJ Moore. He'd go back to Moore from four yards out late in the third quarter and added a two-point conversion run after the score, and the prolific signal-caller capped off the night with 36- and 10-yard scoring strikes to Khalil Shakir and Keon Coleman, respectively. Allen's one pick came at the Bears' 10-yard line with 25 seconds remaining in the first half, but it didn't lead to any Chicago points. Allen has back-to-back four-touchdown tallies through the ai"
    }
   },
   "juan-soto": {
@@ -1786,12 +1780,6 @@
   "justin-herbert": {
    "news": [
     {
-     "date": "2026-12-18",
-     "desc": "Justin Herbert delivers a Chargers TD under duress to Charlie Kolar",
-     "title": "Justin Herbert delivers a Chargers TD under duress to Charlie Kolar",
-     "url": "https://www.espn.com/video/clip/_/id/50814239/justin-herbert-delivers-chargers-td-duress-charlie-kolar"
-    },
-    {
      "date": "2026-12-17",
      "desc": "After the firing of its offensive coordinator, the Los Angeles offense looked impressive in its first game under Shane Day.",
      "title": "Can Shane Day keep Chargers' offense, Justin Herbert rolling against 49ers?",
@@ -1820,6 +1808,12 @@
      "desc": "Chargers quarterback Justin Herbert will start Sunday's game against the Buccaneers.",
      "title": "Chargers QB Justin Herbert ready for return, to start vs. Buccaneers",
      "url": "https://www.espn.com/nfl/story/_/id/50693557/sources-chargers-qb-herbert-return-buccaneers"
+    },
+    {
+     "date": "2026-12-03",
+     "desc": "Chargers quarterback Justin Herbert returned to practice on a limited basis on Wednesday but still hasn't cleared concussion protocol.",
+     "title": "Chargers QB Justin Herbert returns to practice on limited basis",
+     "url": "https://www.espn.com/nfl/story/_/id/50670317/chargers-qb-justin-herbert-returns-practice-limited-basis"
     }
    ],
    "nextGame": {
@@ -1921,8 +1915,8 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-19T00:00",
-    "name": "GS @ TOR"
+    "date": "2026-12-20T20:30",
+    "name": "HOU @ TOR"
    },
    "note": {
     "date": "Thu Dec 17",
@@ -1970,13 +1964,13 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-19T01:00",
-    "name": "HOU @ MEM"
+    "date": "2026-12-20T20:30",
+    "name": "HOU @ TOR"
    },
    "note": {
     "date": "Sat Dec 19",
     "headline": "Durant closed with 16 points (6-8 FG, 0-1 3Pt, 4-5 FT), one rebound, three assists and two steals in 29 minutes during Friday's 131-104 victory over Memphis.",
-    "story": "Durant saw his four-game streak of scoring at least 20 points come to an end, though Houston didn't need the veteran to shoulder a particularly large offensive workload in a comfortable win. His scoring volume varies depending on the contributions of the Rockets' other offensive weapons, but his efficiency remains excellent. Durant is averaging 21.5 points, 4.9 rebounds and 3.9 assists per game while shooting 51.3 percent from the field and 39.8 percent from three this season."
+    "story": "Durant saw his four-game streak of scoring at least 20 points come to an end, though Houston didn't need the veteran forward to shoulder a particularly large offensive workload in a comfortable win. His scoring volume varies depending on the contributions of the Rockets' other offensive weapons, but his efficiency remains excellent. Durant is averaging 21.5 points, 4.9 rebounds and 3.9 assists per game while shooting 51.3 percent from the field and 39.8 percent from three this season."
    }
   },
   "lamar-jackson": {
@@ -2031,16 +2025,10 @@
   "lamelo-ball": {
    "news": [
     {
-     "date": "2026-12-18",
-     "desc": "Updated fantasy basketball rankings for points leagues: Wemby is No. 1, Clippers/Nuggets trade shakes things up.",
-     "title": "Fantasy hoops points league rankings update: Wemby takes the top spot over Jokic",
-     "url": "https://www.espn.com/fantasy/basketball/story/_/id/49960162/fantasy-basketball-points-league-rankings-2026-27-nba-season"
-    },
-    {
-     "date": "2026-12-18",
-     "desc": "Updated fantasy basketball rankings for H2H category and roto leagues reflect Donovan Mitchell's across-the-board contributions.",
-     "title": "Fantasy basketball Category and Roto rankings: Donovan Mitchell climbs into top 5",
-     "url": "https://www.espn.com/fantasy/basketball/story/_/id/49959975/fantasy-basketball-roto-category-league-rankings-2026-27-nba-season"
+     "date": "2026-12-19",
+     "desc": "Jim McCormick breaks down Saturday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+     "title": "Fantasy basketball adds, NBA bets: Jalen Suggs, Quentin Grimes are top streamers",
+     "url": "https://www.espn.com/fantasy/basketball/story/_/id/50827607/fantasy-basketball-tips-nba-betting-picks-today"
     },
     {
      "date": "2026-12-17",
@@ -2065,11 +2053,17 @@
      "desc": "LaMelo Ball cashes a deep trey for the Wolves",
      "title": "LaMelo Ball cashes a deep trey for the Wolves",
      "url": "https://www.espn.com/video/clip/_/id/50806073/lamelo-ball-cashes-deep-trey-wolves"
+    },
+    {
+     "date": "2026-12-17",
+     "desc": "LaMelo Ball drains a logo 3 for the Wolves",
+     "title": "LaMelo Ball drains a logo 3 for the Wolves",
+     "url": "https://www.espn.com/video/clip/_/id/50805913/lamelo-ball-drains-logo-3-wolves"
     }
    ],
    "nextGame": {
-    "date": "2026-12-19T01:00",
-    "name": "LAL @ MIN"
+    "date": "2026-12-22T01:00",
+    "name": "PHX @ MIN"
    },
    "note": {
     "date": "Fri Dec 18",
@@ -2129,6 +2123,12 @@
   "luka-doncic": {
    "news": [
     {
+     "date": "2026-12-20",
+     "desc": "Denver's newly acquired trio of veterans are set to make their Nuggets debuts Saturday night against the Lakers.",
+     "title": "Nuggets' newcomers to make team debut vs. Lakers; Doncic ruled out",
+     "url": "https://www.espn.com/nba/story/_/id/50829165/hachimura-jones-dunn-make-nuggets-debut-vs-lakers"
+    },
+    {
      "date": "2026-12-18",
      "desc": "The Lakers' star is averaging 36, 7 and 8, with the third-highest usage rate in NBA history. Even if Doncic can successfully sustain playing this way ... should the Lakers even want him to?",
      "title": "Why Luka Doncic's dominance is historic -- but dangerous",
@@ -2142,13 +2142,13 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-19T01:00",
-    "name": "LAL @ MIN"
+    "date": "2026-12-20T02:00",
+    "name": "LAL @ DEN"
    },
    "note": {
-    "date": "Fri Dec 18",
-    "headline": "Doncic supplied 42 points (14-27 FG, 6-16 3Pt, 8-10 FT), 11 assists, eight rebounds and one steal across 37 minutes in Friday's 131-116 win over Minnesota.",
-    "story": "Doncic provided a well-rounded line Friday while dropping 42 points for a second straight game against Minnesota. The superstar point guard also tied for the team lead in rebounds and paced all players in assists, dishing out 11 dimes for the second time over his last four appearances. He's reached the 40-point threshold three times in that four-game span, during which he's racked up two double-doubles and a triple-double."
+    "date": "Sat Dec 19",
+    "headline": "Doncic has been ruled out for Saturday's game against the Nuggets due to a right calf contusion, Dave McMenamin of ESPN.com reports.",
+    "story": "Doncic has given the Lakers 42 points in each of his last two appearances, but a bruised calf will keep him from playing in the second half of this back-to-back set. Collin Sexton and Quentin Grimes should see additional minutes as a result; meanwhile, Austin Reaves figures to take over as the main playmaker."
    }
   },
   "malik-nabers": {
@@ -2336,9 +2336,9 @@
     "name": "LAL @ DEN"
    },
    "note": {
-    "date": "Thu Dec 17",
-    "headline": "Jokic ended with 29 points (12-20 FG, 2-5 3Pt, 3-5 FT), 11 rebounds, nine assists, two steals and one block over 39 minutes in Thursday's 122-115 loss to Atlanta.",
-    "story": "Jokic fell one assist shy of his seventh triple-double of the 2026-27 campaign. However, it still wasn't the best showing from the multi-time MVP, who tied his career high of 10 turnovers. Jokic is having a down year compared to 2025-26, averaging 24.3 points, 10.4 rebounds and 8.8 assists across 36.4 minutes per outing in 25 regular-season appearances. It may be difficult for him to get on track anytime soon, especially if there are more changes to the roster on the horizon."
+    "date": "Sat Dec 19",
+    "headline": "Jokic posted 18 points (5-12 FG, 1-3 3Pt, 7-8 FT), four rebounds, seven assists and one steal across 37 minutes during Saturday's 114-106 loss to the Lakers.",
+    "story": "Jokic's production on the glass has been somewhat disappointing lately, as he's grabbed five or fewer rebounds in four of his last five appearances, averaging just 5.8 boards per game over that stretch. The Serbian big man has also registered only one double-double in those five outings. While there's little reason to be concerned about Jokic's long-term fantasy outlook, his recent performances have fallen short of his usual standards. He's averaging 24.0 points, 10.2 rebounds and 8.7 assists per game this season."
    }
   },
   "paolo-banchero": {
@@ -2381,8 +2381,8 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-19T00:30",
-    "name": "ORL @ BKN"
+    "date": "2026-12-20T00:00",
+    "name": "ORL @ ATL"
    },
    "note": {
     "date": "Tue Dec 15",
@@ -2393,16 +2393,28 @@
   "patrick-mahomes": {
    "news": [
     {
-     "date": "2026-12-17",
-     "desc": "Chiefs QB Patrick Mahomes expects to play vs. the Patriots, and he said he doesn't anticipate that he'll have any limitations despite straining his hamstring.",
-     "title": "Chiefs' Patrick Mahomes (hamstring) expects to play Monday against Patriots",
-     "url": "https://www.espn.com/nfl/story/_/id/50811759/chiefs-mahomes-hamstring-expects-play-monday-vs-patriots"
+     "date": "2026-12-20",
+     "desc": "The Red Raider alum and diehard fan expressed his disappointment via emoji after his squad came up short in an instant classic.",
+     "title": "Patrick Mahomes leads top reactions to wild Texas Tech-Miami finish",
+     "url": "https://www.espn.com/college-football/story/_/id/50835236/texas-tech-miami-social-reaction-patrick-mahomes"
+    },
+    {
+     "date": "2026-12-19",
+     "desc": "Many NFL players hoisted a state championship trophy, but these stars surprisingly never achieved the feat.",
+     "title": "Patrick Mahomes, Josh Allen among NFL stars to never win a high school state title",
+     "url": "https://www.espn.com/nfl/story/_/id/50821092/nfl-stars-high-school-state-title"
     },
     {
      "date": "2026-12-17",
      "desc": "Why Taylor Lewan, Adam Schefter aren't counting out Patrick Mahomes",
      "title": "Why Taylor Lewan, Adam Schefter aren't counting out Patrick Mahomes",
      "url": "https://www.espn.com/video/clip/_/id/50809249/why-taylor-lewan-adam-schefter-counting-patrick-mahomes"
+    },
+    {
+     "date": "2026-12-17",
+     "desc": "Chiefs QB Patrick Mahomes expects to play vs. the Patriots, and he said he doesn't anticipate that he'll have any limitations despite straining his hamstring.",
+     "title": "Chiefs' Patrick Mahomes (hamstring) expects to play Monday against Patriots",
+     "url": "https://www.espn.com/nfl/story/_/id/50811759/chiefs-mahomes-hamstring-expects-play-monday-vs-patriots"
     },
     {
      "date": "2026-12-14",
@@ -2415,18 +2427,6 @@
      "desc": "Mahomes has been pressured on 35% of his dropbacks this season, yet has been sacked a league-low 14 times.",
      "title": "How Kansas City Chiefs QB Patrick Mahomes became the NFL's toughest to sack",
      "url": "https://www.espn.com/nfl/story/_/id/50744032/chiefs-qb-patrick-mahomes-sacks-pressure-legs-injury"
-    },
-    {
-     "date": "2026-12-04",
-     "desc": "Despite throwing two interceptions, Patrick Mahomes and the defense pulled off a fourth-quarter win over the Rams.",
-     "title": "Patrick Mahomes, Kenneth Walker lead Chiefs to 17-10 win over Rams",
-     "url": "https://www.espn.com/nfl/story/_/id/50679770/2026-nfl-week-13-rams-chiefs-mahomes-stafford"
-    },
-    {
-     "date": "2026-12-01",
-     "desc": "Kansas City traded up for Patrick Mahomes, while Buffalo got a franchise left tackle and several Pro Bowlers.",
-     "title": "Why the Chiefs and Bills can give thanks to 2017 trade that landed Mahomes in KC",
-     "url": "https://www.espn.com/nfl/story/_/id/50511931/bills-chiefs-2017-trade-no-10-pat-mahomes"
     }
    ],
    "nextGame": {
@@ -2434,9 +2434,9 @@
     "name": "NE @ KC"
    },
    "note": {
-    "date": "Thu Dec 17",
-    "headline": "Mahomes (knee/hamstring) was listed as a full participant in Thursday's practice.",
-    "story": "Mahomes tweaked his left hamstring during this past Sunday's 30-20 loss to the Bengals, which he later downplayed. Though he was also listed with a knee issue Thursday, the QB's full participation paves the way for him to be available for Monday night's game against the Patriots. It's fair to wonder whether Mahomes' mobility could be impacted at all in Week 15, but he'd have to suffer a setback at practice Friday or Saturday in order to be in any danger of not facing New England."
+    "date": "Sat Dec 19",
+    "headline": "Head coach Andy Reid said Saturday that Mahomes (knee/hamstring) \"will be able to do everything\" against the Patriots on Monday, Sam McDowell of The Kansas City Star reports.",
+    "story": "Mahomes tweaked his left hamstring and knee during the Chiefs' 30-20 loss to the Bengals in Week 14. He was able to play through the injury and was a full participant in practice during Week 15 prep, and the expectation is that he won't have any restrictions for Monday's contest. Mahomes has completed 65.2 percent of his passes for 3,441 yards, 24 touchdowns and eight interceptions while turning 37 carries into 150 yards and a score through 13 games this season."
    }
   },
   "paul-skenes": {
@@ -2653,28 +2653,22 @@
   "saquon-barkley": {
    "news": [
     {
-     "date": "2026-12-18",
-     "desc": "Is Saquon Barkley a fantasy starter vs. the Seahawks?",
-     "title": "Is Saquon Barkley a fantasy starter vs. the Seahawks?",
-     "url": "https://www.espn.com/video/clip/_/id/50818673/is-saquon-barkley-fantasy-starter-vs-seahawks"
+     "date": "2026-12-20",
+     "desc": "Eagles running back Saquon Barkley exited with another stinger in the first half, and quarterback Joe Milton III was carted off with an ankle injury in the fourth quarter of Saturday's 25-17 loss to the Seahawks.",
+     "title": "Eagles' Saquon Barkley suffers another stinger, Joe Milton carted off in loss",
+     "url": "https://www.espn.com/nfl/story/_/id/50832077/eagles-saquon-barkley-game-suffering-stinger"
+    },
+    {
+     "date": "2026-12-20",
+     "desc": "Eagles' Barkley suffers stinger, ruled out for rest of game vs. Seahawks",
+     "title": "Eagles' Barkley suffers stinger, ruled out for rest of game vs. Seahawks",
+     "url": "https://www.espn.com/video/clip/_/id/50832313/eagles-barkley-suffers-stinger-ruled-rest-game-vs-seahawks"
     },
     {
      "date": "2026-11-02",
      "desc": "Speaking after Sunday night's 27-10 loss to the Washington Commanders, Philadelphia Eagles running back Saquon Barkley told reporters he has received assurances from the front office that he will remain with the club beyond the Nov. 10 trade deadline.",
      "title": "Saquon Barkley has assurances he won't be traded, wants to help Eagles 'fix it'",
      "url": "https://www.espn.com/nfl/story/_/id/50356092/saquon-barkley-assurances-eagles-dealt"
-    },
-    {
-     "date": "2026-11-01",
-     "desc": "Saquon Barkley will not be traded before the trade deadline, sources told NFL Network, putting an end to speculation that the Eagles RB could be on the move.",
-     "title": "Sources: Saquon Barkley won't be traded by deadline despite Eagles' struggles",
-     "url": "https://www.espn.com/nfl/story/_/id/50336880/sources-eagles-trade-star-rb-saquon-barkley"
-    },
-    {
-     "date": "2026-10-30",
-     "desc": "Saquon Barkley, who did not practice Wednesday or Thursday and was a limited participant Friday, carries no designation into Sunday's game.",
-     "title": "Eagles' Saquon Barkley carries no injury designation for Commanders matchup",
-     "url": "https://www.espn.com/nfl/story/_/id/50330421/eagles-saquon-barkley-carries-no-injury-designation-commanders-matchup"
     }
    ],
    "nextGame": {
@@ -2682,9 +2676,9 @@
     "name": "SEA @ PHI"
    },
    "note": {
-    "date": "Sun Dec 13",
-    "headline": "Barkley carried the ball 10 times for 43 yards and caught his only target for eight yards in Sunday's 27-0 loss to the Colts.",
-    "story": "The Eagles struggled on both sides of the ball and had to move away from their run game after falling behind 17-0 in the first half. Barkley has been alternating big performances with weak ones over four games since Philly's bye, and he's all but vanished from the game plan as a pass catcher, with the team's desire to keep him healthy and ongoing QB woes both being factors in that usage. Barkley could have trouble keeping that good-game, bad-game pattern going in Week 15 against the Seahawks."
+    "date": "Sat Dec 19",
+    "headline": "Barkley (stinger) has been ruled out for the rest of Saturday's game against the Seahawks.",
+    "story": "This marks the third official stinger that Barkley has sustained this season after he was tackled hard into the turf late in the second quarter. He'll finish Week 15 with 11 carries for 37 yards and two catches (on two targets) for 19 yards. Will Shipley and Tank Bigsby will split the Eagles backfield for the rest of Saturday's contest."
    }
   },
   "shai-gilgeous-alexander": {
@@ -2721,13 +2715,13 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-19T00:00",
-    "name": "OKC @ CHA"
+    "date": "2026-12-21T00:00",
+    "name": "OKC @ ATL"
    },
    "note": {
-    "date": "Thu Dec 17",
-    "headline": "Gilgeous-Alexander registered 27 points (6-18 FG, 2-6 3Pt, 13-16 FT), five rebounds, five assists and one steal across 30 minutes during Wednesday's 113-102 victory over the Kings.",
-    "story": "Despite an inefficient shooting performance, Gilgeous-Alexander compensated by consistently getting to the charity stripe and didn't need to play in the fourth quarter. The superstar guard is averaging 31.2 points, 5.2 assists and 4.2 rebounds this season."
+    "date": "Sat Dec 19",
+    "headline": "Gilgeous-Alexander accumulated 20 points (5-21 FG, 2-9 3Pt, 8-8 FT), two rebounds, four assists, two blocks and two steals across 35 minutes during Friday's 121-109 loss to Charlotte.",
+    "story": "Gilgeous-Alexander is shooting an uncharacteristic 39.1 percent from the field through six December appearances. However, his ability to consistently draw fouls and contribute across multiple categories has helped preserve his elite fantasy value during the shooting slump."
    }
   },
   "shedeur-sanders": {
@@ -2868,13 +2862,13 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-19T00:00",
-    "name": "GS @ TOR"
+    "date": "2026-12-21T01:00",
+    "name": "GS @ MIL"
    },
    "note": {
-    "date": "Fri Dec 18",
-    "headline": "Curry contributed 19 points (5-12 FG, 2-7 3Pt, 7-7 FT), seven rebounds and seven assists across 34 minutes in Friday's 115-112 loss to the Raptors.",
-    "story": "Curry returned from a one-game absence due to right elbow inflammation Friday. He was held scoreless across 15 first-half minutes but bounced back in the second and finished with a team-high 19 points. The superstar point guard also led Golden State in rebounds and assists, tying his season high in dimes while grabbing at least seven boards for just the second time on the campaign."
+    "date": "Sat Dec 19",
+    "headline": "Curry (elbow) is questionable for Sunday's game against the Bucks.",
+    "story": "Curry's elbow has been a nagging issue as of late, and it's possible the Warriors hold him out of action Sunday as a way to manage the injury. Brandon Williams, Gary Payton and Will Richard would all be candidates for increased burn if Curry doesn't play."
    }
   },
   "travis-hunter": {
@@ -3113,8 +3107,8 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-19T01:00",
-    "name": "CHI @ SA"
+    "date": "2026-12-21T00:00",
+    "name": "SA @ NO"
    },
    "note": {
     "date": "Fri Dec 18",
@@ -3242,16 +3236,16 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-19T01:00",
-    "name": "SAC @ NO"
+    "date": "2026-12-21T00:00",
+    "name": "SA @ NO"
    },
    "note": {
-    "date": "Wed Dec 16",
-    "headline": "Williamson ended with 28 points (9-16 FG, 0-2 3Pt, 10-12 FT), five rebounds, two assists and one block in 36 minutes during Wednesday's 114-113 loss to the Knicks.",
-    "story": "Williamson has been the Pelicans' leading scorer in four of the last five games despite the arrivals of Michael Porter and Jalen Green. Williamson was efficient from the floor and the charity stripe, and he recorded at least one block for the sixth consecutive contest. Over his last five outings, he's averaging 27.0 points, 5.4 rebounds, 3.4 assists, 1.0 steals, 1.6 blocks and 1.0 threes in 35.4 minutes."
+    "date": "Sat Dec 19",
+    "headline": "Williamson closed with 20 points (4-15 FG, 0-1 3Pt, 12-12 FT), six rebounds and three assists across 36 minutes during Friday's 123-112 loss to the Kings.",
+    "story": "Despite the addition of Michael Porter, Williamson remains the focal point of New Orleans' offense, averaging 24.7 points in December. His aggressive play around the basket has generated double-digit free-throw attempts in five of his last six games."
    }
   }
  },
  "source": "ESPN public feeds (unofficial)",
- "updated": "2026-12-19T15:29Z"
+ "updated": "2026-12-20T15:42Z"
 }
