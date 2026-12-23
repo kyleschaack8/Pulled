@@ -315,7 +315,7 @@
     ],
     [
      "3P%",
-     "29.5"
+     "29.6"
     ],
     [
      "STL",
@@ -330,23 +330,23 @@
    "season": [
     [
      "PTS",
-     "24.7"
+     "24.3"
     ],
     [
      "REB",
-     "11.1"
+     "11.3"
     ],
     [
      "AST",
-     "2.6"
+     "2.5"
     ],
     [
      "FG%",
-     "52.1"
+     "52.5"
     ],
     [
      "3P%",
-     "30.6"
+     "32.0"
     ],
     [
      "STL",
@@ -359,23 +359,23 @@
     "stats": [
      [
       "PTS",
-      "24.7",
+      "24.3",
       "14th"
      ],
      [
       "REB",
-      "11.1",
+      "11.3",
       "6th"
      ],
      [
       "AST",
-      "2.6",
-      "110th"
+      "2.5",
+      "Tied-108th"
      ],
      [
       "FG%",
-      "52.1",
-      "24th"
+      "52.5",
+      "23rd"
      ]
     ]
    },
@@ -2349,7 +2349,7 @@
     ],
     [
      "3P%",
-     "29.7"
+     "29.9"
     ],
     [
      "STL",
@@ -2364,11 +2364,11 @@
    "season": [
     [
      "PTS",
-     "26.6"
+     "26.7"
     ],
     [
      "REB",
-     "6.8"
+     "6.9"
     ],
     [
      "AST",
@@ -2376,15 +2376,15 @@
     ],
     [
      "FG%",
-     "48.7"
+     "48.9"
     ],
     [
      "3P%",
-     "30.0"
+     "30.7"
     ],
     [
      "STL",
-     "2.2"
+     "2.1"
     ]
    ],
    "statsLabel": "Stats",
@@ -2393,13 +2393,13 @@
     "stats": [
      [
       "PTS",
-      "26.6",
-      "7th"
+      "26.7",
+      "6th"
      ],
      [
       "REB",
-      "6.8",
-      "39th"
+      "6.9",
+      "40th"
      ],
      [
       "AST",
@@ -2408,8 +2408,8 @@
      ],
      [
       "FG%",
-      "48.7",
-      "48th"
+      "48.9",
+      "49th"
      ]
     ]
    },
@@ -2740,22 +2740,22 @@
      [
       "PTS",
       "26.5",
-      "8th"
+      "7th"
      ],
      [
       "REB",
       "3.1",
-      "188th"
+      "186th"
      ],
      [
       "AST",
       "5.1",
-      "39th"
+      "38th"
      ],
      [
       "FG%",
       "45.3",
-      "84th"
+      "83rd"
      ]
     ]
    },
@@ -2844,22 +2844,22 @@
      [
       "PTS",
       "25.1",
-      "12th"
+      "11th"
      ],
      [
       "REB",
       "4.3",
-      "Tied-110th"
+      "Tied-109th"
      ],
      [
       "AST",
       "5.2",
-      "34th"
+      "33rd"
      ],
      [
       "FG%",
       "48.4",
-      "52nd"
+      "53rd"
      ]
     ]
    },
@@ -2901,9 +2901,9 @@
    "espnId": "4431452",
    "experience": "3rd Season",
    "injury": {
-    "comment": "Head coach Mike Vrabel said Tuesday that Maye (fibula) won't practice in Week 16 and will remain sidelined for Sunday's game against the Jets, Evan Lazar of the Patriots' official site reports.",
+    "comment": "Maye (fibula) is progressing well and has a chance to play again this season, with a Week 18 return likely representing a \"best-case scenario\" for the quarterback, Ian Rapoport of NFL Network reports.",
     "date": "2026-12-22",
-    "returnDate": "2027-01-03",
+    "returnDate": "2027-01-10",
     "status": "Out",
     "type": "Lower Leg"
    },
@@ -3090,17 +3090,17 @@
      [
       "PTS",
       "19.3",
-      "36th"
+      "35th"
      ],
      [
       "REB",
       "4.9",
-      "89th"
+      "87th"
      ],
      [
       "AST",
       "4.6",
-      "45th"
+      "44th"
      ],
      [
       "FG%",
@@ -3518,7 +3518,7 @@
      [
       "PTS",
       "27.4",
-      "6th"
+      "5th"
      ],
      [
       "REB",
@@ -3528,7 +3528,7 @@
      [
       "AST",
       "5.3",
-      "31st"
+      "30th"
      ],
      [
       "FG%",
@@ -3692,7 +3692,7 @@
    "espnId": "4279888",
    "experience": "8th Season",
    "injury": {
-    "comment": "Morant (nose) won't return to Monday's game versus the Nets.",
+    "comment": "Morant (nose) is doubtful for Wednesday's game against the Celtics.",
     "date": "2026-12-22",
     "returnDate": "2026-12-23",
     "status": "Day-To-Day",
@@ -4017,7 +4017,7 @@
    "espnId": "3934672",
    "experience": "9th Season",
    "injury": {
-    "comment": "Brunson received a cortisone shot to relieve the discomfort in his left wrist and is considered day-to-day, Stefan Bondy of The New York Post reports Monday.",
+    "comment": "Brunson (wrist) is Ian Begley of SportsNet New York for Wednesday's game against the Jazz.",
     "date": "2026-12-22",
     "returnDate": "2026-12-23",
     "status": "Day-To-Day",
@@ -4058,12 +4058,12 @@
      [
       "PTS",
       "25.4",
-      "11th"
+      "10th"
      ],
      [
       "REB",
       "2.9",
-      "Tied-198th"
+      "Tied-197th"
      ],
      [
       "AST",
@@ -4593,12 +4593,12 @@
      [
       "PTS",
       "27.7",
-      "5th"
+      "4th"
      ],
      [
       "REB",
       "7.2",
-      "33rd"
+      "32nd"
      ],
      [
       "AST",
@@ -4654,6 +4654,13 @@
    "draft": "2020: Rd 1, Pk 1 (CIN)",
    "espnId": "3915511",
    "experience": "7th Season",
+   "injury": {
+    "comment": "Burrow (ribs) was listed as limited for Tuesday's practice walkthrough, according to Charlie Goldsmith of Fox 19 Now Cincinnati.",
+    "date": "2026-12-23",
+    "returnDate": "2026-12-26",
+    "status": "Questionable",
+    "type": "Ribs"
+   },
    "jersey": "9",
    "last5": [
     [
@@ -4860,7 +4867,7 @@
      [
       "PTS",
       "20.1",
-      "28th"
+      "27th"
      ],
      [
       "REB",
@@ -4870,7 +4877,7 @@
      [
       "AST",
       "4.3",
-      "52nd"
+      "51st"
      ],
      [
       "FG%",
@@ -5723,17 +5730,17 @@
      [
       "PTS",
       "21.4",
-      "23rd"
+      "22nd"
      ],
      [
       "REB",
       "4.8",
-      "Tied-93rd"
+      "Tied-92nd"
      ],
      [
       "AST",
       "3.8",
-      "Tied-66th"
+      "Tied-65th"
      ],
      [
       "FG%",
@@ -5787,7 +5794,7 @@
    "injury": {
     "comment": "Jackson (thumb) hasn't been ruled out from playing again this season despite the fact that Baltimore is essentially eliminated from playoff contention, Jamison Hensley of ESPN reports.",
     "date": "2026-12-16",
-    "returnDate": "2026-12-27",
+    "returnDate": "2027-01-10",
     "status": "Injured Reserve",
     "type": "Thumb"
    },
@@ -5978,12 +5985,12 @@
      [
       "PTS",
       "19.4",
-      "34th"
+      "33rd"
      ],
      [
       "REB",
       "4.3",
-      "112th"
+      "111th"
      ],
      [
       "AST",
@@ -6059,6 +6066,13 @@
    "draft": "2003: Rd 1, Pk 1 (CLE)",
    "espnId": "1966",
    "experience": "24th Season",
+   "injury": {
+    "comment": "James (back) won't play in Wednesday's game against the Rockets.",
+    "date": "2026-12-22",
+    "returnDate": "2026-12-25",
+    "status": "Out",
+    "type": "Back"
+   },
    "jersey": "23",
    "position": "F",
    "season": [
@@ -6099,7 +6113,7 @@
      [
       "REB",
       "6.4",
-      "52nd"
+      "51st"
      ],
      [
       "AST",
@@ -6211,7 +6225,7 @@
      [
       "REB",
       "6.7",
-      "45th"
+      "44th"
      ],
      [
       "AST",
@@ -6221,7 +6235,7 @@
      [
       "FG%",
       "45.7",
-      "79th"
+      "78th"
      ]
     ]
    },
@@ -6776,7 +6790,7 @@
      [
       "PTS",
       "23.6",
-      "17th"
+      "16th"
      ],
      [
       "REB",
@@ -7637,7 +7651,7 @@
    "espnId": "3929630",
    "experience": "9th Season",
    "injury": {
-    "comment": "Barkley (neck) was listed as a non-participant for Monday's walkthrough.",
+    "comment": "Barkley (neck) was estimated as a non-participant on Tuesday's injury report.",
     "date": "2026-12-22",
     "returnDate": "2026-12-24",
     "status": "Questionable",
@@ -7796,15 +7810,15 @@
     ],
     [
      "REB",
-     "4.2"
+     "4.1"
     ],
     [
      "AST",
-     "5.2"
+     "5.1"
     ],
     [
      "FG%",
-     "46.2"
+     "45.9"
     ],
     [
      "3P%",
@@ -7812,7 +7826,7 @@
     ],
     [
      "STL",
-     "0.9"
+     "1.0"
     ]
    ],
    "statsLabel": "Stats",
@@ -7826,18 +7840,18 @@
      ],
      [
       "REB",
-      "4.2",
-      "116th"
+      "4.1",
+      "119th"
      ],
      [
       "AST",
-      "5.2",
-      "Tied-35th"
+      "5.1",
+      "36th"
      ],
      [
       "FG%",
-      "46.2",
-      "73rd"
+      "45.9",
+      "77th"
      ]
     ]
    },
@@ -8163,9 +8177,9 @@
    "espnId": "3975",
    "experience": "18th Season",
    "injury": {
-    "comment": "Curry (elbow) is questionable to face the Mavs on Tuesday.",
-    "date": "2026-12-22",
-    "returnDate": "2026-12-22",
+    "comment": "Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com.",
+    "date": "2026-12-23",
+    "returnDate": "2026-12-23",
     "status": "Day-To-Day",
     "type": "Elbow"
    },
@@ -8718,13 +8732,6 @@
    "draft": "2023: Rd 1, Pk 1 (SA)",
    "espnId": "5104157",
    "experience": "4th Season",
-   "injury": {
-    "comment": "Wembanyama (rest) has been ruled out for Monday's game against the Bucks, Don Harris of News 4 San Antonio reports.",
-    "date": "2026-12-22",
-    "returnDate": "2026-12-23",
-    "status": "Day-To-Day",
-    "type": "Rest"
-   },
    "jersey": "1",
    "position": "F",
    "season": [
@@ -8770,7 +8777,7 @@
      [
       "AST",
       "3.1",
-      "84th"
+      "83rd"
      ],
      [
       "FG%",
@@ -9167,17 +9174,17 @@
      [
       "PTS",
       "22.5",
-      "19th"
+      "18th"
      ],
      [
       "REB",
       "5.5",
-      "69th"
+      "68th"
      ],
      [
       "AST",
       "3.0",
-      "Tied-90th"
+      "Tied-89th"
      ],
      [
       "FG%",
@@ -9193,5 +9200,5 @@
   }
  },
  "source": "ESPN public data feeds (unofficial; replace with a licensed provider before launch)",
- "updated": "2026-12-22T17:34Z"
+ "updated": "2026-12-23T17:23Z"
 }
