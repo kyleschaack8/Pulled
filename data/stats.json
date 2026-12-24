@@ -325,6 +325,13 @@
    "draft": "2012: Rd 1, Pk 1 (NO)",
    "espnId": "6583",
    "experience": "15th Season",
+   "injury": {
+    "comment": "Davis (back) has been ruled out for Wednesday's game against Cleveland.",
+    "date": "2026-12-23",
+    "returnDate": "2026-12-26",
+    "status": "Out",
+    "type": "Back"
+   },
    "jersey": "23",
    "position": "F",
    "season": [
@@ -365,17 +372,17 @@
      [
       "REB",
       "11.3",
-      "6th"
+      "5th"
      ],
      [
       "AST",
       "2.5",
-      "Tied-108th"
+      "Tied-109th"
      ],
      [
       "FG%",
       "52.5",
-      "23rd"
+      "22nd"
      ]
     ]
    },
@@ -631,8 +638,8 @@
    "espnId": "4430807",
    "experience": "4th Season",
    "injury": {
-    "comment": "Head coach Kevin Stefanski said Monday that \"there is nothing structurally wrong, nothing torn\" after Robinson left Sunday's win against the Commanders due to a knee injury, and the running back is considered \"day-to-day,\" Tori McElhaney of the Falcons' official site reports.",
-    "date": "2026-12-21",
+    "comment": "Robinson (knee) didn't practice Wednesday, Tori McElhaney of the Falcons' official site reports.",
+    "date": "2026-12-23",
     "returnDate": "2026-12-27",
     "status": "Questionable",
     "type": "Knee"
@@ -995,6 +1002,13 @@
    "draft": "2024: Rd 1, Pk 13 (LV)",
    "espnId": "4432665",
    "experience": "3rd Season",
+   "injury": {
+    "comment": "Bowers (ankle) was a limited participant in Wednesday's practice, Sam Warren of The Athletic reports.",
+    "date": "2026-12-23",
+    "returnDate": "2026-12-27",
+    "status": "Questionable",
+    "type": "Ankle"
+   },
    "jersey": "89",
    "last5": [
     [
@@ -2333,7 +2347,7 @@
    "career": [
     [
      "PTS",
-     "22.6"
+     "22.8"
     ],
     [
      "REB",
@@ -2341,15 +2355,15 @@
     ],
     [
      "AST",
-     "5.4"
+     "5.5"
     ],
     [
      "FG%",
-     "47.4"
+     "47.5"
     ],
     [
      "3P%",
-     "29.9"
+     "30.0"
     ],
     [
      "STL",
@@ -2364,7 +2378,7 @@
    "season": [
     [
      "PTS",
-     "26.7"
+     "27.1"
     ],
     [
      "REB",
@@ -2372,7 +2386,7 @@
     ],
     [
      "AST",
-     "7.7"
+     "7.9"
     ],
     [
      "FG%",
@@ -2380,7 +2394,7 @@
     ],
     [
      "3P%",
-     "30.7"
+     "30.8"
     ],
     [
      "STL",
@@ -2393,18 +2407,18 @@
     "stats": [
      [
       "PTS",
-      "26.7",
+      "27.1",
       "6th"
      ],
      [
       "REB",
       "6.9",
-      "40th"
+      "Tied-38th"
      ],
      [
       "AST",
-      "7.7",
-      "7th"
+      "7.9",
+      "5th"
      ],
      [
       "FG%",
@@ -2714,19 +2728,19 @@
     ],
     [
      "REB",
-     "3.1"
+     "3.0"
     ],
     [
      "AST",
-     "5.1"
+     "5.0"
     ],
     [
      "FG%",
-     "45.3"
+     "45.0"
     ],
     [
      "3P%",
-     "34.4"
+     "34.8"
     ],
     [
      "STL",
@@ -2744,18 +2758,18 @@
      ],
      [
       "REB",
-      "3.1",
-      "186th"
+      "3.0",
+      "189th"
      ],
      [
       "AST",
-      "5.1",
-      "38th"
+      "5.0",
+      "39th"
      ],
      [
       "FG%",
-      "45.3",
-      "83rd"
+      "45.0",
+      "85th"
      ]
     ]
    },
@@ -2795,7 +2809,7 @@
     ],
     [
      "FG%",
-     "45.4"
+     "45.5"
     ],
     [
      "3P%",
@@ -2814,11 +2828,11 @@
    "season": [
     [
      "PTS",
-     "25.1"
+     "25.0"
     ],
     [
      "REB",
-     "4.3"
+     "4.2"
     ],
     [
      "AST",
@@ -2826,7 +2840,7 @@
     ],
     [
      "FG%",
-     "48.4"
+     "48.7"
     ],
     [
      "3P%",
@@ -2843,22 +2857,22 @@
     "stats": [
      [
       "PTS",
-      "25.1",
+      "25.0",
       "11th"
      ],
      [
       "REB",
-      "4.3",
-      "Tied-109th"
+      "4.2",
+      "Tied-116th"
      ],
      [
       "AST",
       "5.2",
-      "33rd"
+      "32nd"
      ],
      [
       "FG%",
-      "48.4",
+      "48.7",
       "53rd"
      ]
     ]
@@ -3029,7 +3043,7 @@
    "career": [
     [
      "PTS",
-     "13.7"
+     "13.8"
     ],
     [
      "REB",
@@ -3041,11 +3055,11 @@
     ],
     [
      "FG%",
-     "50.8"
+     "50.9"
     ],
     [
      "3P%",
-     "32.6"
+     "32.5"
     ],
     [
      "STL",
@@ -3060,23 +3074,23 @@
    "season": [
     [
      "PTS",
-     "19.3"
+     "19.4"
     ],
     [
      "REB",
-     "4.9"
+     "5.0"
     ],
     [
      "AST",
-     "4.6"
+     "4.5"
     ],
     [
      "FG%",
-     "51.5"
+     "51.6"
     ],
     [
      "3P%",
-     "29.2"
+     "29.0"
     ],
     [
      "STL",
@@ -3089,22 +3103,22 @@
     "stats": [
      [
       "PTS",
-      "19.3",
-      "35th"
+      "19.4",
+      "33rd"
      ],
      [
       "REB",
-      "4.9",
-      "87th"
+      "5.0",
+      "Tied-80th"
      ],
      [
       "AST",
-      "4.6",
-      "44th"
+      "4.5",
+      "45th"
      ],
      [
       "FG%",
-      "51.5",
+      "51.6",
       "26th"
      ]
     ]
@@ -3492,7 +3506,7 @@
     ],
     [
      "REB",
-     "12.7"
+     "12.6"
     ],
     [
      "AST",
@@ -3500,11 +3514,11 @@
     ],
     [
      "FG%",
-     "59.9"
+     "60.1"
     ],
     [
      "3P%",
-     "26.4"
+     "28.1"
     ],
     [
      "STL",
@@ -3522,8 +3536,8 @@
      ],
      [
       "REB",
-      "12.7",
-      "3rd"
+      "12.6",
+      "4th"
      ],
      [
       "AST",
@@ -3532,7 +3546,7 @@
      ],
      [
       "FG%",
-      "59.9",
+      "60.1",
       "7th"
      ]
     ]
@@ -3692,10 +3706,10 @@
    "espnId": "4279888",
    "experience": "8th Season",
    "injury": {
-    "comment": "Morant (nose) is doubtful for Wednesday's game against the Celtics.",
-    "date": "2026-12-22",
-    "returnDate": "2026-12-23",
-    "status": "Day-To-Day",
+    "comment": "Morant (nose) is out for Wednesday's game against the Celtics.",
+    "date": "2026-12-23",
+    "returnDate": "2026-12-26",
+    "status": "Out",
     "type": "Nose"
    },
    "jersey": "1",
@@ -4016,31 +4030,24 @@
    "draft": "2018: Rd 2, Pk 33 (DAL)",
    "espnId": "3934672",
    "experience": "9th Season",
-   "injury": {
-    "comment": "Brunson (wrist) is Ian Begley of SportsNet New York for Wednesday's game against the Jazz.",
-    "date": "2026-12-22",
-    "returnDate": "2026-12-23",
-    "status": "Day-To-Day",
-    "type": "Wrist"
-   },
    "jersey": "11",
    "position": "G",
    "season": [
     [
      "PTS",
-     "25.4"
+     "25.5"
     ],
     [
      "REB",
-     "2.9"
+     "2.8"
     ],
     [
      "AST",
-     "6.0"
+     "6.1"
     ],
     [
      "FG%",
-     "42.8"
+     "42.9"
     ],
     [
      "3P%",
@@ -4057,23 +4064,23 @@
     "stats": [
      [
       "PTS",
-      "25.4",
-      "10th"
+      "25.5",
+      "9th"
      ],
      [
       "REB",
-      "2.9",
-      "Tied-197th"
+      "2.8",
+      "199th"
      ],
      [
       "AST",
-      "6.0",
-      "21st"
+      "6.1",
+      "22nd"
      ],
      [
       "FG%",
-      "42.8",
-      "106th"
+      "42.9",
+      "Tied-102nd"
      ]
     ]
    },
@@ -4544,7 +4551,7 @@
     ],
     [
      "FG%",
-     "45.7"
+     "45.6"
     ],
     [
      "3P%",
@@ -4567,19 +4574,19 @@
     ],
     [
      "REB",
-     "7.2"
+     "7.1"
     ],
     [
      "AST",
-     "6.9"
+     "6.8"
     ],
     [
      "FG%",
-     "43.3"
+     "42.9"
     ],
     [
      "3P%",
-     "36.0"
+     "35.3"
     ],
     [
      "STL",
@@ -4597,18 +4604,18 @@
      ],
      [
       "REB",
-      "7.2",
-      "32nd"
+      "7.1",
+      "33rd"
      ],
      [
       "AST",
-      "6.9",
-      "14th"
+      "6.8",
+      "15th"
      ],
      [
       "FG%",
-      "43.3",
-      "105th"
+      "42.9",
+      "Tied-102nd"
      ]
     ]
    },
@@ -4655,7 +4662,7 @@
    "espnId": "3915511",
    "experience": "7th Season",
    "injury": {
-    "comment": "Burrow (ribs) was listed as limited for Tuesday's practice walkthrough, according to Charlie Goldsmith of Fox 19 Now Cincinnati.",
+    "comment": "The Bengals listed Burrow (ribs) as a limited participant in Wednesday's practice, Ben Baby of ESPN.com reports.",
     "date": "2026-12-23",
     "returnDate": "2026-12-26",
     "status": "Questionable",
@@ -4872,17 +4879,17 @@
      [
       "REB",
       "8.8",
-      "14th"
+      "15th"
      ],
      [
       "AST",
       "4.3",
-      "51st"
+      "Tied-48th"
      ],
      [
       "FG%",
       "41.1",
-      "121st"
+      "118th"
      ]
     ]
    },
@@ -5700,7 +5707,7 @@
    "season": [
     [
      "PTS",
-     "21.4"
+     "21.6"
     ],
     [
      "REB",
@@ -5712,11 +5719,11 @@
     ],
     [
      "FG%",
-     "51.4"
+     "51.3"
     ],
     [
      "3P%",
-     "39.0"
+     "39.5"
     ],
     [
      "STL",
@@ -5729,22 +5736,22 @@
     "stats": [
      [
       "PTS",
-      "21.4",
+      "21.6",
       "22nd"
      ],
      [
       "REB",
       "4.8",
-      "Tied-92nd"
+      "91st"
      ],
      [
       "AST",
       "3.8",
-      "Tied-65th"
+      "64th"
      ],
      [
       "FG%",
-      "51.4",
+      "51.3",
       "27th"
      ]
     ]
@@ -5955,7 +5962,7 @@
    "season": [
     [
      "PTS",
-     "19.4"
+     "19.1"
     ],
     [
      "REB",
@@ -5963,15 +5970,15 @@
     ],
     [
      "AST",
-     "6.4"
+     "6.5"
     ],
     [
      "FG%",
-     "42.2"
+     "42.3"
     ],
     [
      "3P%",
-     "37.6"
+     "37.2"
     ],
     [
      "STL",
@@ -5984,23 +5991,23 @@
     "stats": [
      [
       "PTS",
-      "19.4",
-      "33rd"
+      "19.1",
+      "37th"
      ],
      [
       "REB",
       "4.3",
-      "111th"
+      "113th"
      ],
      [
       "AST",
-      "6.4",
+      "6.5",
       "18th"
      ],
      [
       "FG%",
-      "42.2",
-      "110th"
+      "42.3",
+      "106th"
      ]
     ]
    },
@@ -6113,7 +6120,7 @@
      [
       "REB",
       "6.4",
-      "51st"
+      "53rd"
      ],
      [
       "AST",
@@ -6185,16 +6192,23 @@
    "draft": "2018: Rd 1, Pk 3 (ATL)",
    "espnId": "3945274",
    "experience": "9th Season",
+   "injury": {
+    "comment": "Dave McMenamin of ESPN.com reports that no medical imaging is expected to be necessary for Doncic after he left Wednesday's game with a right quad contusion, per a source familiar with the injury.",
+    "date": "2026-12-24",
+    "returnDate": "2026-12-25",
+    "status": "Day-To-Day",
+    "type": "Quadriceps"
+   },
    "jersey": "77",
    "position": "G",
    "season": [
     [
      "PTS",
-     "36.5"
+     "36.0"
     ],
     [
      "REB",
-     "6.7"
+     "6.5"
     ],
     [
      "AST",
@@ -6206,7 +6220,7 @@
     ],
     [
      "3P%",
-     "35.7"
+     "36.1"
     ],
     [
      "STL",
@@ -6219,23 +6233,23 @@
     "stats": [
      [
       "PTS",
-      "36.5",
+      "36.0",
       "1st"
      ],
      [
       "REB",
-      "6.7",
-      "44th"
+      "6.5",
+      "50th"
      ],
      [
       "AST",
       "7.8",
-      "5th"
+      "6th"
      ],
      [
       "FG%",
       "45.7",
-      "78th"
+      "73rd"
      ]
     ]
    },
@@ -6733,11 +6747,11 @@
     ],
     [
      "REB",
-     "11.1"
+     "11.0"
     ],
     [
      "AST",
-     "7.5"
+     "7.6"
     ],
     [
      "FG%",
@@ -6745,7 +6759,7 @@
     ],
     [
      "3P%",
-     "36.0"
+     "36.1"
     ],
     [
      "STL",
@@ -6760,11 +6774,11 @@
    "season": [
     [
      "PTS",
-     "23.6"
+     "23.3"
     ],
     [
      "REB",
-     "10.1"
+     "10.0"
     ],
     [
      "AST",
@@ -6776,7 +6790,7 @@
     ],
     [
      "3P%",
-     "32.7"
+     "33.3"
     ],
     [
      "STL",
@@ -6789,23 +6803,23 @@
     "stats": [
      [
       "PTS",
-      "23.6",
-      "16th"
+      "23.3",
+      "17th"
      ],
      [
       "REB",
-      "10.1",
+      "10.0",
       "12th"
      ],
      [
       "AST",
       "8.9",
-      "4th"
+      "3rd"
      ],
      [
       "FG%",
       "52.9",
-      "22nd"
+      "20th"
      ]
     ]
    },
@@ -7651,10 +7665,10 @@
    "espnId": "3929630",
    "experience": "9th Season",
    "injury": {
-    "comment": "Barkley (neck) was estimated as a non-participant on Tuesday's injury report.",
-    "date": "2026-12-22",
-    "returnDate": "2026-12-24",
-    "status": "Questionable",
+    "comment": "The Eagles placed Barkley (neck) on injured reserve Wednesday.",
+    "date": "2026-12-23",
+    "returnDate": "2027-02-15",
+    "status": "Injured Reserve",
     "type": "Neck"
    },
    "jersey": "26",
@@ -7791,7 +7805,7 @@
     ],
     [
      "3P%",
-     "35.9"
+     "36.0"
     ],
     [
      "STL",
@@ -7806,7 +7820,7 @@
    "season": [
     [
      "PTS",
-     "30.9"
+     "30.5"
     ],
     [
      "REB",
@@ -7818,11 +7832,11 @@
     ],
     [
      "FG%",
-     "45.9"
+     "45.8"
     ],
     [
      "3P%",
-     "35.5"
+     "36.2"
     ],
     [
      "STL",
@@ -7835,13 +7849,13 @@
     "stats": [
      [
       "PTS",
-      "30.9",
+      "30.5",
       "3rd"
      ],
      [
       "REB",
       "4.1",
-      "119th"
+      "121st"
      ],
      [
       "AST",
@@ -7850,8 +7864,8 @@
      ],
      [
       "FG%",
-      "45.9",
-      "77th"
+      "45.8",
+      "71st"
      ]
     ]
    },
@@ -8166,7 +8180,7 @@
     ],
     [
      "3P%",
-     "42.3"
+     "42.2"
     ],
     [
      "STL",
@@ -8176,23 +8190,16 @@
    "draft": "2009: Rd 1, Pk 7 (GS)",
    "espnId": "3975",
    "experience": "18th Season",
-   "injury": {
-    "comment": "Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com.",
-    "date": "2026-12-23",
-    "returnDate": "2026-12-23",
-    "status": "Day-To-Day",
-    "type": "Elbow"
-   },
    "jersey": "30",
    "position": "G",
    "season": [
     [
      "PTS",
-     "28.9"
+     "29.1"
     ],
     [
      "REB",
-     "3.6"
+     "3.9"
     ],
     [
      "AST",
@@ -8200,11 +8207,11 @@
     ],
     [
      "FG%",
-     "52.1"
+     "50.9"
     ],
     [
      "3P%",
-     "48.4"
+     "46.6"
     ],
     [
      "STL",
@@ -8217,12 +8224,12 @@
     "stats": [
      [
       "PTS",
-      "28.9",
+      "29.1",
       ""
      ],
      [
       "REB",
-      "3.6",
+      "3.9",
       ""
      ],
      [
@@ -8232,8 +8239,8 @@
      ],
      [
       "FG%",
-      "52.1",
-      "25th"
+      "50.9",
+      "31st"
      ]
     ]
    },
@@ -8266,6 +8273,13 @@
    "draft": "2025: Rd 1, Pk 2 (JAX)",
    "espnId": "4685415",
    "experience": "2nd Season",
+   "injury": {
+    "comment": "Hunter didn't practice Wednesday due to a thumb injury.",
+    "date": "2026-12-23",
+    "returnDate": "2026-12-27",
+    "status": "Questionable",
+    "type": "Thumb"
+   },
    "jersey": "12",
    "last5": [
     [
@@ -8710,7 +8724,7 @@
     ],
     [
      "REB",
-     "11.2"
+     "11.3"
     ],
     [
      "AST",
@@ -8718,7 +8732,7 @@
     ],
     [
      "FG%",
-     "49.2"
+     "49.1"
     ],
     [
      "3P%",
@@ -8737,23 +8751,23 @@
    "season": [
     [
      "PTS",
-     "31.9"
+     "31.6"
     ],
     [
      "REB",
-     "12.5"
+     "12.7"
     ],
     [
      "AST",
-     "3.1"
+     "3.0"
     ],
     [
      "FG%",
-     "53.1"
+     "52.6"
     ],
     [
      "3P%",
-     "33.9"
+     "33.5"
     ],
     [
      "STL",
@@ -8766,22 +8780,22 @@
     "stats": [
      [
       "PTS",
-      "31.9",
+      "31.6",
       "2nd"
      ],
      [
       "REB",
-      "12.5",
-      "4th"
+      "12.7",
+      "3rd"
      ],
      [
       "AST",
-      "3.1",
-      "83rd"
+      "3.0",
+      "Tied-87th"
      ],
      [
       "FG%",
-      "53.1",
+      "52.6",
       "21st"
      ]
     ]
@@ -9139,6 +9153,13 @@
    "draft": "2019: Rd 1, Pk 1 (NO)",
    "espnId": "4395628",
    "experience": "7th Season",
+   "injury": {
+    "comment": "Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, according to the Pelicans.",
+    "date": "2026-12-23",
+    "returnDate": "2026-12-26",
+    "status": "Out",
+    "type": "Personal"
+   },
    "jersey": "1",
    "position": "F",
    "season": [
@@ -9174,12 +9195,12 @@
      [
       "PTS",
       "22.5",
-      "18th"
+      "19th"
      ],
      [
       "REB",
       "5.5",
-      "68th"
+      "71st"
      ],
      [
       "AST",
@@ -9189,7 +9210,7 @@
      [
       "FG%",
       "57.6",
-      "11th"
+      "12th"
      ]
     ]
    },
@@ -9200,5 +9221,5 @@
   }
  },
  "source": "ESPN public data feeds (unofficial; replace with a licensed provider before launch)",
- "updated": "2026-12-23T17:23Z"
+ "updated": "2026-12-24T17:18Z"
 }
