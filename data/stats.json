@@ -327,9 +327,9 @@
    "experience": "15th Season",
    "injury": {
     "comment": "Davis (back) has been ruled out for Wednesday's game against Cleveland.",
-    "date": "2026-12-23",
+    "date": "2026-12-25",
     "returnDate": "2026-12-26",
-    "status": "Out",
+    "status": "Day-To-Day",
     "type": "Back"
    },
    "jersey": "23",
@@ -437,9 +437,9 @@
    "espnId": "4594268",
    "experience": "7th Season",
    "injury": {
-    "comment": "Edwards (knee) has been ruled out for Monday's game against the Suns.",
-    "date": "2026-12-20",
-    "returnDate": "2026-12-28",
+    "comment": "Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports.",
+    "date": "2026-12-24",
+    "returnDate": "2027-01-18",
     "status": "Out",
     "type": "Knee"
    },
@@ -638,8 +638,8 @@
    "espnId": "4430807",
    "experience": "4th Season",
    "injury": {
-    "comment": "Robinson (knee) didn't practice Wednesday, Tori McElhaney of the Falcons' official site reports.",
-    "date": "2026-12-23",
+    "comment": "Robinson (knee) was a non-participant in Thursday's practice, per Daniel Flick of The Atlanta Journal-Constitution, but he is \"improving\" and could still play Sunday against Tampa Bay, Josh Kendall of The Athletic reports.",
+    "date": "2026-12-24",
     "returnDate": "2026-12-27",
     "status": "Questionable",
     "type": "Knee"
@@ -864,7 +864,7 @@
      ],
      [
       "QBR",
-      "51.8",
+      "51.7",
       "22nd"
      ]
     ]
@@ -1002,13 +1002,6 @@
    "draft": "2024: Rd 1, Pk 13 (LV)",
    "espnId": "4432665",
    "experience": "3rd Season",
-   "injury": {
-    "comment": "Bowers (ankle) was a limited participant in Wednesday's practice, Sam Warren of The Athletic reports.",
-    "date": "2026-12-23",
-    "returnDate": "2026-12-27",
-    "status": "Questionable",
-    "type": "Ankle"
-   },
    "jersey": "89",
    "last5": [
     [
@@ -1072,7 +1065,7 @@
      [
       "REC",
       "62",
-      "Tied-22nd"
+      "Tied-23rd"
      ],
      [
       "YDS",
@@ -1087,7 +1080,7 @@
      [
       "AVG",
       "13.6",
-      "37th"
+      "36th"
      ]
     ]
    },
@@ -1229,7 +1222,7 @@
      ],
      [
       "QBR",
-      "84.1",
+      "84.0",
       "1st"
      ]
     ]
@@ -1599,7 +1592,7 @@
      ],
      [
       "QBR",
-      "71.9",
+      "71.8",
       "6th"
      ]
     ]
@@ -1742,7 +1735,7 @@
      ],
      [
       "QBR",
-      "62.6",
+      "62.7",
       "12th"
      ]
     ]
@@ -1854,7 +1847,7 @@
      [
       "AVG",
       "13.4",
-      "39th"
+      "38th"
      ]
     ]
    },
@@ -2105,11 +2098,11 @@
    "career": [
     [
      "YDS",
-     "14,605"
+     "14,719"
     ],
     [
      "TD",
-     "89"
+     "91"
     ],
     [
      "INT",
@@ -2117,7 +2110,7 @@
     ],
     [
      "CMP%",
-     "63.7"
+     "63.6"
     ],
     [
      "RTG",
@@ -2125,7 +2118,7 @@
     ],
     [
      "CAR",
-     "180"
+     "185"
     ]
    ],
    "draft": "2023: Rd 1, Pk 2 (HOU)",
@@ -2135,34 +2128,34 @@
    "last5": [
     [
      "YDS",
-     "1,267"
+     "1,187"
     ],
     [
      "TD",
-     "8"
+     "7"
     ],
     [
      "INT",
-     "5"
+     "4"
     ],
     [
      "CMP%",
-     "65.6"
+     "61.4"
     ],
     [
      "RTG",
-     "87.7"
+     "82.2"
     ],
     [
      "CAR",
-     "18"
+     "17"
     ]
    ],
    "position": "QB",
    "projected": [
     [
      "YDS",
-     "4,528"
+     "4,355"
     ],
     [
      "TD",
@@ -2174,25 +2167,25 @@
     ],
     [
      "CMP%",
-     "63.5"
+     "63.2"
     ],
     [
      "RTG",
-     "95.5"
+     "95.3"
     ],
     [
      "CAR",
-     "49"
+     "52"
     ]
    ],
    "season": [
     [
      "YDS",
-     "3,729"
+     "3,843"
     ],
     [
      "TD",
-     "27"
+     "29"
     ],
     [
      "INT",
@@ -2200,15 +2193,15 @@
     ],
     [
      "CMP%",
-     "63.5"
+     "63.2"
     ],
     [
      "RTG",
-     "95.5"
+     "95.3"
     ],
     [
      "CAR",
-     "41"
+     "46"
     ]
    ],
    "statsLabel": "2026 Passing",
@@ -2217,13 +2210,13 @@
     "stats": [
      [
       "YDS",
-      "3,729",
-      "6th"
+      "3,843",
+      "5th"
      ],
      [
       "TD",
-      "27",
-      "7th"
+      "29",
+      "Tied-4th"
      ],
      [
       "INT",
@@ -2232,8 +2225,8 @@
      ],
      [
       "QBR",
-      "67.2",
-      "8th"
+      "66.2",
+      "9th"
      ]
     ]
    },
@@ -3022,7 +3015,7 @@
      ],
      [
       "QBR",
-      "72.9",
+      "72.8",
       "5th"
      ]
     ]
@@ -3707,9 +3700,9 @@
    "experience": "8th Season",
    "injury": {
     "comment": "Morant (nose) is out for Wednesday's game against the Celtics.",
-    "date": "2026-12-23",
+    "date": "2026-12-25",
     "returnDate": "2026-12-26",
-    "status": "Out",
+    "status": "Day-To-Day",
     "type": "Nose"
    },
    "jersey": "1",
@@ -4164,7 +4157,7 @@
    "projected": [
     [
      "YDS",
-     "1,132"
+     "1,057"
     ],
     [
      "TD",
@@ -4184,7 +4177,7 @@
     ],
     [
      "CAR",
-     "27"
+     "26"
     ]
    ],
    "season": [
@@ -4234,7 +4227,7 @@
      ],
      [
       "QBR",
-      "55.9",
+      "55.8",
       ""
      ]
     ]
@@ -4351,7 +4344,7 @@
      [
       "AVG",
       "13.2",
-      "40th"
+      "39th"
      ]
     ]
    },
@@ -4498,7 +4491,7 @@
      ],
      [
       "QBR",
-      "58.7",
+      "58.8",
       "18th"
      ]
     ]
@@ -4661,13 +4654,6 @@
    "draft": "2020: Rd 1, Pk 1 (CIN)",
    "espnId": "3915511",
    "experience": "7th Season",
-   "injury": {
-    "comment": "The Bengals listed Burrow (ribs) as a limited participant in Wednesday's practice, Ben Baby of ESPN.com reports.",
-    "date": "2026-12-23",
-    "returnDate": "2026-12-26",
-    "status": "Questionable",
-    "type": "Ribs"
-   },
    "jersey": "9",
    "last5": [
     [
@@ -4833,8 +4819,8 @@
    "espnId": "3059318",
    "experience": "11th Season",
    "injury": {
-    "comment": "Embiid will be re-evaluated in one week due to a left ankle sprain/bone bruise, Kris Rhim of ESPN reports.",
-    "date": "2026-12-20",
+    "comment": "Embiid (ankle) has been ruled out for Friday's game against the Lakers, per the official NBA injury report.",
+    "date": "2026-12-25",
     "returnDate": "2026-12-29",
     "status": "Out",
     "type": "Ankle"
@@ -5396,7 +5382,7 @@
      ],
      [
       "QBR",
-      "41.1",
+      "41.2",
       "28th"
      ]
     ]
@@ -5513,7 +5499,7 @@
      [
       "AVG",
       "11.8",
-      "57th"
+      "56th"
      ]
     ]
    },
@@ -5906,7 +5892,7 @@
      ],
      [
       "QBR",
-      "82.4",
+      "82.3",
       ""
      ]
     ]
@@ -6074,10 +6060,10 @@
    "espnId": "1966",
    "experience": "24th Season",
    "injury": {
-    "comment": "James (back) won't play in Wednesday's game against the Rockets.",
-    "date": "2026-12-22",
+    "comment": "James (back) is probable for Friday's game against the Lakers.",
+    "date": "2026-12-25",
     "returnDate": "2026-12-25",
-    "status": "Out",
+    "status": "Day-To-Day",
     "type": "Back"
    },
    "jersey": "23",
@@ -6193,10 +6179,10 @@
    "espnId": "3945274",
    "experience": "9th Season",
    "injury": {
-    "comment": "Dave McMenamin of ESPN.com reports that no medical imaging is expected to be necessary for Doncic after he left Wednesday's game with a right quad contusion, per a source familiar with the injury.",
-    "date": "2026-12-24",
-    "returnDate": "2026-12-25",
-    "status": "Day-To-Day",
+    "comment": "Doncic (quadriceps) has been ruled out for Friday's game against the 76ers.",
+    "date": "2026-12-25",
+    "returnDate": "2026-12-27",
+    "status": "Out",
     "type": "Quadriceps"
    },
    "jersey": "77",
@@ -6355,12 +6341,12 @@
      [
       "TD",
       "4",
-      "Tied-39th"
+      "Tied-40th"
      ],
      [
       "AVG",
       "12.0",
-      "55th"
+      "54th"
      ]
     ]
    },
@@ -6375,15 +6361,15 @@
    "career": [
     [
      "YDS",
-     "1,845"
+     "1,911"
     ],
     [
      "TD",
-     "16"
+     "17"
     ],
     [
      "REC",
-     "131"
+     "137"
     ],
     [
      "CAR",
@@ -6397,15 +6383,15 @@
    "last5": [
     [
      "YDS",
-     "227"
+     "273"
     ],
     [
      "TD",
-     "2"
+     "3"
     ],
     [
      "REC",
-     "19"
+     "23"
     ],
     [
      "CAR",
@@ -6416,15 +6402,15 @@
    "projected": [
     [
      "YDS",
-     "427"
+     "473"
     ],
     [
      "TD",
-     "4"
+     "5"
     ],
     [
      "REC",
-     "34"
+     "38"
     ],
     [
      "CAR",
@@ -6434,15 +6420,15 @@
    "season": [
     [
      "YDS",
-     "352"
+     "418"
     ],
     [
      "TD",
-     "4"
+     "5"
     ],
     [
      "REC",
-     "28"
+     "34"
     ],
     [
      "CAR",
@@ -6455,22 +6441,22 @@
     "stats": [
      [
       "REC",
-      "28",
-      "Tied-126th"
+      "34",
+      "Tied-104th"
      ],
      [
       "YDS",
-      "352",
-      "105th"
+      "418",
+      "Tied-84th"
      ],
      [
       "TD",
-      "4",
-      "Tied-39th"
+      "5",
+      "Tied-29th"
      ],
      [
       "AVG",
-      "12.6",
+      "12.3",
       "49th"
      ]
     ]
@@ -7398,17 +7384,17 @@
      [
       "YDS",
       "715",
-      "34th"
+      "35th"
      ],
      [
       "TD",
       "4",
-      "Tied-39th"
+      "Tied-40th"
      ],
      [
       "AVG",
       "10.2",
-      "83rd"
+      "82nd"
      ]
     ]
    },
@@ -7694,19 +7680,19 @@
    "projected": [
     [
      "YDS",
-     "677"
+     "632"
     ],
     [
      "TD",
-     "7"
+     "6"
     ],
     [
      "REC",
-     "13"
+     "12"
     ],
     [
      "CAR",
-     "151"
+     "141"
     ]
    ],
    "season": [
@@ -7739,7 +7725,7 @@
      [
       "YDS",
       "558",
-      "27th"
+      "28th"
      ],
      [
       "TD",
@@ -8007,7 +7993,7 @@
      ],
      [
       "QBR",
-      "55.7",
+      "55.6",
       ""
      ]
     ]
@@ -8190,6 +8176,13 @@
    "draft": "2009: Rd 1, Pk 7 (GS)",
    "espnId": "3975",
    "experience": "18th Season",
+   "injury": {
+    "comment": "Curry (elbow) is questionable for Friday's game against Denver.",
+    "date": "2026-12-25",
+    "returnDate": "2026-12-25",
+    "status": "Day-To-Day",
+    "type": "Elbow"
+   },
    "jersey": "30",
    "position": "G",
    "season": [
@@ -8274,8 +8267,8 @@
    "espnId": "4685415",
    "experience": "2nd Season",
    "injury": {
-    "comment": "Hunter didn't practice Wednesday due to a thumb injury.",
-    "date": "2026-12-23",
+    "comment": "Hunter (thumb) did not participate during the media-viewing portion of practice Thursday, Juston Lewis of The Florida Times-Union reports.",
+    "date": "2026-12-24",
     "returnDate": "2026-12-27",
     "status": "Questionable",
     "type": "Thumb"
@@ -8469,7 +8462,7 @@
      [
       "AVG",
       "13.9",
-      "26th"
+      "25th"
      ]
     ]
    },
@@ -9155,9 +9148,9 @@
    "experience": "7th Season",
    "injury": {
     "comment": "Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, according to the Pelicans.",
-    "date": "2026-12-23",
+    "date": "2026-12-25",
     "returnDate": "2026-12-26",
-    "status": "Out",
+    "status": "Day-To-Day",
     "type": "Personal"
    },
    "jersey": "1",
@@ -9221,5 +9214,5 @@
   }
  },
  "source": "ESPN public data feeds (unofficial; replace with a licensed provider before launch)",
- "updated": "2026-12-24T17:18Z"
+ "updated": "2026-12-25T17:15Z"
 }
