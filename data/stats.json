@@ -326,7 +326,7 @@
    "espnId": "6583",
    "experience": "15th Season",
    "injury": {
-    "comment": "Davis (back) has been ruled out for Wednesday's game against Cleveland.",
+    "comment": "Davis (back) is listed as questionable for Saturday's game against the Trail Blazers.",
     "date": "2026-12-25",
     "returnDate": "2026-12-26",
     "status": "Day-To-Day",
@@ -377,12 +377,12 @@
      [
       "AST",
       "2.5",
-      "Tied-109th"
+      "Tied-107th"
      ],
      [
       "FG%",
       "52.5",
-      "22nd"
+      "21st"
      ]
     ]
    },
@@ -638,10 +638,10 @@
    "espnId": "4430807",
    "experience": "4th Season",
    "injury": {
-    "comment": "Robinson (knee) was a non-participant in Thursday's practice, per Daniel Flick of The Atlanta Journal-Constitution, but he is \"improving\" and could still play Sunday against Tampa Bay, Josh Kendall of The Athletic reports.",
-    "date": "2026-12-24",
-    "returnDate": "2026-12-27",
-    "status": "Questionable",
+    "comment": "Robinson (knee) has been ruled out for Sunday's game against the Buccaneers, Will McFadden of the Falcons' official site reports.",
+    "date": "2026-12-25",
+    "returnDate": "2027-01-03",
+    "status": "Out",
     "type": "Knee"
    },
    "jersey": "7",
@@ -717,7 +717,7 @@
      [
       "TD",
       "7",
-      "Tied-13th"
+      "Tied-14th"
      ],
      [
       "AVG",
@@ -737,11 +737,11 @@
    "career": [
     [
      "YDS",
-     "10,728"
+     "11,039"
     ],
     [
      "TD",
-     "73"
+     "74"
     ],
     [
      "INT",
@@ -749,7 +749,7 @@
     ],
     [
      "CMP%",
-     "64.1"
+     "64.0"
     ],
     [
      "RTG",
@@ -757,7 +757,7 @@
     ],
     [
      "CAR",
-     "230"
+     "231"
     ]
    ],
    "draft": "2024: Rd 1, Pk 12 (DEN)",
@@ -767,7 +767,7 @@
    "last5": [
     [
      "YDS",
-     "1,292"
+     "1,378"
     ],
     [
      "TD",
@@ -775,56 +775,56 @@
     ],
     [
      "INT",
-     "6"
+     "5"
     ],
     [
      "CMP%",
-     "66.2"
+     "67.5"
     ],
     [
      "RTG",
-     "89.4"
+     "92.7"
     ],
     [
      "CAR",
-     "18"
+     "13"
     ]
    ],
    "position": "QB",
    "projected": [
     [
      "YDS",
-     "3,669"
+     "3,777"
     ],
     [
      "TD",
-     "23"
+     "22"
     ],
     [
      "INT",
-     "12"
+     "11"
     ],
     [
      "CMP%",
-     "62.4"
+     "62.3"
     ],
     [
      "RTG",
-     "85.6"
+     "85.8"
     ],
     [
      "CAR",
-     "66"
+     "63"
     ]
    ],
    "season": [
     [
      "YDS",
-     "3,022"
+     "3,333"
     ],
     [
      "TD",
-     "19"
+     "20"
     ],
     [
      "INT",
@@ -832,15 +832,15 @@
     ],
     [
      "CMP%",
-     "62.4"
+     "62.3"
     ],
     [
      "RTG",
-     "85.6"
+     "85.8"
     ],
     [
      "CAR",
-     "55"
+     "56"
     ]
    ],
    "statsLabel": "2026 Passing",
@@ -849,12 +849,12 @@
     "stats": [
      [
       "YDS",
-      "3,022",
-      "15th"
+      "3,333",
+      "12th"
      ],
      [
       "TD",
-      "19",
+      "20",
       "Tied-13th"
      ],
      [
@@ -864,7 +864,7 @@
      ],
      [
       "QBR",
-      "51.7",
+      "52.1",
       "22nd"
      ]
     ]
@@ -1065,7 +1065,7 @@
      [
       "REC",
       "62",
-      "Tied-23rd"
+      "Tied-24th"
      ],
      [
       "YDS",
@@ -1075,12 +1075,12 @@
      [
       "TD",
       "6",
-      "Tied-14th"
+      "Tied-15th"
      ],
      [
       "AVG",
       "13.6",
-      "36th"
+      "34th"
      ]
     ]
    },
@@ -1208,7 +1208,7 @@
      [
       "YDS",
       "3,476",
-      "9th"
+      "11th"
      ],
      [
       "TD",
@@ -1222,7 +1222,7 @@
      ],
      [
       "QBR",
-      "84.0",
+      "83.9",
       "1st"
      ]
     ]
@@ -1465,11 +1465,11 @@
    "career": [
     [
      "YDS",
-     "10,402"
+     "10,522"
     ],
     [
      "TD",
-     "65"
+     "66"
     ],
     [
      "INT",
@@ -1481,11 +1481,11 @@
     ],
     [
      "RTG",
-     "91.5"
+     "91.4"
     ],
     [
      "CAR",
-     "209"
+     "214"
     ]
    ],
    "draft": "2024: Rd 1, Pk 1 (CHI)",
@@ -1495,34 +1495,34 @@
    "last5": [
     [
      "YDS",
-     "1,373"
+     "1,312"
     ],
     [
      "TD",
-     "10"
+     "9"
     ],
     [
      "INT",
-     "2"
+     "1"
     ],
     [
      "CMP%",
-     "61.5"
+     "60.6"
     ],
     [
      "RTG",
-     "103.6"
+     "100.0"
     ],
     [
      "CAR",
-     "20"
+     "21"
     ]
    ],
    "position": "QB",
    "projected": [
     [
      "YDS",
-     "3,544"
+     "3,444"
     ],
     [
      "TD",
@@ -1530,29 +1530,29 @@
     ],
     [
      "INT",
-     "8"
+     "7"
     ],
     [
      "CMP%",
-     "65.8"
+     "65.5"
     ],
     [
      "RTG",
-     "99.6"
+     "98.4"
     ],
     [
      "CAR",
-     "61"
+     "63"
     ]
    ],
    "season": [
     [
      "YDS",
-     "2,919"
+     "3,039"
     ],
     [
      "TD",
-     "18"
+     "19"
     ],
     [
      "INT",
@@ -1560,15 +1560,15 @@
     ],
     [
      "CMP%",
-     "65.8"
+     "65.5"
     ],
     [
      "RTG",
-     "99.6"
+     "98.4"
     ],
     [
      "CAR",
-     "51"
+     "56"
     ]
    ],
    "statsLabel": "2026 Passing",
@@ -1577,13 +1577,13 @@
     "stats": [
      [
       "YDS",
-      "2,919",
-      "17th"
+      "3,039",
+      "16th"
      ],
      [
       "TD",
-      "18",
-      "Tied-16th"
+      "19",
+      "Tied-15th"
      ],
      [
       "INT",
@@ -1592,8 +1592,8 @@
      ],
      [
       "QBR",
-      "71.8",
-      "6th"
+      "69.7",
+      "7th"
      ]
     ]
    },
@@ -1721,7 +1721,7 @@
      [
       "YDS",
       "3,005",
-      "16th"
+      "17th"
      ],
      [
       "TD",
@@ -1832,7 +1832,7 @@
      [
       "REC",
       "102",
-      "Tied-1st"
+      "Tied-2nd"
      ],
      [
       "YDS",
@@ -1847,7 +1847,7 @@
      [
       "AVG",
       "13.4",
-      "38th"
+      "37th"
      ]
     ]
    },
@@ -2078,7 +2078,7 @@
      [
       "AVG",
       "4.4",
-      "14th"
+      "13th"
      ]
     ]
    },
@@ -2216,7 +2216,7 @@
      [
       "TD",
       "29",
-      "Tied-4th"
+      "5th"
      ],
      [
       "INT",
@@ -2406,7 +2406,7 @@
      [
       "REB",
       "6.9",
-      "Tied-38th"
+      "37th"
      ],
      [
       "AST",
@@ -2752,7 +2752,7 @@
      [
       "REB",
       "3.0",
-      "189th"
+      "188th"
      ],
      [
       "AST",
@@ -2762,7 +2762,7 @@
      [
       "FG%",
       "45.0",
-      "85th"
+      "84th"
      ]
     ]
    },
@@ -2856,17 +2856,17 @@
      [
       "REB",
       "4.2",
-      "Tied-116th"
+      "Tied-114th"
      ],
      [
       "AST",
       "5.2",
-      "32nd"
+      "31st"
      ],
      [
       "FG%",
       "48.7",
-      "53rd"
+      "52nd"
      ]
     ]
    },
@@ -2908,8 +2908,8 @@
    "espnId": "4431452",
    "experience": "3rd Season",
    "injury": {
-    "comment": "Maye (fibula) is progressing well and has a chance to play again this season, with a Week 18 return likely representing a \"best-case scenario\" for the quarterback, Ian Rapoport of NFL Network reports.",
-    "date": "2026-12-22",
+    "comment": "Maye (fibula) could return to practice ahead of the Patriots' Week 17 game against the Broncos, Tom Pelissero of Netflix reports.",
+    "date": "2026-12-25",
     "returnDate": "2027-01-10",
     "status": "Out",
     "type": "Lower Leg"
@@ -3001,21 +3001,21 @@
      [
       "YDS",
       "2,330",
-      "21st"
+      "22nd"
      ],
      [
       "TD",
       "18",
-      "Tied-16th"
+      "17th"
      ],
      [
       "INT",
       "11",
-      "Tied-21st"
+      "Tied-20th"
      ],
      [
       "QBR",
-      "72.8",
+      "72.9",
       "5th"
      ]
     ]
@@ -3036,7 +3036,7 @@
    "career": [
     [
      "PTS",
-     "13.8"
+     "13.7"
     ],
     [
      "REB",
@@ -3044,15 +3044,15 @@
     ],
     [
      "AST",
-     "4.0"
+     "4.1"
     ],
     [
      "FG%",
-     "50.9"
+     "50.4"
     ],
     [
      "3P%",
-     "32.5"
+     "32.0"
     ],
     [
      "STL",
@@ -3067,23 +3067,23 @@
    "season": [
     [
      "PTS",
-     "19.4"
+     "18.8"
     ],
     [
      "REB",
-     "5.0"
+     "4.9"
     ],
     [
      "AST",
-     "4.5"
+     "4.7"
     ],
     [
      "FG%",
-     "51.6"
+     "50.4"
     ],
     [
      "3P%",
-     "29.0"
+     "27.8"
     ],
     [
      "STL",
@@ -3096,23 +3096,23 @@
     "stats": [
      [
       "PTS",
-      "19.4",
-      "33rd"
+      "18.8",
+      "37th"
      ],
      [
       "REB",
-      "5.0",
-      "Tied-80th"
+      "4.9",
+      "85th"
      ],
      [
       "AST",
-      "4.5",
-      "45th"
+      "4.7",
+      "42nd"
      ],
      [
       "FG%",
-      "51.6",
-      "26th"
+      "50.4",
+      "34th"
      ]
     ]
    },
@@ -3480,7 +3480,7 @@
     ],
     [
      "3P%",
-     "28.5"
+     "28.6"
     ],
     [
      "STL",
@@ -3495,23 +3495,23 @@
    "season": [
     [
      "PTS",
-     "27.4"
+     "27.2"
     ],
     [
      "REB",
-     "12.6"
+     "12.4"
     ],
     [
      "AST",
-     "5.3"
+     "5.1"
     ],
     [
      "FG%",
-     "60.1"
+     "59.7"
     ],
     [
      "3P%",
-     "28.1"
+     "30.0"
     ],
     [
      "STL",
@@ -3524,23 +3524,23 @@
     "stats": [
      [
       "PTS",
-      "27.4",
+      "27.2",
       "5th"
      ],
      [
       "REB",
-      "12.6",
+      "12.4",
       "4th"
      ],
      [
       "AST",
-      "5.3",
-      "30th"
+      "5.1",
+      "Tied-35th"
      ],
      [
       "FG%",
-      "60.1",
-      "7th"
+      "59.7",
+      "8th"
      ]
     ]
    },
@@ -3698,13 +3698,6 @@
    "draft": "2019: Rd 1, Pk 2 (MEM)",
    "espnId": "4279888",
    "experience": "8th Season",
-   "injury": {
-    "comment": "Morant (nose) is out for Wednesday's game against the Celtics.",
-    "date": "2026-12-25",
-    "returnDate": "2026-12-26",
-    "status": "Day-To-Day",
-    "type": "Nose"
-   },
    "jersey": "1",
    "position": "G",
    "season": [
@@ -4028,15 +4021,15 @@
    "season": [
     [
      "PTS",
-     "25.5"
+     "25.7"
     ],
     [
      "REB",
-     "2.8"
+     "3.0"
     ],
     [
      "AST",
-     "6.1"
+     "6.0"
     ],
     [
      "FG%",
@@ -4044,7 +4037,7 @@
     ],
     [
      "3P%",
-     "35.4"
+     "35.0"
     ],
     [
      "STL",
@@ -4057,23 +4050,23 @@
     "stats": [
      [
       "PTS",
-      "25.5",
+      "25.7",
       "9th"
      ],
      [
       "REB",
-      "2.8",
-      "199th"
+      "3.0",
+      "190th"
      ],
      [
       "AST",
-      "6.1",
+      "6.0",
       "22nd"
      ],
      [
       "FG%",
       "42.9",
-      "Tied-102nd"
+      "103rd"
      ]
     ]
    },
@@ -4227,7 +4220,7 @@
      ],
      [
       "QBR",
-      "55.8",
+      "55.6",
       ""
      ]
     ]
@@ -4339,12 +4332,12 @@
      [
       "TD",
       "8",
-      "Tied-7th"
+      "Tied-8th"
      ],
      [
       "AVG",
       "13.2",
-      "39th"
+      "38th"
      ]
     ]
    },
@@ -4491,7 +4484,7 @@
      ],
      [
       "QBR",
-      "58.8",
+      "58.7",
       "18th"
      ]
     ]
@@ -4544,7 +4537,7 @@
     ],
     [
      "FG%",
-     "45.6"
+     "45.7"
     ],
     [
      "3P%",
@@ -4563,27 +4556,27 @@
    "season": [
     [
      "PTS",
-     "27.7"
+     "27.8"
     ],
     [
      "REB",
-     "7.1"
+     "7.0"
     ],
     [
      "AST",
-     "6.8"
+     "6.9"
     ],
     [
      "FG%",
-     "42.9"
+     "43.3"
     ],
     [
      "3P%",
-     "35.3"
+     "35.7"
     ],
     [
      "STL",
-     "1.0"
+     "1.1"
     ]
    ],
    "statsLabel": "Stats",
@@ -4592,23 +4585,23 @@
     "stats": [
      [
       "PTS",
-      "27.7",
+      "27.8",
       "4th"
      ],
      [
       "REB",
-      "7.1",
+      "7.0",
       "33rd"
      ],
      [
       "AST",
-      "6.8",
-      "15th"
+      "6.9",
+      "14th"
      ],
      [
       "FG%",
-      "42.9",
-      "Tied-102nd"
+      "43.3",
+      "100th"
      ]
     ]
    },
@@ -4741,7 +4734,7 @@
      [
       "YDS",
       "4,016",
-      "1st"
+      "2nd"
      ],
      [
       "TD",
@@ -4860,17 +4853,17 @@
      [
       "PTS",
       "20.1",
-      "27th"
+      ""
      ],
      [
       "REB",
       "8.8",
-      "15th"
+      ""
      ],
      [
       "AST",
       "4.3",
-      "Tied-48th"
+      ""
      ],
      [
       "FG%",
@@ -4895,11 +4888,11 @@
    "career": [
     [
      "YDS",
-     "33,479"
+     "33,770"
     ],
     [
      "TD",
-     "244"
+     "247"
     ],
     [
      "INT",
@@ -4911,11 +4904,11 @@
     ],
     [
      "RTG",
-     "94.4"
+     "94.6"
     ],
     [
      "CAR",
-     "969"
+     "973"
     ]
    ],
    "draft": "2018: Rd 1, Pk 7 (BUF)",
@@ -4925,64 +4918,64 @@
    "last5": [
     [
      "YDS",
-     "1,154"
+     "1,141"
     ],
     [
      "TD",
-     "11"
+     "13"
     ],
     [
      "INT",
-     "7"
+     "5"
     ],
     [
      "CMP%",
-     "61.7"
+     "63.1"
     ],
     [
      "RTG",
-     "84.3"
+     "93.4"
     ],
     [
      "CAR",
-     "32"
+     "36"
     ]
    ],
    "position": "QB",
    "projected": [
     [
      "YDS",
-     "4,100"
+     "4,157"
     ],
     [
      "TD",
-     "29"
+     "30"
     ],
     [
      "INT",
-     "17"
+     "15"
     ],
     [
      "CMP%",
-     "64.2"
+     "64.4"
     ],
     [
      "RTG",
-     "94.6"
+     "96.3"
     ],
     [
      "CAR",
-     "119"
+     "115"
     ]
    ],
    "season": [
     [
      "YDS",
-     "3,377"
+     "3,668"
     ],
     [
      "TD",
-     "24"
+     "27"
     ],
     [
      "INT",
@@ -4990,15 +4983,15 @@
     ],
     [
      "CMP%",
-     "64.2"
+     "64.4"
     ],
     [
      "RTG",
-     "94.6"
+     "96.3"
     ],
     [
      "CAR",
-     "98"
+     "102"
     ]
    ],
    "statsLabel": "2026 Passing",
@@ -5007,22 +5000,22 @@
     "stats": [
      [
       "YDS",
-      "3,377",
-      "10th"
+      "3,668",
+      "8th"
      ],
      [
       "TD",
-      "24",
-      "Tied-8th"
+      "27",
+      "8th"
      ],
      [
       "INT",
       "14",
-      "Tied-27th"
+      "Tied-26th"
      ],
      [
       "QBR",
-      "74.9",
+      "75.5",
       "3rd"
      ]
     ]
@@ -5378,11 +5371,11 @@
      [
       "INT",
       "14",
-      "Tied-27th"
+      "Tied-26th"
      ],
      [
       "QBR",
-      "41.2",
+      "41.0",
       "28th"
      ]
     ]
@@ -5494,12 +5487,12 @@
      [
       "TD",
       "6",
-      "Tied-14th"
+      "Tied-15th"
      ],
      [
       "AVG",
       "11.8",
-      "56th"
+      "57th"
      ]
     ]
    },
@@ -5728,17 +5721,17 @@
      [
       "REB",
       "4.8",
-      "91st"
+      "89th"
      ],
      [
       "AST",
       "3.8",
-      "64th"
+      "63rd"
      ],
      [
       "FG%",
       "51.3",
-      "27th"
+      "26th"
      ]
     ]
    },
@@ -5948,19 +5941,19 @@
    "season": [
     [
      "PTS",
-     "19.1"
+     "19.2"
     ],
     [
      "REB",
-     "4.3"
+     "4.4"
     ],
     [
      "AST",
-     "6.5"
+     "6.4"
     ],
     [
      "FG%",
-     "42.3"
+     "42.1"
     ],
     [
      "3P%",
@@ -5977,23 +5970,23 @@
     "stats": [
      [
       "PTS",
-      "19.1",
-      "37th"
+      "19.2",
+      "35th"
      ],
      [
       "REB",
-      "4.3",
-      "113th"
+      "4.4",
+      "Tied-107th"
      ],
      [
       "AST",
-      "6.5",
+      "6.4",
       "18th"
      ],
      [
       "FG%",
-      "42.3",
-      "106th"
+      "42.1",
+      "110th"
      ]
     ]
    },
@@ -6059,23 +6052,16 @@
    "draft": "2003: Rd 1, Pk 1 (CLE)",
    "espnId": "1966",
    "experience": "24th Season",
-   "injury": {
-    "comment": "James (back) is probable for Friday's game against the Lakers.",
-    "date": "2026-12-25",
-    "returnDate": "2026-12-25",
-    "status": "Day-To-Day",
-    "type": "Back"
-   },
    "jersey": "23",
    "position": "F",
    "season": [
     [
      "PTS",
-     "17.8"
+     "18.1"
     ],
     [
      "REB",
-     "6.4"
+     "6.6"
     ],
     [
      "AST",
@@ -6083,11 +6069,11 @@
     ],
     [
      "FG%",
-     "51.2"
+     "51.4"
     ],
     [
      "3P%",
-     "41.2"
+     "41.9"
     ],
     [
      "STL",
@@ -6100,13 +6086,13 @@
     "stats": [
      [
       "PTS",
-      "17.8",
-      "45th"
+      "18.1",
+      "41st"
      ],
      [
       "REB",
-      "6.4",
-      "53rd"
+      "6.6",
+      "44th"
      ],
      [
       "AST",
@@ -6115,8 +6101,8 @@
      ],
      [
       "FG%",
-      "51.2",
-      "28th"
+      "51.4",
+      "25th"
      ]
     ]
    },
@@ -6341,12 +6327,12 @@
      [
       "TD",
       "4",
-      "Tied-40th"
+      "Tied-41st"
      ],
      [
       "AVG",
       "12.0",
-      "54th"
+      "55th"
      ]
     ]
    },
@@ -6442,22 +6428,22 @@
      [
       "REC",
       "34",
-      "Tied-104th"
+      "Tied-106th"
      ],
      [
       "YDS",
       "418",
-      "Tied-84th"
+      "Tied-86th"
      ],
      [
       "TD",
       "5",
-      "Tied-29th"
+      "Tied-30th"
      ],
      [
       "AVG",
       "12.3",
-      "49th"
+      "50th"
      ]
     ]
    },
@@ -6745,7 +6731,7 @@
     ],
     [
      "3P%",
-     "36.1"
+     "36.0"
     ],
     [
      "STL",
@@ -6760,27 +6746,27 @@
    "season": [
     [
      "PTS",
-     "23.3"
+     "23.2"
     ],
     [
      "REB",
-     "10.0"
+     "10.1"
     ],
     [
      "AST",
-     "8.9"
+     "9.1"
     ],
     [
      "FG%",
-     "52.9"
+     "53.1"
     ],
     [
      "3P%",
-     "33.3"
+     "32.5"
     ],
     [
      "STL",
-     "1.5"
+     "1.6"
     ]
    ],
    "statsLabel": "Stats",
@@ -6789,22 +6775,22 @@
     "stats": [
      [
       "PTS",
-      "23.3",
+      "23.2",
       "17th"
      ],
      [
       "REB",
-      "10.0",
+      "10.1",
       "12th"
      ],
      [
       "AST",
-      "8.9",
-      "3rd"
+      "9.1",
+      "1st"
      ],
      [
       "FG%",
-      "52.9",
+      "53.1",
       "20th"
      ]
     ]
@@ -7053,12 +7039,12 @@
      [
       "YDS",
       "3,550",
-      "8th"
+      "9th"
      ],
      [
       "TD",
       "24",
-      "Tied-8th"
+      "Tied-9th"
      ],
      [
       "INT",
@@ -7067,7 +7053,7 @@
      ],
      [
       "QBR",
-      "60.7",
+      "60.3",
       "13th"
      ]
     ]
@@ -7339,7 +7325,7 @@
    "projected": [
     [
      "YDS",
-     "868"
+     "810"
     ],
     [
      "TD",
@@ -7347,11 +7333,11 @@
     ],
     [
      "REC",
-     "85"
+     "79"
     ],
     [
      "CAR",
-     "8"
+     "7"
     ]
    ],
    "season": [
@@ -7389,12 +7375,12 @@
      [
       "TD",
       "4",
-      "Tied-40th"
+      "Tied-41st"
      ],
      [
       "AVG",
       "10.2",
-      "82nd"
+      "83rd"
      ]
     ]
    },
@@ -7720,12 +7706,12 @@
      [
       "CAR",
       "125",
-      "32nd"
+      "33rd"
      ],
      [
       "YDS",
       "558",
-      "28th"
+      "29th"
      ],
      [
       "TD",
@@ -7806,7 +7792,7 @@
    "season": [
     [
      "PTS",
-     "30.5"
+     "30.7"
     ],
     [
      "REB",
@@ -7814,15 +7800,15 @@
     ],
     [
      "AST",
-     "5.1"
+     "5.2"
     ],
     [
      "FG%",
-     "45.8"
+     "46.4"
     ],
     [
      "3P%",
-     "36.2"
+     "36.3"
     ],
     [
      "STL",
@@ -7835,23 +7821,23 @@
     "stats": [
      [
       "PTS",
-      "30.5",
+      "30.7",
       "3rd"
      ],
      [
       "REB",
       "4.1",
-      "121st"
+      "122nd"
      ],
      [
       "AST",
-      "5.1",
-      "36th"
+      "5.2",
+      "33rd"
      ],
      [
       "FG%",
-      "45.8",
-      "71st"
+      "46.4",
+      "70th"
      ]
     ]
    },
@@ -8176,19 +8162,12 @@
    "draft": "2009: Rd 1, Pk 7 (GS)",
    "espnId": "3975",
    "experience": "18th Season",
-   "injury": {
-    "comment": "Curry (elbow) is questionable for Friday's game against Denver.",
-    "date": "2026-12-25",
-    "returnDate": "2026-12-25",
-    "status": "Day-To-Day",
-    "type": "Elbow"
-   },
    "jersey": "30",
    "position": "G",
    "season": [
     [
      "PTS",
-     "29.1"
+     "28.7"
     ],
     [
      "REB",
@@ -8196,15 +8175,15 @@
     ],
     [
      "AST",
-     "4.1"
+     "3.9"
     ],
     [
      "FG%",
-     "50.9"
+     "50.7"
     ],
     [
      "3P%",
-     "46.6"
+     "46.2"
     ],
     [
      "STL",
@@ -8217,7 +8196,7 @@
     "stats": [
      [
       "PTS",
-      "29.1",
+      "28.7",
       ""
      ],
      [
@@ -8227,13 +8206,13 @@
      ],
      [
       "AST",
-      "4.1",
+      "3.9",
       ""
      ],
      [
       "FG%",
-      "50.9",
-      "31st"
+      "50.7",
+      "32nd"
      ]
     ]
    },
@@ -8267,8 +8246,8 @@
    "espnId": "4685415",
    "experience": "2nd Season",
    "injury": {
-    "comment": "Hunter (thumb) did not participate during the media-viewing portion of practice Thursday, Juston Lewis of The Florida Times-Union reports.",
-    "date": "2026-12-24",
+    "comment": "Hunter (thumb) is listed as questionable for Sunday's game in Dallas.",
+    "date": "2026-12-26",
     "returnDate": "2026-12-27",
     "status": "Questionable",
     "type": "Thumb"
@@ -8447,7 +8426,7 @@
      [
       "REC",
       "60",
-      "Tied-28th"
+      "29th"
      ],
      [
       "YDS",
@@ -8457,7 +8436,7 @@
      [
       "TD",
       "5",
-      "Tied-29th"
+      "Tied-30th"
      ],
      [
       "AVG",
@@ -8713,7 +8692,7 @@
    "career": [
     [
      "PTS",
-     "24.5"
+     "24.6"
     ],
     [
      "REB",
@@ -8721,7 +8700,7 @@
     ],
     [
      "AST",
-     "3.5"
+     "3.4"
     ],
     [
      "FG%",
@@ -8744,7 +8723,7 @@
    "season": [
     [
      "PTS",
-     "31.6"
+     "31.9"
     ],
     [
      "REB",
@@ -8752,11 +8731,11 @@
     ],
     [
      "AST",
-     "3.0"
+     "2.9"
     ],
     [
      "FG%",
-     "52.6"
+     "52.2"
     ],
     [
      "3P%",
@@ -8764,7 +8743,7 @@
     ],
     [
      "STL",
-     "1.3"
+     "1.4"
     ]
    ],
    "statsLabel": "Stats",
@@ -8773,7 +8752,7 @@
     "stats": [
      [
       "PTS",
-      "31.6",
+      "31.9",
       "2nd"
      ],
      [
@@ -8783,13 +8762,13 @@
      ],
      [
       "AST",
-      "3.0",
-      "Tied-87th"
+      "2.9",
+      "93rd"
      ],
      [
       "FG%",
-      "52.6",
-      "21st"
+      "52.2",
+      "23rd"
      ]
     ]
    },
@@ -9146,13 +9125,6 @@
    "draft": "2019: Rd 1, Pk 1 (NO)",
    "espnId": "4395628",
    "experience": "7th Season",
-   "injury": {
-    "comment": "Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, according to the Pelicans.",
-    "date": "2026-12-25",
-    "returnDate": "2026-12-26",
-    "status": "Day-To-Day",
-    "type": "Personal"
-   },
    "jersey": "1",
    "position": "F",
    "season": [
@@ -9193,12 +9165,12 @@
      [
       "REB",
       "5.5",
-      "71st"
+      "70th"
      ],
      [
       "AST",
       "3.0",
-      "Tied-89th"
+      "Tied-87th"
      ],
      [
       "FG%",
@@ -9214,5 +9186,5 @@
   }
  },
  "source": "ESPN public data feeds (unofficial; replace with a licensed provider before launch)",
- "updated": "2026-12-25T17:15Z"
+ "updated": "2026-12-26T16:28Z"
 }
