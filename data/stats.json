@@ -634,7 +634,7 @@
     "comment": "Robinson (knee) remains day-to-day, with head coach Kevin Stefanski saying Monday that a \"better update\" is expected Wednesday, Marc Raimondi of ESPN.com reports.",
     "date": "2026-12-28",
     "returnDate": "2027-01-03",
-    "status": "Out",
+    "status": "Questionable",
     "type": "Knee"
    },
    "jersey": "7",
@@ -1063,7 +1063,7 @@
      [
       "YDS",
       "940",
-      "18th"
+      "19th"
      ],
      [
       "TD",
@@ -1443,7 +1443,7 @@
      [
       "FG%",
       "46.7",
-      "65th"
+      "66th"
      ]
     ]
    },
@@ -1728,7 +1728,7 @@
      ],
      [
       "QBR",
-      "61.1",
+      "61.2",
       "12th"
      ]
     ]
@@ -1842,7 +1842,7 @@
      [
       "TD",
       "10",
-      "4th"
+      "Tied-4th"
      ],
      [
       "AVG",
@@ -2078,7 +2078,7 @@
      [
       "AVG",
       "4.3",
-      "19th"
+      "18th"
      ]
     ]
    },
@@ -2211,7 +2211,7 @@
      [
       "YDS",
       "3,843",
-      "6th"
+      "7th"
      ],
      [
       "TD",
@@ -2401,7 +2401,7 @@
      [
       "PTS",
       "27.6",
-      "5th"
+      "4th"
      ],
      [
       "REB",
@@ -2602,9 +2602,9 @@
    "espnId": "6606",
    "experience": "15th Season",
    "injury": {
-    "comment": "Lillard (calf) is under review by the NBA's fitness-to-play panel over the possibility of a new blood clot in the same calf he dealt with in 2025 and is awaiting clearance, per Shams Charania of ESPN.",
-    "date": "2026-12-15",
-    "returnDate": "2027-01-02",
+    "comment": "Lillard (calf), who remains listed as questionable, has been cleared to return to game action by the NBA's Fitness-to-Play Panel and is aiming to return Tuesday against the Nets, Chris Haynes of NBA TV reports.",
+    "date": "2026-12-29",
+    "returnDate": "2026-12-29",
     "status": "Out",
     "type": "Calf"
    },
@@ -2717,11 +2717,11 @@
    "season": [
     [
      "PTS",
-     "26.6"
+     "26.8"
     ],
     [
      "REB",
-     "3.1"
+     "3.0"
     ],
     [
      "AST",
@@ -2729,11 +2729,11 @@
     ],
     [
      "FG%",
-     "45.4"
+     "45.9"
     ],
     [
      "3P%",
-     "35.0"
+     "35.7"
     ],
     [
      "STL",
@@ -2746,13 +2746,13 @@
     "stats": [
      [
       "PTS",
-      "26.6",
+      "26.8",
       "7th"
      ],
      [
       "REB",
-      "3.1",
-      "180th"
+      "3.0",
+      "186th"
      ],
      [
       "AST",
@@ -2761,8 +2761,8 @@
      ],
      [
       "FG%",
-      "45.4",
-      "82nd"
+      "45.9",
+      "75th"
      ]
     ]
    },
@@ -2821,7 +2821,7 @@
    "season": [
     [
      "PTS",
-     "25.3"
+     "25.2"
     ],
     [
      "REB",
@@ -2833,11 +2833,11 @@
     ],
     [
      "FG%",
-     "49.1"
+     "48.7"
     ],
     [
      "3P%",
-     "35.8"
+     "35.1"
     ],
     [
      "STL",
@@ -2850,23 +2850,23 @@
     "stats": [
      [
       "PTS",
-      "25.3",
+      "25.2",
       "11th"
      ],
      [
       "REB",
       "4.2",
-      "114th"
+      "118th"
      ],
      [
       "AST",
       "5.2",
-      "30th"
+      "31st"
      ],
      [
       "FG%",
-      "49.1",
-      "44th"
+      "48.7",
+      "50th"
      ]
     ]
    },
@@ -2908,7 +2908,7 @@
    "espnId": "4431452",
    "experience": "3rd Season",
    "injury": {
-    "comment": "Patriots head coach Mike Vrabel said Monday that Maye (fibula) will not practice this week, Doug Kyed of the Boston Herald reports.",
+    "comment": "Patriots head coach Mike Vrabel said Monday that Maye (fibula) won't practice this week, Doug Kyed of the Boston Herald reports.",
     "date": "2026-12-28",
     "returnDate": "2027-01-10",
     "status": "Out",
@@ -3097,7 +3097,7 @@
      [
       "PTS",
       "19.0",
-      "34th"
+      "33rd"
      ],
      [
       "REB",
@@ -3112,7 +3112,7 @@
      [
       "FG%",
       "50.7",
-      "29th"
+      "30th"
      ]
     ]
    },
@@ -3540,7 +3540,7 @@
      [
       "FG%",
       "59.7",
-      "7th"
+      "8th"
      ]
     ]
    },
@@ -4066,7 +4066,7 @@
      [
       "FG%",
       "42.9",
-      "104th"
+      "106th"
      ]
     ]
    },
@@ -4220,7 +4220,7 @@
      ],
      [
       "QBR",
-      "55.3",
+      "55.4",
       ""
      ]
     ]
@@ -4332,7 +4332,7 @@
      [
       "TD",
       "9",
-      "Tied-5th"
+      "Tied-6th"
      ],
      [
       "AVG",
@@ -4484,7 +4484,7 @@
      ],
      [
       "QBR",
-      "58.8",
+      "58.7",
       "17th"
      ]
     ]
@@ -4537,7 +4537,7 @@
     ],
     [
      "FG%",
-     "45.7"
+     "45.6"
     ],
     [
      "3P%",
@@ -4556,11 +4556,11 @@
    "season": [
     [
      "PTS",
-     "27.8"
+     "27.6"
     ],
     [
      "REB",
-     "7.0"
+     "6.9"
     ],
     [
      "AST",
@@ -4568,11 +4568,11 @@
     ],
     [
      "FG%",
-     "43.3"
+     "43.1"
     ],
     [
      "3P%",
-     "35.7"
+     "35.4"
     ],
     [
      "STL",
@@ -4585,13 +4585,13 @@
     "stats": [
      [
       "PTS",
-      "27.8",
-      "4th"
+      "27.6",
+      "5th"
      ],
      [
       "REB",
-      "7.0",
-      "Tied-31st"
+      "6.9",
+      "34th"
      ],
      [
       "AST",
@@ -4600,8 +4600,8 @@
      ],
      [
       "FG%",
-      "43.3",
-      "101st"
+      "43.1",
+      "102nd"
      ]
     ]
    },
@@ -4811,6 +4811,13 @@
    "draft": "2014: Rd 1, Pk 3 (PHI)",
    "espnId": "3059318",
    "experience": "11th Season",
+   "injury": {
+    "comment": "Embiid (ankle) is listed as questionable for Tuesday's game against the Kings.",
+    "date": "2026-12-29",
+    "returnDate": "2026-12-29",
+    "status": "Day-To-Day",
+    "type": "Ankle"
+   },
    "jersey": "21",
    "position": "C",
    "season": [
@@ -4861,7 +4868,7 @@
      [
       "FG%",
       "40.9",
-      "122nd"
+      "123rd"
      ]
     ]
    },
@@ -5008,7 +5015,7 @@
      ],
      [
       "QBR",
-      "75.3",
+      "75.4",
       "3rd"
      ]
     ]
@@ -5170,7 +5177,7 @@
    ],
    "draft": "",
    "espnId": "41044",
-   "experience": "5th Season",
+   "experience": "4th Season",
    "jersey": "44",
    "position": "CF",
    "season": [
@@ -5368,7 +5375,7 @@
      ],
      [
       "QBR",
-      "42.8",
+      "42.9",
       "28th"
      ]
     ]
@@ -5475,7 +5482,7 @@
      [
       "YDS",
       "1,042",
-      "12th"
+      "13th"
      ],
      [
       "TD",
@@ -5714,7 +5721,7 @@
      [
       "REB",
       "4.8",
-      "90th"
+      "89th"
      ],
      [
       "AST",
@@ -5724,7 +5731,7 @@
      [
       "FG%",
       "51.0",
-      "27th"
+      "28th"
      ]
     ]
    },
@@ -5771,8 +5778,8 @@
    "espnId": "3916387",
    "experience": "9th Season",
    "injury": {
-    "comment": "The Ravens aren't expecting to reinstate Jackson (thumb) from injured reserve before the end of the season, sources around the league tell Adam Schefter of ESPN.",
-    "date": "2026-12-27",
+    "comment": "Jackson (thumb) will not play in Baltimore's final two games of the 2026 season, Brian Wacker of The Baltimore Sun reports.",
+    "date": "2026-12-28",
     "returnDate": "2027-02-15",
     "status": "Injured Reserve",
     "type": "Thumb"
@@ -5903,7 +5910,7 @@
    "career": [
     [
      "PTS",
-     "20.7"
+     "20.6"
     ],
     [
      "REB",
@@ -5919,7 +5926,7 @@
     ],
     [
      "3P%",
-     "36.6"
+     "36.5"
     ],
     [
      "STL",
@@ -5934,7 +5941,7 @@
    "season": [
     [
      "PTS",
-     "19.0"
+     "18.8"
     ],
     [
      "REB",
@@ -5946,15 +5953,15 @@
     ],
     [
      "FG%",
-     "41.9"
+     "41.8"
     ],
     [
      "3P%",
-     "37.1"
+     "36.7"
     ],
     [
      "STL",
-     "1.3"
+     "1.4"
     ]
    ],
    "statsLabel": "Stats",
@@ -5963,13 +5970,13 @@
     "stats": [
      [
       "PTS",
-      "19.0",
-      "35th"
+      "18.8",
+      "36th"
      ],
      [
       "REB",
       "4.4",
-      "106th"
+      "107th"
      ],
      [
       "AST",
@@ -5978,8 +5985,8 @@
      ],
      [
       "FG%",
-      "41.9",
-      "112th"
+      "41.8",
+      "114th"
      ]
     ]
    },
@@ -6046,8 +6053,8 @@
    "espnId": "1966",
    "experience": "24th Season",
    "injury": {
-    "comment": "James (back) has been ruled out for Sunday's game against the Clippers.",
-    "date": "2026-12-28",
+    "comment": "James (back) is listed as questionable for Tuesday's game against the Kings.",
+    "date": "2026-12-29",
     "returnDate": "2026-12-29",
     "status": "Day-To-Day",
     "type": "Back"
@@ -6092,7 +6099,7 @@
      [
       "REB",
       "6.6",
-      "44th"
+      "45th"
      ],
      [
       "AST",
@@ -6102,7 +6109,7 @@
      [
       "FG%",
       "51.4",
-      "25th"
+      "26th"
      ]
     ]
    },
@@ -6165,8 +6172,8 @@
    "espnId": "3945274",
    "experience": "9th Season",
    "injury": {
-    "comment": "Doncic (quadriceps) has been ruled out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports.",
-    "date": "2026-12-28",
+    "comment": "Doncic (quadriceps) is listed as questionable for Tuesday's game against the Rockets.",
+    "date": "2026-12-29",
     "returnDate": "2026-12-29",
     "status": "Day-To-Day",
     "type": "Quadriceps"
@@ -6211,7 +6218,7 @@
      [
       "REB",
       "6.5",
-      "47th"
+      "48th"
      ],
      [
       "AST",
@@ -6221,7 +6228,7 @@
      [
       "FG%",
       "45.7",
-      "76th"
+      "77th"
      ]
     ]
    },
@@ -6236,7 +6243,7 @@
    "career": [
     [
      "YDS",
-     "2,486"
+     "2,520"
     ],
     [
      "TD",
@@ -6244,11 +6251,11 @@
     ],
     [
      "REC",
-     "211"
+     "214"
     ],
     [
      "CAR",
-     "5"
+     "6"
     ]
    ],
    "draft": "2024: Rd 1, Pk 6 (NYG)",
@@ -6258,26 +6265,26 @@
    "last5": [
     [
      "YDS",
-     "319"
+     "298"
     ],
     [
      "TD",
-     "2"
+     "1"
     ],
     [
      "REC",
-     "26"
+     "22"
     ],
     [
      "CAR",
-     "0"
+     "1"
     ]
    ],
    "position": "WR",
    "projected": [
     [
      "YDS",
-     "1,227"
+     "1,184"
     ],
     [
      "TD",
@@ -6285,17 +6292,17 @@
     ],
     [
      "REC",
-     "102"
+     "98"
     ],
     [
      "CAR",
-     "0"
+     "1"
     ]
    ],
    "season": [
     [
      "YDS",
-     "1,011"
+     "1,045"
     ],
     [
      "TD",
@@ -6303,11 +6310,11 @@
     ],
     [
      "REC",
-     "84"
+     "87"
     ],
     [
      "CAR",
-     "0"
+     "1"
     ]
    ],
    "statsLabel": "2026 Offense",
@@ -6316,13 +6323,13 @@
     "stats": [
      [
       "REC",
-      "84",
-      "9th"
+      "87",
+      "8th"
      ],
      [
       "YDS",
-      "1,011",
-      "15th"
+      "1,045",
+      "12th"
      ],
      [
       "TD",
@@ -6332,7 +6339,7 @@
      [
       "AVG",
       "12.0",
-      "56th"
+      "57th"
      ]
     ]
    },
@@ -6731,7 +6738,7 @@
     ],
     [
      "3P%",
-     "36.0"
+     "36.1"
     ],
     [
      "STL",
@@ -6746,23 +6753,23 @@
    "season": [
     [
      "PTS",
-     "23.3"
+     "23.5"
     ],
     [
      "REB",
-     "10.0"
+     "9.9"
     ],
     [
      "AST",
-     "9.2"
+     "8.9"
     ],
     [
      "FG%",
-     "53.0"
+     "52.7"
     ],
     [
      "3P%",
-     "32.2"
+     "33.3"
     ],
     [
      "STL",
@@ -6775,23 +6782,23 @@
     "stats": [
      [
       "PTS",
-      "23.3",
+      "23.5",
       "16th"
      ],
      [
       "REB",
-      "10.0",
+      "9.9",
       "12th"
      ],
      [
       "AST",
-      "9.2",
-      "1st"
+      "8.9",
+      "2nd"
      ],
      [
       "FG%",
-      "53.0",
-      "18th"
+      "52.7",
+      "21st"
      ]
     ]
    },
@@ -7039,7 +7046,7 @@
      [
       "YDS",
       "3,746",
-      "7th"
+      "8th"
      ],
      [
       "TD",
@@ -7787,13 +7794,6 @@
    "draft": "2018: Rd 1, Pk 11 (CHA)",
    "espnId": "4278073",
    "experience": "9th Season",
-   "injury": {
-    "comment": "Gilgeous-Alexander (ankle) has been ruled out for Sunday's game against the Rockets.",
-    "date": "2026-12-27",
-    "returnDate": "2026-12-29",
-    "status": "Day-To-Day",
-    "type": "Ankle"
-   },
    "jersey": "2",
    "position": "G",
    "season": [
@@ -7839,12 +7839,12 @@
      [
       "AST",
       "5.2",
-      "32nd"
+      "Tied-32nd"
      ],
      [
       "FG%",
       "46.4",
-      "69th"
+      "70th"
      ]
     ]
    },
@@ -8170,10 +8170,10 @@
    "espnId": "3975",
    "experience": "18th Season",
    "injury": {
-    "comment": "Curry hyperextended his right knee during Sunday's game against the Timberwolves and is out for Monday's game against the Suns, Anthony Slater of ESPN.com reports.",
-    "date": "2026-12-28",
+    "comment": "The Warriors announced Monday that Curry has been diagnosed with a right knee bone bruise and is considered day-to-day.",
+    "date": "2026-12-29",
     "returnDate": "2026-12-30",
-    "status": "Out",
+    "status": "Day-To-Day",
     "type": "Knee"
    },
    "jersey": "30",
@@ -8226,7 +8226,7 @@
      [
       "FG%",
       "49.5",
-      "40th"
+      "41st"
      ]
     ]
    },
@@ -8263,7 +8263,7 @@
     "comment": "Jaguars head coach Liam Cohen said Sunday that he expects Hunter (thumb) to be back in action before the beginning of the playoffs, Michael DiRocco of ESPN.com reports.",
     "date": "2026-12-28",
     "returnDate": "2027-01-02",
-    "status": "Out",
+    "status": "Questionable",
     "type": "Thumb"
    },
    "jersey": "12",
@@ -8733,7 +8733,7 @@
    "espnId": "5104157",
    "experience": "4th Season",
    "injury": {
-    "comment": "Wembanyama (ankle) has been ruled out for Sunday's game against the Hawks, Matt Guzman of SI.com reports.",
+    "comment": "Wembanyama (left ankle sprain) is questionable for Tuesday's game against the Grizzlies.",
     "date": "2026-12-28",
     "returnDate": "2026-12-29",
     "status": "Day-To-Day",
@@ -8784,12 +8784,12 @@
      [
       "AST",
       "2.9",
-      "90th"
+      "Tied-89th"
      ],
      [
       "FG%",
       "52.2",
-      "23rd"
+      "24th"
      ]
     ]
    },
@@ -9128,7 +9128,7 @@
     ],
     [
      "AST",
-     "4.0"
+     "3.9"
     ],
     [
      "FG%",
@@ -9151,11 +9151,11 @@
    "season": [
     [
      "PTS",
-     "22.7"
+     "22.3"
     ],
     [
      "REB",
-     "5.5"
+     "5.4"
     ],
     [
      "AST",
@@ -9163,7 +9163,7 @@
     ],
     [
      "FG%",
-     "57.3"
+     "57.4"
     ],
     [
      "3P%",
@@ -9171,7 +9171,7 @@
     ],
     [
      "STL",
-     "1.6"
+     "1.5"
     ]
    ],
    "statsLabel": "Stats",
@@ -9180,22 +9180,22 @@
     "stats": [
      [
       "PTS",
-      "22.7",
-      "18th"
+      "22.3",
+      "20th"
      ],
      [
       "REB",
-      "5.5",
-      "66th"
+      "5.4",
+      "Tied-69th"
      ],
      [
       "AST",
       "3.0",
-      "Tied-80th"
+      "85th"
      ],
      [
       "FG%",
-      "57.3",
+      "57.4",
       "11th"
      ]
     ]
@@ -9207,5 +9207,5 @@
   }
  },
  "source": "ESPN public data feeds (unofficial; replace with a licensed provider before launch)",
- "updated": "2026-12-28T20:51Z"
+ "updated": "2026-12-29T18:06Z"
 }

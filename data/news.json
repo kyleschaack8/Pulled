@@ -196,8 +196,8 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-29T03:30",
-    "name": "MIN @ DEN"
+    "date": "2026-12-31T21:00",
+    "name": "DEN @ MIN"
    },
    "note": {
     "date": "Thu Dec 24",
@@ -300,6 +300,12 @@
   "bo-nix": {
    "news": [
     {
+     "date": "2026-12-29",
+     "desc": "Clay, Yates debate whether Jared Goff or Bo Nix will have a better Week 17",
+     "title": "Clay, Yates debate whether Jared Goff or Bo Nix will have a better Week 17",
+     "url": "https://www.espn.com/video/clip/_/id/50910457/clay-yates-debate-whether-jared-goff-bo-nix-better-week-17"
+    },
+    {
      "date": "2026-12-26",
      "desc": "Pat Bryant took responsibility after his fumble ended a late Broncos rally in a loss to the Bills and QB Bo Nix said he'll have no hesitation going back to Bryant in a big moment.",
      "title": "Broncos' Pat Bryant owns late fumble, Bo Nix expresses faith in WR",
@@ -328,12 +334,6 @@
      "desc": "Adam Rank catches you up on the vital information and insights before you make your toughest lineup decisions.",
      "title": "What to know to set your lineup: Nix, Ward viable options if your QB is on bye",
      "url": "https://www.espn.com/fantasy/football/story/_/id/50531472/fantasy-football-start-sit-week-11-need-know"
-    },
-    {
-     "date": "2026-11-19",
-     "desc": "A bye-laden Week 11 might make you cringe at some of your lineup decisions, so let the facts hone your feelings on Bo Nix, Tony Pollard, Jaylen Warren, Chris Olave, Malik Nabers, Stefon Diggs and Colston Loveland.",
-     "title": "Facts vs. Feelings: Bye-mageddon means getting comfortable with the uncomfortable",
-     "url": "https://www.espn.com/fantasy/football/story/_/id/50514411/facts-feelings-fantasy-advice-week-11"
     }
    ],
    "nextGame": {
@@ -361,6 +361,12 @@
   "brock-bowers": {
    "news": [
     {
+     "date": "2026-12-29",
+     "desc": "Let's kick off Week 17 with takes on impressive seasons from Brock Bowers and Jeffery Simmons, the Chiefs' Super Bowl defense and Drake Maye's eventual return.",
+     "title": "Seven things Solak thinks for NFL Week 17: Takes on Bowers, Chiefs, Simmons, more",
+     "url": "https://www.espn.com/nfl/story/_/id/50902966/week-17-seven-things-solak-thinks-bowers-chiefs-bears"
+    },
+    {
      "date": "2026-12-09",
      "desc": "Raiders tight end Brock Bowers is expected to play Sunday against the Chargers despite being a limited participant in practice Wednesday because of an ankle injury.",
      "title": "Raiders' Brock Bowers (ankle) expected to play vs. Chargers, Klint Kubiak says",
@@ -383,12 +389,6 @@
      "desc": "As the number of teams shrink, the number of stars available in Knockout leagues grows. Here are the ones to get.",
      "title": "Irving, Walker III, Bowers and more Knockout league pickups for Week 11",
      "url": "https://www.espn.com/fantasy/football/story/_/id/50512512/2026-fantasy-football-knockout-leagues-pickups-week-11"
-    },
-    {
-     "date": "2026-11-16",
-     "desc": "Brock Bowers is day-to-day with an ankle injury that forced him to miss the entire second half of the Raiders' loss to the Seahawks.",
-     "title": "Raiders TE Brock Bowers day-to-day with ankle injury",
-     "url": "https://www.espn.com/nfl/story/_/id/50501232/raiders-te-brock-bowers-avoids-major-ankle-injury-source-says"
     }
    ],
    "nextGame": {
@@ -435,9 +435,9 @@
     },
     {
      "date": "2026-12-07",
-     "desc": "What separates Brock Purdy from the other NFL MVP candidates?",
-     "title": "What separates Brock Purdy from the other NFL MVP candidates?",
-     "url": "https://www.espn.com/video/clip/_/id/50713982/what-separates-brock-purdy-other-nfl-mvp-candidates"
+     "desc": "Brock Purdy made it from the Bay Area to the East Coast after the birth of his daughter Friday night to lead the Niners to a win over the Giants.",
+     "title": "Brock Purdy caps whirlwind weekend by leading 49ers to win",
+     "url": "https://www.espn.com/nfl/story/_/id/50708996/brock-purdy-whirlwind-weekend-49ers-win-giants"
     }
    ],
    "nextGame": {
@@ -937,9 +937,9 @@
     "name": "BKN @ POR"
    },
    "note": {
-    "date": "Tue Dec 15",
-    "headline": "Lillard (calf) is under review by the NBA's fitness-to-play panel over the possibility of a new blood clot in the same calf he dealt with in 2025 and is awaiting clearance, per Shams Charania of ESPN.",
-    "story": "With Lillard having already missed the Trail Blazers' last seven games due to calf injury management, this report adds a significant layer of uncertainty to his return timeline. The key takeaway for fantasy purposes is that Portland still does not have clearance for its veteran point guard, so his absence could remain ongoing until that process is complete. Meanwhile, Scoot Henderson remains worth rostering in most fantasy leagues."
+    "date": "Tue Dec 29",
+    "headline": "Lillard (calf), who remains listed as questionable, has been cleared to return to game action by the NBA's Fitness-to-Play Panel and is aiming to return Tuesday against the Nets, Chris Haynes of NBA TV reports.",
+    "story": "Lillard hasn't played since Nov. 25 due to a right calf issue, though he's officially been cleared to return with the support of vascular specialists. If the veteran point guard returns to the court Tuesday, Jayson Kent and Gary Trent would likely see fewer minutes."
    }
   },
   "devin-booker": {
@@ -976,17 +976,23 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-29T02:00",
-    "name": "GS @ PHX"
+    "date": "2026-12-31T02:00",
+    "name": "PHI @ PHX"
    },
    "note": {
-    "date": "Wed Dec 23",
-    "headline": "Booker finished Wednesday's 111-82 loss to the Pacers with 26 points (7-20 FG, 2-4 3Pt, 10-11 FT), two rebounds, one assist and one steal across 28 minutes.",
-    "story": "Booker and the Suns' night got off to an incredible start, but it was all downhill from there. He scored 20 of his 26 points in the first quarter alone to help his team take a 35-20 lead after the opening 12 minutes of play. Indiana went on to outscore the Suns 91-47 over the final three quarters. Booker had his streak of outings with 30-plus points snapped at five, though he passed Walter Davis for the second most games in franchise history and became the Suns' all-time leader in 10-plus point games."
+    "date": "Tue Dec 29",
+    "headline": "Booker accumulated 32 points (12-19 FG, 5-10 3Pt, 3-4 FT), one rebound, four assists and one steal over 39 minutes during Monday's 110-107 victory over the Warriors.",
+    "story": "Booker scored 25 points before halftime and has connected on nine of his 20 three-point attempts over his last two appearances. The superstar guard is averaging 33.9 points over his past eight games, maintaining elite scoring production alongside Dejounte Murray."
    }
   },
   "donovan-mitchell": {
    "news": [
+    {
+     "date": "2026-12-29",
+     "desc": "'That was ridiculous!': Donovan Mitchell's nutmeg on Jayson Tatum thrills announcers",
+     "title": "'That was ridiculous!': Donovan Mitchell's nutmeg on Jayson Tatum thrills announcers",
+     "url": "https://www.espn.com/video/clip/_/id/50905624/donovan-mitchell-nutmeg-jayson-tatum-thrills-announcers"
+    },
     {
      "date": "2026-12-21",
      "desc": "Donovan Mitchell knocks down the 3-point shot",
@@ -1019,17 +1025,23 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-29T01:00",
-    "name": "CLE @ BOS"
+    "date": "2026-12-31T20:00",
+    "name": "LAC @ CLE"
    },
    "note": {
-    "date": "Sun Dec 27",
-    "headline": "Mitchell recorded 34 points (14-24 FG, 5-12 3Pt, 1-1 FT), five assists, four rebounds and one steal in 36 minutes during Sunday's 123-104 win over the Wizards.",
-    "story": "Mitchell erupted for a game-high 34 points in Sunday's win over Washington, recording his eighth 30-point performance of the season and seventh game with at least five three-pointers. He's now scored at least 18 points in 20 consecutive appearances and is averaging 25.7 points, 5.4 assists, 3.8 rebounds and 1.6 steals in 35.1 minutes per game over his last 10 outings."
+    "date": "Mon Dec 28",
+    "headline": "Mitchell tallied 24 points (7-19 FG, 2-10 3Pt, 8-9 FT), three rebounds, five assists and two steals in 36 minutes during Monday's 134-120 loss to Boston.",
+    "story": "Mitchell struggled to establish a rhythm from beyond the arc but compensated by getting to the charity stripe regularly. The star guard has scored at least 20 points in eight of his last 10 appearances, averaging 25.0 points, 5.1 assists, 3.6 rebounds and 1.8 steals during that stretch. His consistent defensive contributions have been particularly encouraging, and his substantial shot volume and usage rate ensure he remains a reliable fantasy option even when his jumper isn't falling."
    }
   },
   "drake-maye": {
    "news": [
+    {
+     "date": "2026-12-29",
+     "desc": "Let's kick off Week 17 with takes on impressive seasons from Brock Bowers and Jeffery Simmons, the Chiefs' Super Bowl defense and Drake Maye's eventual return.",
+     "title": "Seven things Solak thinks for NFL Week 17: Takes on Bowers, Chiefs, Simmons, more",
+     "url": "https://www.espn.com/nfl/story/_/id/50902966/week-17-seven-things-solak-thinks-bowers-chiefs-bears"
+    },
     {
      "date": "2026-12-28",
      "desc": "Schefter: Drake Maye has a chance to return in Week 18",
@@ -1047,12 +1059,6 @@
      "desc": "Patriots QB Drake Maye is likely to begin practicing next week and could return to play in Week 18, sources told NFL Network.",
      "title": "Sources: Drake Maye likely to practice next week, could play for Pats in Week 18",
      "url": "https://www.espn.com/nfl/story/_/id/50885553/sources-patriots-drake-maye-likely-practice-next-week"
-    },
-    {
-     "date": "2026-12-27",
-     "desc": "Sources: Maye likely to practice next week, could play for Pats in Week 18",
-     "title": "Sources: Maye likely to practice next week, could play for Pats in Week 18",
-     "url": "https://www.espn.com/video/clip/_/id/50890673/maye-likely-practice-next-week-play-pats-week-18"
     },
     {
      "date": "2026-12-26",
@@ -1073,8 +1079,8 @@
    },
    "note": {
     "date": "Mon Dec 28",
-    "headline": "Patriots head coach Mike Vrabel said Monday that Maye (fibula) will not practice this week, Doug Kyed of the Boston Herald reports.",
-    "story": "Multiple reports surfaced over the weekend indicating that Maye was trending toward practicing this week, but Vrabel shot down that possibility Monday. Vrabel did leave the door open for the young quarterback to play again before the end of the regular season, saying of Maye, \"There's always a chance. He's not on IR, but I don't know what that chance is. There's always a chance,\" per Kyed. Tommy DeVito is thus slated to start behind center again this Sunday versus Denver, while Maye's chance of returning to practice next week -- and of playing in the Patriots' season finale against Miami -- re"
+    "headline": "Patriots head coach Mike Vrabel said Monday that Maye (fibula) won't practice this week, Doug Kyed of the Boston Herald reports.",
+    "story": "While reports over the weekend indicated that Maye was trending toward practicing this week, Vrabel shot down that possibility Monday. Vrabel left the door open for the young quarterback to play again before the end of the regular season, noting that \"there's always a chance,\" per Kyed. Tommy DeVito is thus slated to start behind center again this Sunday versus Denver, while Maye's chances of returning to practice in Week 18 -- and of playing in the Patriots' regular-season finale against Miami -- remain truly up in the air."
    }
   },
   "dylan-harper": {
@@ -1355,12 +1361,6 @@
      "desc": "Brunson gets the go-ahead bucket to fall over Zion",
      "title": "Brunson gets the go-ahead bucket to fall over Zion",
      "url": "https://www.espn.com/video/clip/_/id/50805981/brunson-gets-go-ahead-bucket-fall-zion"
-    },
-    {
-     "date": "2026-12-17",
-     "desc": "Jalen Brunson gets the and-1 to fall",
-     "title": "Jalen Brunson gets the and-1 to fall",
-     "url": "https://www.espn.com/video/clip/_/id/50805820/jalen-brunson-gets-1-fall"
     }
    ],
    "nextGame": {
@@ -1425,10 +1425,10 @@
   "jamarr-chase": {
    "news": [
     {
-     "date": "2026-12-27",
-     "desc": "Ja'Marr Chase hits the 6-7 celly after scoring six-yard TD",
-     "title": "Ja'Marr Chase hits the 6-7 celly after scoring six-yard TD",
-     "url": "https://www.espn.com/video/clip/_/id/50887309/jamarr-chase-hits-6-7-celly-scoring-six-yard-td"
+     "date": "2026-12-29",
+     "desc": "Field Yates lays out concerning stats for Ja'Marr Chase and Tee Higgins",
+     "title": "Field Yates lays out concerning stats for Ja'Marr Chase and Tee Higgins",
+     "url": "https://www.espn.com/video/clip/_/id/50910128/field-yates-lays-concerning-stats-jamarr-chase-tee-higgins"
     },
     {
      "date": "2026-12-01",
@@ -1453,6 +1453,12 @@
      "desc": "Ja'Marr Chase's skill set suggests formal gymnastics training, but the reality isn't quite that simple.",
      "title": "Inside the gymnastics lore of Bengals star Ja'Marr Chase",
      "url": "https://www.espn.com/nfl/story/_/id/50565876/bengals-jamarr-chase-gymnastics"
+    },
+    {
+     "date": "2026-11-08",
+     "desc": "The Bengals' first-half lead called for celebrations inspired by being in Spain.",
+     "title": "Bengals' Burrow, Chase, Higgins add Spanish flair to TD celebrations in Madrid",
+     "url": "https://www.espn.com/nfl/story/_/id/50421721/cincinnati-bengals-real-madrid-spain-touchdown-celebrations"
     }
    ],
    "nextGame": {
@@ -1484,6 +1490,12 @@
      "desc": "The MRI on Commanders QB Jayden Daniels' injured ankle came back clean, and the plan is for him to practice this week and prepare to play vs. the Texans.",
      "title": "Commanders' Dan Quinn: QB Jayden Daniels' MRI on ankle comes back clean",
      "url": "https://www.espn.com/nfl/story/_/id/50716323/commanders-qb-daniels-mri-ankle-comes-back-clean"
+    },
+    {
+     "date": "2026-12-06",
+     "desc": "Commanders quarterback Jayden Daniels was unable to return to Sunday's game against the Titans because of an ankle injury.",
+     "title": "Commanders' Jayden Daniels unable to return against Titans due to ankle injury",
+     "url": "https://www.espn.com/nfl/story/_/id/50705257/commanders-jayden-daniels-unable-return-due-ankle-injury"
     }
    ],
    "nextGame": {
@@ -1530,17 +1542,23 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-29T01:00",
-    "name": "CLE @ BOS"
+    "date": "2026-12-31T01:00",
+    "name": "BOS @ CHI"
    },
    "note": {
-    "date": "Fri Dec 25",
-    "headline": "Tatum provided 30 points (12-22 FG, 5-11 3Pt, 1-2 FT), four rebounds, nine assists, two blocks and four steals over 30 minutes during Friday's 131-85 victory over the Heat.",
-    "story": "Tatum had a field day Friday, dominating on both ends of the floor. He scored at least 30 points for the sixth time in his past seven games, while also recording a season-high six combined steals and blocks. To this point, fantasy managers have to be thrilled with what Tatum has brought to the table, averaging 27.8 points, 7.0 rebounds, 6.9 assists, 1.1 steals and 3.2 three-pointers."
+    "date": "Mon Dec 28",
+    "headline": "Tatum notched 22 points (6-17 FG, 2-8 3Pt, 8-10 FT), four rebounds and seven assists in 34 minutes during Monday's 134-120 win over the Cavaliers.",
+    "story": "Tatum wasn't particularly efficient from the field Monday, but his ability to create scoring opportunities for his teammates helped offset his shooting struggles. The star forward has been producing at an elite level throughout December, averaging 29.7 points, 6.9 rebounds, 6.8 assists and 4.0 three-pointers across his last 10 appearances. Even if players like Paul George or Derrick White step up from time to time, Tatum remains the engine that keeps Boston's offense moving forward."
    }
   },
   "joe-burrow": {
    "news": [
+    {
+     "date": "2026-12-29",
+     "desc": "Before throwing four touchdowns against the Colts, the Bengals' quarterback had to navigate an unexpected pregame obstacle.",
+     "title": "Joe Burrow details pregame run-in with giant American flag before Bengals-Colts",
+     "url": "https://www.espn.com/nfl/story/_/id/50905136/joe-burrow-bengals-american-flag-pregame-colts"
+    },
     {
      "date": "2026-12-24",
      "desc": "The Cincinnati Bengals QB had previously given samurai swords and fossils to his protectors.",
@@ -1615,8 +1633,8 @@
    },
    "note": {
     "date": "Mon Dec 28",
-    "headline": "Embiid accumulated 16 points (5-14 FG, 1-4 3Pt, 5-6 FT), 10 rebounds and four assists over 31 minutes during Sunday's 119-117 victory over the Clippers.",
-    "story": "Embiid returned from a three-game absence due to a left ankle injury and immediately handled a substantial workload. Although the veteran center struggled with his shooting efficiency and committed five turnovers, his ability to contribute as a rebounder and facilitator was encouraging. Embiid has averaged 20.4 points, 9.3 rebounds and 5.3 assists over his last 10 appearances, though his availability remains the biggest concern surrounding his fantasy outlook. He's missed eight of the Sixers' last 20 games."
+    "headline": "Embiid (ankle) is listed as questionable for Tuesday's game against the Kings.",
+    "story": "Embiid played 31 minutes during Sunday's win over the Clippers after sitting out the previous three contests due to a left ankle sprain and bone bruise. He has yet to play both games of a back-to-back this season, and with Tuesday's tilt in Sacramento representing the first leg of the Sixers' upcoming set, Embiid is likely to sit out at least one of them."
    }
   },
   "josh-allen": {
@@ -1745,12 +1763,6 @@
   "justin-jefferson": {
    "news": [
     {
-     "date": "2026-12-27",
-     "desc": "Justin Jefferson reaches 1,000 yards for seventh straight season",
-     "title": "Justin Jefferson reaches 1,000 yards for seventh straight season",
-     "url": "https://www.espn.com/video/clip/_/id/50888192/justin-jefferson-reaches-1000-yards-seventh-straight-season"
-    },
-    {
      "date": "2026-12-26",
      "desc": "Justin Jefferson takes in Thunder-Timberwolves action courtside",
      "title": "Justin Jefferson takes in Thunder-Timberwolves action courtside",
@@ -1779,6 +1791,12 @@
      "desc": "Minnesota receiver Justin Jefferson was relieved after producing his best game in years in the Vikings' victory over the Panthers on Sunday.",
      "title": "Vikings WR Justin Jefferson delivers vintage performance vs. Panthers",
      "url": "https://www.espn.com/nfl/story/_/id/50710839/vikings-justin-jefferson-vintage-performance-panthers"
+    },
+    {
+     "date": "2026-12-07",
+     "desc": "Justin Jefferson, Carnell Tate and Rome Odunze propelled fantasy teams in Week 13, and Joe Burrow led the biggest disappointments.",
+     "title": "Fantasy winners and losers: Jefferson, Tate, Odunze shine; Gibbs injury scare",
+     "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50707586/nfl-week-13-fantasy-football-winners-losers-injuries-rankings-more"
     }
    ],
    "nextGame": {
@@ -1831,8 +1849,8 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-29T00:30",
-    "name": "NO @ TOR"
+    "date": "2026-12-31T00:30",
+    "name": "WSH @ TOR"
    },
    "note": {
     "date": "Thu Dec 17",
@@ -1927,13 +1945,25 @@
     "name": "CLE @ BAL"
    },
    "note": {
-    "date": "Sun Dec 27",
-    "headline": "The Ravens aren't expecting to reinstate Jackson (thumb) from injured reserve before the end of the season, sources around the league tell Adam Schefter of ESPN.",
-    "story": "With three games remaining and the Ravens having been eliminated from the playoffs, the team doesn't have much incentive to bring Jackson back at this point in the season. Instead, the quarterback is expected to continue his rehab program for his surgically repaired right thumb, with an eye toward being 100 percent for OTAs. While Jackson remains sidelined, Jacoby Brissett will pick up a sixth consecutive start in Sunday's game against the Browns, with undrafted rookie Joe Fagnano serving as his backup."
+    "date": "Mon Dec 28",
+    "headline": "Jackson (thumb) will not play in Baltimore's final two games of the 2026 season, Brian Wacker of The Baltimore Sun reports.",
+    "story": "Head coach Jesse Minter told reporters Monday that Jackson is progressing well in his rehab for his surgically repaired right thumb. However, with the Ravens eliminated from playoff contention, the team will opt to keep Jackson on the sidelines for the last two games of the season, so Jacoby Brissett figures to remain the starter while Joe Fagnano operates as the backup. The 2027 season will be the final year of Jackson's five-year, $260 million contract that he signed with Baltimore in April 2023."
    }
   },
   "lamelo-ball": {
    "news": [
+    {
+     "date": "2026-12-29",
+     "desc": "Eric Karabell empties out the notebook with all that he's noticing around the NBA and what it means for fantasy.",
+     "title": "Fantasy basketball notebook: Karabell on Towns, Gobert, Lendeborg and more",
+     "url": "https://www.espn.com/fantasy/basketball/story/_/id/50910604/fantasy-basketball-trends-nba-2026-2027"
+    },
+    {
+     "date": "2026-12-29",
+     "desc": "Former WNBA star Chiney Ogwumike says she is continuing a family tradition of giving back to her community with the unveiling of Nigeria's first basketball facility dedicated to girls.",
+     "title": "WNBA legend Chiney Ogwumike helps open Nigeria's first girls' basketball facility",
+     "url": "https://www.espn.com/espn/story/_/id/50907322/wnba-legend-chiney-ogwumike-helps-open-nigeria-first-girls-basketball-facility"
+    },
     {
      "date": "2026-12-26",
      "desc": "LaMelo Ball buries his signature one-legged 3",
@@ -1957,28 +1987,22 @@
      "desc": "LaMelo Ball shows off the range on 3",
      "title": "LaMelo Ball shows off the range on 3",
      "url": "https://www.espn.com/video/clip/_/id/50806522/lamelo-ball-shows-range-3"
-    },
-    {
-     "date": "2026-12-17",
-     "desc": "LaMelo Ball's trey keeps the Wolves within reach",
-     "title": "LaMelo Ball's trey keeps the Wolves within reach",
-     "url": "https://www.espn.com/video/clip/_/id/50806257/lamelo-ball-trey-keeps-wolves-reach"
     }
    ],
    "nextGame": {
-    "date": "2026-12-29T03:30",
-    "name": "MIN @ DEN"
+    "date": "2026-12-31T21:00",
+    "name": "DEN @ MIN"
    },
    "note": {
-    "date": "Mon Dec 28",
-    "headline": "Ball totaled 15 points (6-16 FG, 2-6 3Pt, 1-1 FT), five rebounds and six assists over 32 minutes during Sunday's 105-104 loss to Golden State.",
-    "story": "Ball has taken on considerable offensive responsibilities in the absence of Anthony Edwards (knee). Even though this was a down game for the star floor general, Ball has averaged 23.6 points, 4.6 rebounds and 8.1 assists over his seven appearances in December, compared to season-long averages of 19.0 points, 4.4 rebounds and 6.4 assists. Ball's substantial usage should continue supporting his fantasy value while Minnesota remains shorthanded."
+    "date": "Tue Dec 29",
+    "headline": "Ball provided 14 points (5-13 FG, 2-8 3Pt, 2-2 FT), three rebounds, seven assists and two steals in 27 minutes during Monday's 113-101 victory over Denver.",
+    "story": "Ball has shot below 40 percent from the field in three consecutive appearances, and Monday's contest marked his lowest playing-time total across his last eight outings since returning from injury. Despite the recent shooting struggles, the star point guard has remained productive as Minnesota's primary facilitator, averaging 22.4 points, 8.0 assists, 4.4 rebounds and 3.5 three-pointers during that eight-game stretch. His considerable offensive responsibilities should keep his fantasy ceiling high while Anthony Edwards (knee) remains sidelined."
    }
   },
   "lebron-james": {
    "news": [
     {
-     "date": "2026-12-28",
+     "date": "2026-12-29",
      "desc": "In 2024, Bronny James joined his father LeBron on the Los Angeles Lakers. Take a closer look at the highest-scoring father-son duos in NBA history.",
      "title": "Which NBA father-son duos have the most points?",
      "url": "https://www.espn.com/nba/story/_/id/41571864/most-nba-points-father-son-duo"
@@ -2019,9 +2043,9 @@
     "name": "PHI @ SAC"
    },
    "note": {
-    "date": "Sun Dec 27",
-    "headline": "James (back) has been ruled out for Sunday's game against the Clippers.",
-    "story": "James will be held out of Sunday's contest due to a lingering back issue, and his next opportunity to play will come at Sacramento on Tuesday. With the veteran forward sidelined, Dean Wade and Jabari Walker are candidates for increased playing time."
+    "date": "Mon Dec 28",
+    "headline": "James (back) is listed as questionable for Tuesday's game against the Kings.",
+    "story": "James sat out Sunday's win over the Clippers due to his lingering back injury management. He's now questionable to suit up Tuesday, which is the first leg of a back-to-back set on the road for the 76ers. If he's ultimately ruled out again, Dean Wade and Jabari Walker could earn additional minutes."
    }
   },
   "luka-doncic": {
@@ -2068,24 +2092,18 @@
     "name": "HOU @ LAL"
    },
    "note": {
-    "date": "Sun Dec 27",
-    "headline": "Doncic (quadriceps) has been ruled out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports.",
-    "story": "Doncic will miss a second consecutive game due to a right quad contusion, and his next chance to take the court will come Tuesday against the Rockets. Quentin Grimes should remain in the starting lineup, and with Austin Reaves (illness) now questionable to play, Collin Sexton would likely join Grimes as starters in the backcourt."
+    "date": "Mon Dec 28",
+    "headline": "Doncic (quadriceps) is listed as questionable for Tuesday's game against the Rockets.",
+    "story": "Doncic has missed the last two games due to a right quad contusion, and he's in danger of missing a third straight outing on Tuesday because of the injury. If he's unable to suit up, his next chance to do so will arrive Thursday in New Orleans."
    }
   },
   "malik-nabers": {
    "news": [
     {
-     "date": "2026-12-21",
-     "desc": "Dopp: Malik Nabers still has not hit his fantasy ceiling",
-     "title": "Dopp: Malik Nabers still has not hit his fantasy ceiling",
-     "url": "https://www.espn.com/video/clip/_/id/50849153/malik-nabers-not-hit-fantasy-ceiling"
-    },
-    {
-     "date": "2026-12-21",
-     "desc": "Why Malik Nabers and Isaiah Likely are safe fantasy bets down the stretch",
-     "title": "Why Malik Nabers and Isaiah Likely are safe fantasy bets down the stretch",
-     "url": "https://www.espn.com/video/clip/_/id/50843299/why-malik-nabers-isaiah-likely-safe-fantasy-bets-stretch"
+     "date": "2026-12-29",
+     "desc": "Troy Aikman can't believe there's no flag for holding on Malik Nabers",
+     "title": "Troy Aikman can't believe there's no flag for holding on Malik Nabers",
+     "url": "https://www.espn.com/video/clip/_/id/50906631/troy-aikman-believe-there-no-flag-holding-malik-nabers"
     },
     {
      "date": "2026-12-14",
@@ -2110,6 +2128,12 @@
      "desc": "Giants receiver Malik Nabers was seen yelling in the direction of quarterback J.J. McCarthy and quarterbacks coach Brian Callahan during Sunday's loss to the 49ers. Those involved downplayed the situation after the game.",
      "title": "Giants downplay Malik Nabers' sideline outburst in loss to 49ers",
      "url": "https://www.espn.com/nfl/story/_/id/50708668/giants-downplay-malik-nabers-sideline-outburst-loss-49ers"
+    },
+    {
+     "date": "2026-12-04",
+     "desc": "The Giants have some real injury concerns entering Sunday's game against the 49ers, including running back Cam Skattebo being declared out and wide receiver Malik Nabers and outside linebacker Abdul Carter listed as questionable.",
+     "title": "Giants rule out Cam Skattebo vs. 49ers; Malik Nabers, Abdul Carter questionable",
+     "url": "https://www.espn.com/nfl/story/_/id/50686885/giants-rule-cam-skattebo-49ers-game-malik-nabers-abdul-carter-questionable"
     }
    ],
    "nextGame": {
@@ -2117,9 +2141,9 @@
     "name": "NYG @ DET"
    },
    "note": {
-    "date": "Sun Dec 20",
-    "headline": "Nabers brought in six of eight targets for 94 yards and a touchdown in the Giants' 21-13 win over the Browns on Sunday.",
-    "story": "Nabers' 18-yard touchdown reception with 3:34 remaining extended the Giants' 14-10 lead at a critical juncture and served as the gifted receiver's fourth score of the campaign. Nabers also comfortably led New York in all of receptions, receiving yards and targets, and his middle total was also his highest since way back in Week 7. Nabers crossed the 1,000-yard mark for the season with Sunday's production as well, affording him plenty of momentum heading into a Week 16 road showdown against the Lions on Monday night, Dec. 28."
+    "date": "Mon Dec 28",
+    "headline": "Nabers secured three of eight targets for 34 yards and rushed once for two yards in the Giants' 17-10 loss to the Lions on Monday night.",
+    "story": "Nabers' inefficient performance was frustrating for both the star receiver and fantasy managers, especially on his last target of the night when the Lions' D.J. Reed had a clear hold of his jersey as the pass arrived. Nabers had posted between 66 and 94 receiving yards in three of the four games prior to Monday night, so he'll look to bounce back from the downturn in a favorable Week 17 road matchup against the Cowboys on Sunday."
    }
   },
   "marvin-harrison-jr": {
@@ -2217,6 +2241,12 @@
   "nikola-jokic": {
    "news": [
     {
+     "date": "2026-12-29",
+     "desc": "Nikola Jokic knocks down the 3-pointer",
+     "title": "Nikola Jokic shows off the range on 3",
+     "url": "https://www.espn.com/video/clip/_/id/50907051/nikola-jokic-shows-range-3"
+    },
+    {
      "date": "2026-12-26",
      "desc": "Nikola Jokic gets 205th career triple-double in win on Christmas",
      "title": "Nikola Jokic gets 205th career triple-double in win on Christmas",
@@ -2245,22 +2275,16 @@
      "desc": "Jokic, Morant ejected after scuffle late in game",
      "title": "Jokic, Morant ejected after scuffle late in game",
      "url": "https://www.espn.com/video/clip/_/id/50796250/jokic-morant-ejected-scuffle-late-game"
-    },
-    {
-     "date": "2026-12-16",
-     "desc": "Nuggets center Nikola Jokic and Trail Blazers guard Ja Morant were both ejected following a late-game scuffle that spilled over into the Portland bench Tuesday night.",
-     "title": "Nuggets' Nikola Jokic, Trail Blazers' Ja Morant ejected after late-game scuffle",
-     "url": "https://www.espn.com/nba/story/_/id/50796402/nuggets-nikola-jokic-trail-blazers-ja-morant-ejected-late-game-scuffle"
     }
    ],
    "nextGame": {
-    "date": "2026-12-29T03:30",
-    "name": "MIN @ DEN"
+    "date": "2026-12-31T21:00",
+    "name": "DEN @ MIN"
    },
    "note": {
-    "date": "Sat Dec 26",
-    "headline": "Jokic provided 22 points (8-13 FG, 0-3 3Pt, 6-9 FT), 14 rebounds, 14 assists, one block and three steals across 36 minutes during Friday's 116-108 win over the Warriors.",
-    "story": "Jokic registered his third career Christmas Day triple-double and moved within four of Russell Westbrook's NBA record. The superstar center has increasingly emphasized facilitating Denver's offense, dishing out 36 assists during the Nuggets' three-game winning streak."
+    "date": "Tue Dec 29",
+    "headline": "Jokic supplied 32 points (12-26 FG, 4-8 3Pt, 4-5 FT), seven rebounds, two assists and two steals over 36 minutes during Monday's 113-101 loss to the Timberwolves.",
+    "story": "Jokic attempted a season-high 26 field goals but recorded a season-low two assists, snapping a four-game streak of double-digit dimes. The Serbian superstar took a more aggressive scoring approach as Denver struggled offensively, but his unusually modest playmaking kept him from delivering his customary all-around stat line. Even if his numbers look a bit down by his standards, Jokic has averaged 21.0 points, 10.0 assists, 8.4 rebounds and 1.8 steals over his last five outings."
    }
   },
   "paolo-banchero": {
@@ -2598,22 +2622,15 @@
    }
   },
   "shai-gilgeous-alexander": {
-   "news": [
-    {
-     "date": "2026-12-21",
-     "desc": "Shai Gilgeous-Alexander throws down powerful slam dunk vs. Atlanta Hawks",
-     "title": "Shai Gilgeous-Alexander throws down powerful slam dunk vs. Atlanta Hawks",
-     "url": "https://www.espn.com/video/clip/_/id/50843566/shai-gilgeous-alexander-throws-powerful-slam-dunk-vs-atlanta-hawks"
-    }
-   ],
+   "news": [],
    "nextGame": {
     "date": "2026-12-30T01:00",
     "name": "MIL @ OKC"
    },
    "note": {
-    "date": "Sat Dec 26",
-    "headline": "Gilgeous-Alexander (ankle) has been ruled out for Sunday's game against the Rockets.",
-    "story": "Gilgeous-Alexander will miss just his second game of the season due to a sprained right ankle, and his next chance to suit up will arrive Tuesday against the Bucks. Jared McCain, Nique Clifford and Nikola Topic should all earn extra minutes with Gilgeous-Alexander sidelined."
+    "date": "Mon Dec 28",
+    "headline": "Gilgeous-Alexander (ankle) is not listed on the injury report for Tuesday's game against the Bucks.",
+    "story": "Gilgeous-Alexander is expected to return from a one-game absence due to a right ankle sprain. Across 30 regular-season outings, he's averaging 30.7 points, 4.1 rebounds, 5.2 assists, 1.0 steals, 1.0 blocks and 2.2 threes in 34.5 minutes per game."
    }
   },
   "shedeur-sanders": {
@@ -2717,6 +2734,12 @@
   "stephen-curry": {
    "news": [
     {
+     "date": "2026-12-29",
+     "desc": "The Warriors say Stephen Curry will be listed as day-to-day because of a right knee bone bruise after an MRI on Monday revealed no structural damage.",
+     "title": "Warriors' Stephen Curry day-to-day with right knee bone bruise",
+     "url": "https://www.espn.com/nba/story/_/id/50905088/warriors-stephen-curry-day-day-right-knee-bone-bruise"
+    },
+    {
      "date": "2026-12-28",
      "desc": "Steph Curry limps to locker room after awkward landing",
      "title": "Steph Curry limps to locker room after awkward landing",
@@ -2748,13 +2771,13 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-29T02:00",
-    "name": "GS @ PHX"
+    "date": "2026-12-31T03:00",
+    "name": "HOU @ GS"
    },
    "note": {
-    "date": "Sun Dec 27",
-    "headline": "Curry hyperextended his right knee during Sunday's game against the Timberwolves and is out for Monday's game against the Suns, Anthony Slater of ESPN.com reports.",
-    "story": "Curry exited Sunday's game briefly but was able to return after what was initially reported to be an ankle injury, but head coach Steve Kerr confirmed postgame that it was a right knee hyperextension. Curry will not travel with the team to Phoenix for Monday's bout and will undergo further imaging. Brandon Williams and Will Richard could see extra minutes with Curry sidelined."
+    "date": "Mon Dec 28",
+    "headline": "The Warriors announced Monday that Curry has been diagnosed with a right knee bone bruise and is considered day-to-day.",
+    "story": "Curry sustained the injury during Sunday's win against Minnesota, and the positive news is that there's no structural damage. His next chance to suit up will come against the Rockets on Wednesday. Brandon Williams and Will Richard are the top candidates to earn additional opportunities with Curry on the shelf."
    }
   },
   "travis-hunter": {
@@ -2985,9 +3008,9 @@
     "name": "SA @ MEM"
    },
    "note": {
-    "date": "Sun Dec 27",
-    "headline": "Wembanyama (ankle) has been ruled out for Sunday's game against the Hawks, Matt Guzman of SI.com reports.",
-    "story": "Wembanyama will miss just his fourth game of the season due to a sprained ankle he sustained in Friday's win over New York. With the superstar big man on the inactive list, Luke Kornet, Tarris Reed and Carter Bryant could all see increased playing time. Wembanyama's next chance to play will come Tuesday at Memphis."
+    "date": "Mon Dec 28",
+    "headline": "Wembanyama (left ankle sprain) is questionable for Tuesday's game against the Grizzlies.",
+    "story": "The MVP frontrunner sprained his ankle in New York on Christmas Day, but Wembanyama has a chance to return to the court Tuesday. If he is unable to play again, the Spurs would be without their starting center for a second straight contest and likely be forced to deploy Luke Kornet in the first unit once again."
    }
   },
   "vladimir-guerrero-jr": {
@@ -3104,16 +3127,16 @@
     }
    ],
    "nextGame": {
-    "date": "2026-12-29T00:30",
-    "name": "NO @ TOR"
+    "date": "2026-12-31T00:00",
+    "name": "NO @ DET"
    },
    "note": {
-    "date": "Sat Dec 26",
-    "headline": "Williamson finished with 29 points (12-23 FG, 1-1 3Pt, 4-7 FT), four rebounds, four assists and three steals over 39 minutes in Saturday's 113-110 loss to Brooklyn.",
-    "story": "As has been the case all season, Williamson had a productive showing versus the Nets. He narrowly missed his third 30-point performance of the 2026-27 campaign, and he recorded three steals for the second consecutive game. The 26-year-old is now averaging 22.7 points, 5.5 rebounds, 3.3 assists and a career-high 1.6 steals across 33.8 minutes per outing. Williamson is also shooting a personal-best 45.5 percent from deep and, most importantly, he has missed only four of the Pelicans' 33 regular-season games."
+    "date": "Mon Dec 28",
+    "headline": "Williamson finished with 12 points (4-6 FG, 4-5 FT), three rebounds, two assists and four turnovers across 30 minutes in Monday's 108-95 loss to the Raptors.",
+    "story": "Williamson couldn't get anything going offensively, had more turnovers than assists and ended his evening with a team-worst minus-35 plus/minus rating in the loss. He committed his sixth foul with a little over two minutes left in regulation, marking just the fourth time in his career that he's fouled out. Williamson will look to bounce back against the Pistons on Wednesday."
    }
   }
  },
  "source": "ESPN public feeds (unofficial)",
- "updated": "2026-12-28T20:51Z"
+ "updated": "2026-12-29T18:06Z"
 }
