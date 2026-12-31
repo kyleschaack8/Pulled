@@ -327,12 +327,12 @@
    "experience": "15th Season",
    "injury": {
     "comment": "Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports.",
-    "date": "2026-12-29",
+    "date": "2026-12-31",
     "returnDate": "2027-01-02",
-    "status": "Out",
+    "status": "Day-To-Day",
     "type": "Not Injury Related"
    },
-   "jersey": "",
+   "jersey": "3",
    "position": "F",
    "season": [
     [
@@ -377,12 +377,12 @@
      [
       "AST",
       "2.4",
-      "109th"
+      "108th"
      ],
      [
       "FG%",
       "52.7",
-      "20th"
+      "19th"
      ]
     ]
    },
@@ -637,13 +637,6 @@
    "draft": "2023: Rd 1, Pk 8 (ATL)",
    "espnId": "4430807",
    "experience": "4th Season",
-   "injury": {
-    "comment": "Atlanta head coach Kevin Stefanski said that Robinson (knee) will practice Wednesday and is trending in the right direction for Sunday's game versus the Saints, Marc Raimondi of ESPN.com reports.",
-    "date": "2026-12-30",
-    "returnDate": "2027-01-03",
-    "status": "Questionable",
-    "type": "Knee"
-   },
    "jersey": "7",
    "last5": [
     [
@@ -1450,7 +1443,7 @@
      [
       "FG%",
       "46.7",
-      "67th"
+      "69th"
      ]
     ]
    },
@@ -1770,8 +1763,8 @@
    "espnId": "4241389",
    "experience": "7th Season",
    "injury": {
-    "comment": "Lamb has been diagnosed with a concussion and placed in the protocol for head injuries following Sunday's 30-24 loss to the Jaguars, per head coach Brian Schottenheimer, Tommy Yarrish of the Cowboys' official site reports.",
-    "date": "2026-12-28",
+    "comment": "Lamb (concussion) didn't take part in Wednesday's walkthrough, Todd Archer of ESPN.com reports.",
+    "date": "2026-12-30",
     "returnDate": "2027-01-03",
     "status": "Questionable",
     "type": "Concussion"
@@ -1909,9 +1902,9 @@
    "espnId": "4433255",
    "experience": "4th Season",
    "injury": {
-    "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports.",
-    "date": "2026-10-31",
-    "returnDate": "2027-01-02",
+    "comment": "Holmgren (knee) is out for Thursday's game against the Heat.",
+    "date": "2026-12-30",
+    "returnDate": "2027-01-07",
     "status": "Out",
     "type": "Knee"
    },
@@ -2374,8 +2367,8 @@
    "espnId": "5041939",
    "experience": "2nd Season",
    "injury": {
-    "comment": "Flagg racked up 39 points (13-29 FG, 5-8 3Pt, 8-8 FT), 11 rebounds, 10 assists, three steals and three blocks across 37 minutes during Tuesday's 115-99 win over Miami.",
-    "date": "2026-12-30",
+    "comment": "Flagg is expected to \"miss the start of 2027\" due to a muscle strain/deep bruise in his right arm, per NBA reporter Marc Stein.",
+    "date": "2026-12-31",
     "returnDate": "2027-01-01",
     "status": "Day-To-Day",
     "type": "Arm"
@@ -2420,7 +2413,7 @@
      [
       "REB",
       "7.0",
-      "31st"
+      "Tied-31st"
      ],
      [
       "AST",
@@ -2430,7 +2423,7 @@
      [
       "FG%",
       "49.0",
-      "43rd"
+      "46th"
      ]
     ]
    },
@@ -2724,7 +2717,7 @@
    "season": [
     [
      "PTS",
-     "26.8"
+     "27.1"
     ],
     [
      "REB",
@@ -2736,11 +2729,11 @@
     ],
     [
      "FG%",
-     "45.9"
+     "46.2"
     ],
     [
      "3P%",
-     "35.7"
+     "36.6"
     ],
     [
      "STL",
@@ -2753,13 +2746,13 @@
     "stats": [
      [
       "PTS",
-      "26.8",
+      "27.1",
       "6th"
      ],
      [
       "REB",
       "3.0",
-      "187th"
+      "188th"
      ],
      [
       "AST",
@@ -2768,8 +2761,8 @@
      ],
      [
       "FG%",
-      "45.9",
-      "74th"
+      "46.2",
+      "72nd"
      ]
     ]
    },
@@ -2863,17 +2856,17 @@
      [
       "REB",
       "4.2",
-      "120th"
+      "119th"
      ],
      [
       "AST",
       "5.2",
-      "32nd"
+      "31st"
      ],
      [
       "FG%",
       "48.7",
-      "48th"
+      "49th"
      ]
     ]
    },
@@ -3114,12 +3107,12 @@
      [
       "AST",
       "4.8",
-      "39th"
+      "Tied-39th"
      ],
      [
       "FG%",
       "51.0",
-      "26th"
+      "25th"
      ]
     ]
    },
@@ -3755,7 +3748,7 @@
      [
       "FG%",
       "48.8",
-      "46th"
+      "48th"
      ]
     ]
    },
@@ -4009,7 +4002,7 @@
     ],
     [
      "FG%",
-     "48.1"
+     "48.0"
     ],
     [
      "3P%",
@@ -4040,11 +4033,11 @@
     ],
     [
      "FG%",
-     "42.9"
+     "42.6"
     ],
     [
      "3P%",
-     "34.6"
+     "34.0"
     ],
     [
      "STL",
@@ -4063,7 +4056,7 @@
      [
       "REB",
       "3.0",
-      "189th"
+      "187th"
      ],
      [
       "AST",
@@ -4072,8 +4065,8 @@
      ],
      [
       "FG%",
-      "42.9",
-      "105th"
+      "42.6",
+      "107th"
      ]
     ]
    },
@@ -4548,7 +4541,7 @@
     ],
     [
      "3P%",
-     "36.8"
+     "36.7"
     ],
     [
      "STL",
@@ -4563,7 +4556,7 @@
    "season": [
     [
      "PTS",
-     "27.6"
+     "27.4"
     ],
     [
      "REB",
@@ -4571,7 +4564,7 @@
     ],
     [
      "AST",
-     "6.9"
+     "7.0"
     ],
     [
      "FG%",
@@ -4579,7 +4572,7 @@
     ],
     [
      "3P%",
-     "35.4"
+     "35.1"
     ],
     [
      "STL",
@@ -4592,17 +4585,17 @@
     "stats": [
      [
       "PTS",
-      "27.6",
+      "27.4",
       "5th"
      ],
      [
       "REB",
       "6.9",
-      "35th"
+      "36th"
      ],
      [
       "AST",
-      "6.9",
+      "7.0",
       "13th"
      ],
      [
@@ -4818,6 +4811,13 @@
    "draft": "2014: Rd 1, Pk 3 (PHI)",
    "espnId": "3059318",
    "experience": "11th Season",
+   "injury": {
+    "comment": "Embiid (ankle) is out for Wednesday's game against Phoenix, Kris Rhim of ESPN.com reports.",
+    "date": "2026-12-31",
+    "returnDate": "2027-01-01",
+    "status": "Day-To-Day",
+    "type": "Ankle"
+   },
    "jersey": "21",
    "position": "C",
    "season": [
@@ -5681,6 +5681,13 @@
    "draft": "2007: Rd 1, Pk 2 (SEA)",
    "espnId": "3202",
    "experience": "20th Season",
+   "injury": {
+    "comment": "Durant (rest) is out for Wednesday's game against the Warriors.",
+    "date": "2026-12-31",
+    "returnDate": "2027-01-01",
+    "status": "Day-To-Day",
+    "type": "Rest"
+   },
    "jersey": "7",
    "position": "F",
    "season": [
@@ -5726,12 +5733,12 @@
      [
       "AST",
       "3.8",
-      "61st"
+      "Tied-60th"
      ],
      [
       "FG%",
       "50.5",
-      "31st"
+      "30th"
      ]
     ]
    },
@@ -5986,7 +5993,7 @@
      [
       "FG%",
       "41.8",
-      "113th"
+      "112th"
      ]
     ]
    },
@@ -6052,6 +6059,13 @@
    "draft": "2003: Rd 1, Pk 1 (CLE)",
    "espnId": "1966",
    "experience": "24th Season",
+   "injury": {
+    "comment": "James (back) is out for Wednesday's game against the Suns, Noah Levick of NBC Sports Philadelphia reports.",
+    "date": "2026-12-31",
+    "returnDate": "2027-01-01",
+    "status": "Day-To-Day",
+    "type": "Back"
+   },
    "jersey": "23",
    "position": "F",
    "season": [
@@ -6102,7 +6116,7 @@
      [
       "FG%",
       "51.7",
-      "24th"
+      "23rd"
      ]
     ]
    },
@@ -6214,7 +6228,7 @@
      [
       "FG%",
       "45.9",
-      "75th"
+      "73rd"
      ]
     ]
    },
@@ -6779,12 +6793,12 @@
      [
       "AST",
       "8.9",
-      "3rd"
+      "2nd"
      ],
      [
       "FG%",
       "52.7",
-      "21st"
+      "20th"
      ]
     ]
    },
@@ -7820,12 +7834,12 @@
      [
       "REB",
       "4.1",
-      "121st"
+      "120th"
      ],
      [
       "AST",
       "5.3",
-      "29th"
+      "30th"
      ],
      [
       "FG%",
@@ -8156,10 +8170,10 @@
    "espnId": "3975",
    "experience": "18th Season",
    "injury": {
-    "comment": "Curry (knee) has been ruled out for Wednesday's game against Houston.",
-    "date": "2026-12-30",
+    "comment": "Head coach Steve Kerr said that Curry (knee) is day-to-day and it's a \"possibility\" that he could return for Saturday's game versus the Nets, Marc J. Spears of ESPN.com reports.",
+    "date": "2026-12-31",
     "returnDate": "2027-01-02",
-    "status": "Out",
+    "status": "Day-To-Day",
     "type": "Knee"
    },
    "jersey": "30",
@@ -8212,7 +8226,7 @@
      [
       "FG%",
       "49.5",
-      "39th"
+      "40th"
      ]
     ]
    },
@@ -8246,7 +8260,7 @@
    "espnId": "4685415",
    "experience": "2nd Season",
    "injury": {
-    "comment": "Hunter (thumb) was estimated as limited on Tuesday's practice report.",
+    "comment": "Hunter (thumb) logged a limited practice session Wednesday, Michael DiRocco of ESPN.com reports. He's considered by coach Liam Cohen to still be day-to-day, per Paul Bretl of Jaguars Wire.",
     "date": "2026-12-30",
     "returnDate": "2027-01-02",
     "status": "Questionable",
@@ -8763,12 +8777,12 @@
      [
       "AST",
       "2.9",
-      "87th"
+      "85th"
      ],
      [
       "FG%",
       "52.2",
-      "23rd"
+      "22nd"
      ]
     ]
    },
@@ -9111,7 +9125,7 @@
     ],
     [
      "FG%",
-     "58.9"
+     "58.8"
     ],
     [
      "3P%",
@@ -9130,7 +9144,7 @@
    "season": [
     [
      "PTS",
-     "22.3"
+     "22.2"
     ],
     [
      "REB",
@@ -9138,11 +9152,11 @@
     ],
     [
      "AST",
-     "3.0"
+     "2.9"
     ],
     [
      "FG%",
-     "57.4"
+     "56.6"
     ],
     [
      "3P%",
@@ -9159,22 +9173,22 @@
     "stats": [
      [
       "PTS",
-      "22.3",
+      "22.2",
       "20th"
      ],
      [
       "REB",
       "5.4",
-      "Tied-68th"
+      "68th"
      ],
      [
       "AST",
-      "3.0",
-      "86th"
+      "2.9",
+      "87th"
      ],
      [
       "FG%",
-      "57.4",
+      "56.6",
       "12th"
      ]
     ]
@@ -9186,5 +9200,5 @@
   }
  },
  "source": "ESPN public data feeds (unofficial; replace with a licensed provider before launch)",
- "updated": "2026-12-30T17:41Z"
+ "updated": "2026-12-31T17:55Z"
 }
