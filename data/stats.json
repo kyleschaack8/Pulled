@@ -249,7 +249,7 @@
      [
       "TD",
       "16",
-      "Tied-20th"
+      "21st"
      ],
      [
       "INT",
@@ -258,7 +258,7 @@
      ],
      [
       "QBR",
-      "45.1",
+      "45.2",
       "26th"
      ]
     ]
@@ -325,13 +325,6 @@
    "draft": "2012: Rd 1, Pk 1 (NO)",
    "espnId": "6583",
    "experience": "15th Season",
-   "injury": {
-    "comment": "Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports.",
-    "date": "2026-12-31",
-    "returnDate": "2027-01-02",
-    "status": "Day-To-Day",
-    "type": "Not Injury Related"
-   },
    "jersey": "3",
    "position": "F",
    "season": [
@@ -367,7 +360,7 @@
      [
       "PTS",
       "24.2",
-      "15th"
+      "14th"
      ],
      [
       "REB",
@@ -377,12 +370,12 @@
      [
       "AST",
       "2.4",
-      "108th"
+      "106th"
      ],
      [
       "FG%",
       "52.7",
-      "19th"
+      "20th"
      ]
     ]
    },
@@ -843,7 +836,7 @@
      [
       "YDS",
       "3,333",
-      "12th"
+      "13th"
      ],
      [
       "TD",
@@ -857,7 +850,7 @@
      ],
      [
       "QBR",
-      "52.1",
+      "52.2",
       "23rd"
      ]
     ]
@@ -1058,7 +1051,7 @@
      [
       "REC",
       "71",
-      "18th"
+      "19th"
      ],
      [
       "YDS",
@@ -1073,7 +1066,7 @@
      [
       "AVG",
       "13.2",
-      "33rd"
+      "32nd"
      ]
     ]
    },
@@ -1585,7 +1578,7 @@
      ],
      [
       "QBR",
-      "69.6",
+      "69.7",
       "7th"
      ]
     ]
@@ -1728,7 +1721,7 @@
      ],
      [
       "QBR",
-      "61.2",
+      "61.1",
       "12th"
      ]
     ]
@@ -1763,10 +1756,10 @@
    "espnId": "4241389",
    "experience": "7th Season",
    "injury": {
-    "comment": "Lamb (concussion) didn't take part in Wednesday's walkthrough, Todd Archer of ESPN.com reports.",
-    "date": "2026-12-30",
+    "comment": "Cowboys coach Brian Schottenheimer doesn't expect Lamb (concussion) to play Sunday against the Giants, Tommy Yarrish of the Cowboys&#39; official site reports.",
+    "date": "2027-01-01",
     "returnDate": "2027-01-03",
-    "status": "Questionable",
+    "status": "Doubtful",
     "type": "Concussion"
    },
    "jersey": "88",
@@ -1832,22 +1825,22 @@
      [
       "REC",
       "106",
-      "2nd"
+      "3rd"
      ],
      [
       "YDS",
       "1,434",
-      "2nd"
+      "3rd"
      ],
      [
       "TD",
       "10",
-      "Tied-4th"
+      "Tied-5th"
      ],
      [
       "AVG",
       "13.5",
-      "31st"
+      "30th"
      ]
     ]
    },
@@ -2000,6 +1993,13 @@
    "draft": "2017: Rd 1, Pk 8 (CAR)",
    "espnId": "3117251",
    "experience": "10th Season",
+   "injury": {
+    "comment": "McCaffrey (kidney) is expected to miss Sunday's game against the Eagles, Ian Rapoport of NFL Network reports.",
+    "date": "2026-12-31",
+    "returnDate": "2027-01-03",
+    "status": "Doubtful",
+    "type": "Abdomen"
+   },
    "jersey": "23",
    "last5": [
     [
@@ -2225,7 +2225,7 @@
      ],
      [
       "QBR",
-      "66.3",
+      "66.2",
       "9th"
      ]
     ]
@@ -2367,7 +2367,7 @@
    "espnId": "5041939",
    "experience": "2nd Season",
    "injury": {
-    "comment": "Flagg is expected to \"miss the start of 2027\" due to a muscle strain/deep bruise in his right arm, per NBA reporter Marc Stein.",
+    "comment": "Flagg (arm) is listed as doubtful for Friday's game against the Rockets.",
     "date": "2026-12-31",
     "returnDate": "2027-01-01",
     "status": "Day-To-Day",
@@ -2423,7 +2423,7 @@
      [
       "FG%",
       "49.0",
-      "46th"
+      "47th"
      ]
     ]
    },
@@ -2717,23 +2717,23 @@
    "season": [
     [
      "PTS",
-     "27.1"
+     "27.4"
     ],
     [
      "REB",
-     "3.0"
+     "3.1"
     ],
     [
      "AST",
-     "4.9"
+     "5.1"
     ],
     [
      "FG%",
-     "46.2"
+     "46.4"
     ],
     [
      "3P%",
-     "36.6"
+     "36.3"
     ],
     [
      "STL",
@@ -2746,22 +2746,22 @@
     "stats": [
      [
       "PTS",
-      "27.1",
+      "27.4",
       "6th"
      ],
      [
       "REB",
-      "3.0",
-      "188th"
+      "3.1",
+      "183rd"
      ],
      [
       "AST",
-      "4.9",
-      "38th"
+      "5.1",
+      "36th"
      ],
      [
       "FG%",
-      "46.2",
+      "46.4",
       "72nd"
      ]
     ]
@@ -2821,7 +2821,7 @@
    "season": [
     [
      "PTS",
-     "25.2"
+     "25.7"
     ],
     [
      "REB",
@@ -2829,11 +2829,11 @@
     ],
     [
      "AST",
-     "5.2"
+     "5.3"
     ],
     [
      "FG%",
-     "48.7"
+     "49.3"
     ],
     [
      "3P%",
@@ -2850,23 +2850,23 @@
     "stats": [
      [
       "PTS",
-      "25.2",
-      "11th"
+      "25.7",
+      "9th"
      ],
      [
       "REB",
       "4.2",
-      "119th"
+      "117th"
      ],
      [
       "AST",
-      "5.2",
-      "31st"
+      "5.3",
+      "Tied-29th"
      ],
      [
       "FG%",
-      "48.7",
-      "49th"
+      "49.3",
+      "43rd"
      ]
     ]
    },
@@ -3015,7 +3015,7 @@
      ],
      [
       "QBR",
-      "72.5",
+      "72.6",
       "5th"
      ]
     ]
@@ -3036,23 +3036,23 @@
    "career": [
     [
      "PTS",
-     "13.9"
+     "13.8"
     ],
     [
      "REB",
-     "3.8"
+     "3.9"
     ],
     [
      "AST",
-     "4.1"
+     "4.2"
     ],
     [
      "FG%",
-     "50.7"
+     "50.3"
     ],
     [
      "3P%",
-     "32.6"
+     "32.2"
     ],
     [
      "STL",
@@ -3067,23 +3067,23 @@
    "season": [
     [
      "PTS",
-     "19.1"
+     "18.6"
     ],
     [
      "REB",
-     "4.9"
+     "5.0"
     ],
     [
      "AST",
-     "4.8"
+     "4.9"
     ],
     [
      "FG%",
-     "51.0"
+     "50.1"
     ],
     [
      "3P%",
-     "30.0"
+     "28.9"
     ],
     [
      "STL",
@@ -3096,23 +3096,23 @@
     "stats": [
      [
       "PTS",
-      "19.1",
-      "33rd"
+      "18.6",
+      "36th"
      ],
      [
       "REB",
-      "4.9",
-      "84th"
+      "5.0",
+      "80th"
      ],
      [
       "AST",
-      "4.8",
-      "Tied-39th"
+      "4.9",
+      "38th"
      ],
      [
       "FG%",
-      "51.0",
-      "25th"
+      "50.1",
+      "30th"
      ]
     ]
    },
@@ -3499,19 +3499,19 @@
     ],
     [
      "REB",
-     "12.2"
+     "12.3"
     ],
     [
      "AST",
-     "5.1"
+     "5.2"
     ],
     [
      "FG%",
-     "58.8"
+     "58.3"
     ],
     [
      "3P%",
-     "31.3"
+     "31.9"
     ],
     [
      "STL",
@@ -3529,17 +3529,17 @@
      ],
      [
       "REB",
-      "12.2",
+      "12.3",
       "4th"
      ],
      [
       "AST",
-      "5.1",
-      "36th"
+      "5.2",
+      "34th"
      ],
      [
       "FG%",
-      "58.8",
+      "58.3",
       "8th"
      ]
     ]
@@ -3748,7 +3748,7 @@
      [
       "FG%",
       "48.8",
-      "48th"
+      "51st"
      ]
     ]
    },
@@ -4006,7 +4006,7 @@
     ],
     [
      "3P%",
-     "38.2"
+     "38.1"
     ],
     [
      "STL",
@@ -4021,7 +4021,7 @@
    "season": [
     [
      "PTS",
-     "25.7"
+     "25.6"
     ],
     [
      "REB",
@@ -4033,11 +4033,11 @@
     ],
     [
      "FG%",
-     "42.6"
+     "42.3"
     ],
     [
      "3P%",
-     "34.0"
+     "33.6"
     ],
     [
      "STL",
@@ -4050,8 +4050,8 @@
     "stats": [
      [
       "PTS",
-      "25.7",
-      "9th"
+      "25.6",
+      "11th"
      ],
      [
       "REB",
@@ -4061,12 +4061,12 @@
      [
       "AST",
       "6.1",
-      "21st"
+      "20th"
      ],
      [
       "FG%",
-      "42.6",
-      "107th"
+      "42.3",
+      "105th"
      ]
     ]
    },
@@ -4241,15 +4241,15 @@
    "career": [
     [
      "YDS",
-     "8,164"
+     "8,349"
     ],
     [
      "TD",
-     "63"
+     "66"
     ],
     [
      "REC",
-     "623"
+     "635"
     ],
     [
      "CAR",
@@ -4263,15 +4263,15 @@
    "last5": [
     [
      "YDS",
-     "418"
+     "588"
     ],
     [
      "TD",
-     "2"
+     "5"
     ],
     [
      "REC",
-     "34"
+     "45"
     ],
     [
      "CAR",
@@ -4282,15 +4282,15 @@
    "projected": [
     [
      "YDS",
-     "1,503"
+     "1,606"
     ],
     [
      "TD",
-     "10"
+     "12"
     ],
     [
      "REC",
-     "116"
+     "122"
     ],
     [
      "CAR",
@@ -4300,15 +4300,15 @@
    "season": [
     [
      "YDS",
-     "1,327"
+     "1,512"
     ],
     [
      "TD",
-     "9"
+     "12"
     ],
     [
      "REC",
-     "103"
+     "115"
     ],
     [
      "CAR",
@@ -4321,23 +4321,23 @@
     "stats": [
      [
       "REC",
-      "103",
-      "4th"
+      "115",
+      "1st"
      ],
      [
       "YDS",
-      "1,327",
-      "4th"
+      "1,512",
+      "2nd"
      ],
      [
       "TD",
-      "9",
-      "Tied-6th"
+      "12",
+      "2nd"
      ],
      [
       "AVG",
-      "12.9",
-      "42nd"
+      "13.1",
+      "36th"
      ]
     ]
    },
@@ -4484,8 +4484,8 @@
      ],
      [
       "QBR",
-      "58.7",
-      "17th"
+      "58.9",
+      "16th"
      ]
     ]
    },
@@ -4551,6 +4551,13 @@
    "draft": "2017: Rd 1, Pk 3 (BOS)",
    "espnId": "4065648",
    "experience": "10th Season",
+   "injury": {
+    "comment": "Tatum (rest) is questionable for Friday's game versus Utah, Bobby Krivitsky of Forbes.com reports.",
+    "date": "2027-01-01",
+    "returnDate": "2027-01-01",
+    "status": "Day-To-Day",
+    "type": "Rest"
+   },
    "jersey": "0",
    "position": "F",
    "season": [
@@ -4601,7 +4608,7 @@
      [
       "FG%",
       "43.1",
-      "103rd"
+      "102nd"
      ]
     ]
    },
@@ -4621,11 +4628,11 @@
    "career": [
     [
      "YDS",
-     "24,943"
+     "25,353"
     ],
     [
      "TD",
-     "193"
+     "197"
     ],
     [
      "INT",
@@ -4633,7 +4640,7 @@
     ],
     [
      "CMP%",
-     "68.7"
+     "68.6"
     ],
     [
      "RTG",
@@ -4641,7 +4648,7 @@
     ],
     [
      "CAR",
-     "282"
+     "283"
     ]
    ],
    "draft": "2020: Rd 1, Pk 1 (CIN)",
@@ -4651,11 +4658,11 @@
    "last5": [
     [
      "YDS",
-     "1,038"
+     "1,307"
     ],
     [
      "TD",
-     "7"
+     "10"
     ],
     [
      "INT",
@@ -4663,52 +4670,26 @@
     ],
     [
      "CMP%",
-     "61.6"
+     "62.2"
     ],
     [
      "RTG",
-     "92.0"
+     "93.1"
     ],
     [
      "CAR",
-     "17"
+     "10"
     ]
    ],
    "position": "QB",
    "projected": [
     [
      "YDS",
-     "4,684"
+     "4,826"
     ],
     [
      "TD",
-     "40"
-    ],
-    [
-     "INT",
-     "9"
-    ],
-    [
-     "CMP%",
-     "70.1"
-    ],
-    [
-     "RTG",
-     "108.8"
-    ],
-    [
-     "CAR",
-     "48"
-    ]
-   ],
-   "season": [
-    [
-     "YDS",
-     "4,133"
-    ],
-    [
-     "TD",
-     "36"
+     "42"
     ],
     [
      "INT",
@@ -4716,15 +4697,41 @@
     ],
     [
      "CMP%",
-     "70.1"
+     "69.2"
     ],
     [
      "RTG",
-     "108.8"
+     "108.4"
     ],
     [
      "CAR",
-     "43"
+     "46"
+    ]
+   ],
+   "season": [
+    [
+     "YDS",
+     "4,543"
+    ],
+    [
+     "TD",
+     "40"
+    ],
+    [
+     "INT",
+     "8"
+    ],
+    [
+     "CMP%",
+     "69.2"
+    ],
+    [
+     "RTG",
+     "108.4"
+    ],
+    [
+     "CAR",
+     "44"
     ]
    ],
    "statsLabel": "2026 Passing",
@@ -4733,12 +4740,12 @@
     "stats": [
      [
       "YDS",
-      "4,133",
-      "2nd"
+      "4,543",
+      "1st"
      ],
      [
       "TD",
-      "36",
+      "40",
       "1st"
      ],
      [
@@ -4748,7 +4755,7 @@
      ],
      [
       "QBR",
-      "73.3",
+      "74.1",
       "4th"
      ]
     ]
@@ -4811,13 +4818,6 @@
    "draft": "2014: Rd 1, Pk 3 (PHI)",
    "espnId": "3059318",
    "experience": "11th Season",
-   "injury": {
-    "comment": "Embiid (ankle) is out for Wednesday's game against Phoenix, Kris Rhim of ESPN.com reports.",
-    "date": "2026-12-31",
-    "returnDate": "2027-01-01",
-    "status": "Day-To-Day",
-    "type": "Ankle"
-   },
    "jersey": "21",
    "position": "C",
    "season": [
@@ -4868,7 +4868,7 @@
      [
       "FG%",
       "40.9",
-      "122nd"
+      "121st"
      ]
     ]
    },
@@ -5015,7 +5015,7 @@
      ],
      [
       "QBR",
-      "75.4",
+      "75.3",
       "3rd"
      ]
     ]
@@ -5375,7 +5375,7 @@
      ],
      [
       "QBR",
-      "42.9",
+      "42.8",
       "28th"
      ]
     ]
@@ -5482,7 +5482,7 @@
      [
       "YDS",
       "1,042",
-      "13th"
+      "14th"
      ],
      [
       "TD",
@@ -5681,13 +5681,6 @@
    "draft": "2007: Rd 1, Pk 2 (SEA)",
    "espnId": "3202",
    "experience": "20th Season",
-   "injury": {
-    "comment": "Durant (rest) is out for Wednesday's game against the Warriors.",
-    "date": "2026-12-31",
-    "returnDate": "2027-01-01",
-    "status": "Day-To-Day",
-    "type": "Rest"
-   },
    "jersey": "7",
    "position": "F",
    "season": [
@@ -5723,12 +5716,12 @@
      [
       "PTS",
       "21.3",
-      "22nd"
+      "21st"
      ],
      [
       "REB",
       "4.7",
-      "92nd"
+      "89th"
      ],
      [
       "AST",
@@ -5738,7 +5731,7 @@
      [
       "FG%",
       "50.5",
-      "30th"
+      "29th"
      ]
     ]
    },
@@ -5822,7 +5815,7 @@
    "projected": [
     [
      "YDS",
-     "1,095"
+     "1,027"
     ],
     [
      "TD",
@@ -5842,7 +5835,7 @@
     ],
     [
      "CAR",
-     "21"
+     "20"
     ]
    ],
    "season": [
@@ -5948,19 +5941,19 @@
    "season": [
     [
      "PTS",
-     "18.8"
+     "19.0"
     ],
     [
      "REB",
-     "4.4"
+     "4.3"
     ],
     [
      "AST",
-     "6.4"
+     "6.3"
     ],
     [
      "FG%",
-     "41.8"
+     "41.4"
     ],
     [
      "3P%",
@@ -5977,23 +5970,23 @@
     "stats": [
      [
       "PTS",
-      "18.8",
-      "36th"
+      "19.0",
+      "34th"
      ],
      [
       "REB",
-      "4.4",
+      "4.3",
       "109th"
      ],
      [
       "AST",
-      "6.4",
-      "18th"
+      "6.3",
+      "17th"
      ],
      [
       "FG%",
-      "41.8",
-      "112th"
+      "41.4",
+      "116th"
      ]
     ]
    },
@@ -6059,13 +6052,6 @@
    "draft": "2003: Rd 1, Pk 1 (CLE)",
    "espnId": "1966",
    "experience": "24th Season",
-   "injury": {
-    "comment": "James (back) is out for Wednesday's game against the Suns, Noah Levick of NBC Sports Philadelphia reports.",
-    "date": "2026-12-31",
-    "returnDate": "2027-01-01",
-    "status": "Day-To-Day",
-    "type": "Back"
-   },
    "jersey": "23",
    "position": "F",
    "season": [
@@ -6101,17 +6087,17 @@
      [
       "PTS",
       "18.0",
-      "39th"
+      "38th"
      ],
      [
       "REB",
       "6.8",
-      "41st"
+      "39th"
      ],
      [
       "AST",
       "6.7",
-      "16th"
+      "15th"
      ],
      [
       "FG%",
@@ -6183,23 +6169,23 @@
    "season": [
     [
      "PTS",
-     "36.2"
+     "36.1"
     ],
     [
      "REB",
-     "6.3"
+     "6.4"
     ],
     [
      "AST",
-     "7.9"
+     "8.0"
     ],
     [
      "FG%",
-     "45.9"
+     "46.0"
     ],
     [
      "3P%",
-     "36.1"
+     "36.2"
     ],
     [
      "STL",
@@ -6212,22 +6198,22 @@
     "stats": [
      [
       "PTS",
-      "36.2",
+      "36.1",
       "1st"
      ],
      [
       "REB",
-      "6.3",
-      "50th"
+      "6.4",
+      "48th"
      ],
      [
       "AST",
-      "7.9",
+      "8.0",
       "6th"
      ],
      [
       "FG%",
-      "45.9",
+      "46.0",
       "73rd"
      ]
     ]
@@ -6329,7 +6315,7 @@
      [
       "YDS",
       "1,045",
-      "12th"
+      "13th"
      ],
      [
       "TD",
@@ -6440,7 +6426,7 @@
      [
       "YDS",
       "418",
-      "89th"
+      "90th"
      ],
      [
       "TD",
@@ -6738,7 +6724,7 @@
     ],
     [
      "3P%",
-     "36.1"
+     "36.0"
     ],
     [
      "STL",
@@ -6753,7 +6739,7 @@
    "season": [
     [
      "PTS",
-     "23.5"
+     "23.4"
     ],
     [
      "REB",
@@ -6761,19 +6747,19 @@
     ],
     [
      "AST",
-     "8.9"
+     "8.8"
     ],
     [
      "FG%",
-     "52.7"
+     "52.8"
     ],
     [
      "3P%",
-     "33.3"
+     "33.1"
     ],
     [
      "STL",
-     "1.5"
+     "1.6"
     ]
    ],
    "statsLabel": "Stats",
@@ -6782,23 +6768,23 @@
     "stats": [
      [
       "PTS",
-      "23.5",
-      "16th"
+      "23.4",
+      "15th"
      ],
      [
       "REB",
       "9.9",
-      "12th"
+      "11th"
      ],
      [
       "AST",
-      "8.9",
-      "2nd"
+      "8.8",
+      "3rd"
      ],
      [
       "FG%",
-      "52.7",
-      "20th"
+      "52.8",
+      "18th"
      ]
     ]
    },
@@ -7060,7 +7046,7 @@
      ],
      [
       "QBR",
-      "59.3",
+      "59.4",
       "13th"
      ]
     ]
@@ -7372,7 +7358,7 @@
      [
       "REC",
       "70",
-      "Tied-19th"
+      "Tied-20th"
      ],
      [
       "YDS",
@@ -7780,7 +7766,7 @@
     ],
     [
      "FG%",
-     "50.6"
+     "50.5"
     ],
     [
      "3P%",
@@ -7799,11 +7785,11 @@
    "season": [
     [
      "PTS",
-     "31.0"
+     "31.3"
     ],
     [
      "REB",
-     "4.1"
+     "4.0"
     ],
     [
      "AST",
@@ -7811,11 +7797,11 @@
     ],
     [
      "FG%",
-     "47.2"
+     "46.9"
     ],
     [
      "3P%",
-     "37.4"
+     "37.0"
     ],
     [
      "STL",
@@ -7828,23 +7814,23 @@
     "stats": [
      [
       "PTS",
-      "31.0",
+      "31.3",
       "3rd"
      ],
      [
       "REB",
-      "4.1",
-      "120th"
+      "4.0",
+      "Tied-120th"
      ],
      [
       "AST",
       "5.3",
-      "30th"
+      "28th"
      ],
      [
       "FG%",
-      "47.2",
-      "62nd"
+      "46.9",
+      "67th"
      ]
     ]
    },
@@ -7986,7 +7972,7 @@
      ],
      [
       "QBR",
-      "47.8",
+      "47.3",
       ""
      ]
     ]
@@ -8226,7 +8212,7 @@
      [
       "FG%",
       "49.5",
-      "40th"
+      "39th"
      ]
     ]
    },
@@ -8260,8 +8246,8 @@
    "espnId": "4685415",
    "experience": "2nd Season",
    "injury": {
-    "comment": "Hunter (thumb) logged a limited practice session Wednesday, Michael DiRocco of ESPN.com reports. He's considered by coach Liam Cohen to still be day-to-day, per Paul Bretl of Jaguars Wire.",
-    "date": "2026-12-30",
+    "comment": "Hunter (thumb) is expected to play Saturday against the Commanders, Ian Rapoport of NFL Network reports.",
+    "date": "2027-01-01",
     "returnDate": "2027-01-02",
     "status": "Questionable",
     "type": "Thumb"
@@ -8440,7 +8426,7 @@
      [
       "REC",
       "66",
-      "26th"
+      "28th"
      ],
      [
       "YDS",
@@ -8455,7 +8441,7 @@
      [
       "AVG",
       "13.5",
-      "30th"
+      "29th"
      ]
     ]
    },
@@ -8706,7 +8692,7 @@
    "career": [
     [
      "PTS",
-     "24.6"
+     "24.7"
     ],
     [
      "REB",
@@ -8741,7 +8727,7 @@
     ],
     [
      "REB",
-     "12.5"
+     "12.6"
     ],
     [
      "AST",
@@ -8753,7 +8739,7 @@
     ],
     [
      "3P%",
-     "33.7"
+     "34.0"
     ],
     [
      "STL",
@@ -8771,13 +8757,13 @@
      ],
      [
       "REB",
-      "12.5",
-      "3rd"
+      "12.6",
+      "2nd"
      ],
      [
       "AST",
       "2.9",
-      "85th"
+      "82nd"
      ],
      [
       "FG%",
@@ -9139,6 +9125,13 @@
    "draft": "2019: Rd 1, Pk 1 (NO)",
    "espnId": "4395628",
    "experience": "7th Season",
+   "injury": {
+    "comment": "Williamson (lower back pain) is out for Thursday's game against the Lakers.",
+    "date": "2027-01-01",
+    "returnDate": "2027-01-02",
+    "status": "Day-To-Day",
+    "type": "Back"
+   },
    "jersey": "1",
    "position": "F",
    "season": [
@@ -9174,17 +9167,17 @@
      [
       "PTS",
       "22.2",
-      "20th"
+      "19th"
      ],
      [
       "REB",
       "5.4",
-      "68th"
+      "67th"
      ],
      [
       "AST",
       "2.9",
-      "87th"
+      "84th"
      ],
      [
       "FG%",
@@ -9200,5 +9193,5 @@
   }
  },
  "source": "ESPN public data feeds (unofficial; replace with a licensed provider before launch)",
- "updated": "2026-12-31T17:55Z"
+ "updated": "2027-01-01T18:16Z"
 }
